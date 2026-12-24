@@ -17,6 +17,13 @@ on:
   push:
     paths:
       - "jobs/**/*.json"
+      - "scripts/render_video.py"
+      - ".github/workflows/render-video.yml"
+  pull_request:
+    paths:
+      - "jobs/**/*.json"
+      - "scripts/render_video.py"
+      - ".github/workflows/render-video.yml"
 
 permissions:
   contents: read
@@ -62,12 +69,17 @@ jobs:
           JOBS=()
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             JOBS+=("${{ github.event.inputs.job_path }}")
+          elif [ "${{ github.event_name }}" = "pull_request" ]; then
+            mapfile -t JOBS < <(find jobs -type f -name '*.json' | sort)
           else
             BEFORE="${{ github.event.before }}"
             if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
               mapfile -t JOBS < <(find jobs -type f -name '*.json' | sort)
             else
               mapfile -t JOBS < <(git diff --name-only "$BEFORE" "${{ github.sha }}" -- 'jobs/**/*.json' | sort)
+              if [ "${#JOBS[@]}" -eq 0 ]; then
+                mapfile -t JOBS < <(find jobs -type f -name '*.json' | sort)
+              fi
             fi
           fi
 
@@ -103,11 +115,12 @@ jobs:
             echo "No job manifests changed."
             exit 0
           fi
-          while IFS= read -r job; do
+          mapfile -t JOBS < output/jobs-to-render.txt
+          for job in "${JOBS[@]}"; do
             [ -z "$job" ] && continue
             echo "=== Rendering ${job} ==="
-            python3 scripts/render_video.py "$job"
-          done < output/jobs-to-render.txt
+            python3 scripts/render_video.py "$job" < /dev/null
+          done
 
       - name: Print ffprobe QC summary
         run: |

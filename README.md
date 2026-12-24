@@ -85,7 +85,7 @@ The workflow [`.github/workflows/render-video.yml`](.github/workflows/render-vid
    - `job` — render `job_path` (default `jobs/sample-short.json`)
 3. Start the run.
 
-Pushing a file under `jobs/**/*.json` also starts a render of the changed manifests.
+Pushing a file under `jobs/**/*.json` also starts a render of the changed manifests. Pull requests that touch the renderer, workflow, or job files render every manifest in `jobs/`.
 
 The workflow installs FFmpeg, Noto fonts, and Lohit Tamil, runs `scripts/render_video.py`, prints the `ffprobe` QC summary, and uploads artifacts.
 
