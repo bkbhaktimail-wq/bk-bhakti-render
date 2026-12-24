@@ -1,0 +1,21 @@
+{
+  "id": "sample-short",
+  "format": "short",
+  "series": "2am-rasi",
+  "title": "Sample Short — 2 AM Rasi",
+  "audio": "assets/sample/tone-3s.wav",
+  "website_badge": true,
+  "ken_burns": true,
+  "overlay_position": "center",
+  "scenes": [
+    {
+      "image": "assets/sample/plate-short.png",
+      "overlay_text": "இன்றைய ராசி பலன்",
+      "ken_burns": {
+        "mode": "zoom-in",
+        "zoom_end": 1.08
+      }
+    }
+  ],
+  "output": "output/sample-short.mp4"
+}
