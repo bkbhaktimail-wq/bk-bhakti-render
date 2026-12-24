@@ -1,0 +1,30 @@
+{
+  "id": "sample-long",
+  "format": "long",
+  "series": "8pm-daily",
+  "title": "Sample Long — 8 PM daily",
+  "audio": "assets/sample/tone-3s.wav",
+  "website_badge": true,
+  "ken_burns": true,
+  "crossfade_seconds": 0.5,
+  "transition": "fade",
+  "scenes": [
+    {
+      "image": "assets/sample/plate-long-a.png",
+      "overlay_text": "BK Bhakti · மாலை வழிபாடு",
+      "ken_burns": {
+        "mode": "zoom-in",
+        "zoom_end": 1.08
+      }
+    },
+    {
+      "image": "assets/sample/plate-long-b.png",
+      "overlay_text": "",
+      "ken_burns": {
+        "mode": "pan-right",
+        "zoom_end": 1.08
+      }
+    }
+  ],
+  "output": "output/sample-long.mp4"
+}

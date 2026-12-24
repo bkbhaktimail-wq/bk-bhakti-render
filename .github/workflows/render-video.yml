@@ -1,0 +1,143 @@
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Render a job manifest or run the smoke test
+        type: choice
+        options:
+          - job
+          - smoke-test
+        default: smoke-test
+      job_path:
+        description: Path to a job manifest (used when mode=job)
+        type: string
+        default: jobs/sample-short.json
+  push:
+    paths:
+      - "jobs/**/*.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-video-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install FFmpeg, Tamil fonts, and Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-lohit-taml python3-pil
+          ffmpeg -version
+          ffprobe -version
+          python3 -c "from PIL import Image, features; print('Pillow', __import__('PIL').__version__, 'raqm', features.check('raqm'))"
+          fc-list :lang=ta family | head
+
+      - name: Resolve render targets
+        id: resolve
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          MODE="job"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ github.event.inputs.mode }}"
+          fi
+          echo "mode=${MODE}" >> "$GITHUB_OUTPUT"
+          if [ "$MODE" = "smoke-test" ]; then
+            echo "jobs=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          JOBS=()
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            JOBS+=("${{ github.event.inputs.job_path }}")
+          else
+            BEFORE="${{ github.event.before }}"
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+              mapfile -t JOBS < <(find jobs -type f -name '*.json' | sort)
+            else
+              mapfile -t JOBS < <(git diff --name-only "$BEFORE" "${{ github.sha }}" -- 'jobs/**/*.json' | sort)
+            fi
+          fi
+
+          if [ "${#JOBS[@]}" -eq 0 ]; then
+            echo "No job manifests to render."
+            echo "jobs=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          for job in "${JOBS[@]}"; do
+            if [ ! -f "$job" ]; then
+              echo "Job manifest not found: $job" >&2
+              exit 1
+            fi
+          done
+
+          printf '%s\n' "${JOBS[@]}" > output/jobs-to-render.txt
+          echo "jobs<<EOF" >> "$GITHUB_OUTPUT"
+          printf '%s\n' "${JOBS[@]}" >> "$GITHUB_OUTPUT"
+          echo "EOF" >> "$GITHUB_OUTPUT"
+          echo "Rendering:"
+          printf '  %s\n' "${JOBS[@]}"
+
+      - name: Run smoke test
+        if: steps.resolve.outputs.mode == 'smoke-test'
+        run: python3 scripts/render_video.py --smoke-test --output-dir output
+
+      - name: Render job manifests
+        if: steps.resolve.outputs.mode == 'job'
+        run: |
+          set -euo pipefail
+          if [ ! -s output/jobs-to-render.txt ]; then
+            echo "No job manifests changed."
+            exit 0
+          fi
+          while IFS= read -r job; do
+            [ -z "$job" ] && continue
+            echo "=== Rendering ${job} ==="
+            python3 scripts/render_video.py "$job"
+          done < output/jobs-to-render.txt
+
+      - name: Print ffprobe QC summary
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(output/*.mp4)
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "No MP4 outputs were produced."
+            exit 0
+          fi
+          for file in "${files[@]}"; do
+            echo "=== ffprobe ${file} ==="
+            ffprobe -v error -show_entries format=duration,size,bit_rate -show_streams -of default=noprint_wrappers=1 "$file"
+            qc="${file%.mp4}.qc.json"
+            if [ -f "$qc" ]; then
+              echo "=== QC JSON ${qc} ==="
+              cat "$qc"
+            fi
+          done
+          if [ -f output/smoke-test.qc.json ]; then
+            echo "=== Smoke-test summary ==="
+            cat output/smoke-test.qc.json
+          fi
+
+      - name: Upload rendered MP4 and QC reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: bk-bhakti-render-${{ github.run_id }}
+          path: |
+            output/*.mp4
+            output/*.qc.json
+          if-no-files-found: error
+          retention-days: 14
