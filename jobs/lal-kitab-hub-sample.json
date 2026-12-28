@@ -9,7 +9,7 @@
   "overlay_position": "center",
   "scenes": [
     {
-      "image": "samples/lal-kitab-hub/image-01.jpg",
+      "image": "samples/lal-kitab-hub/image-01.png",
       "overlay_text": "கடன் தொல்லை தீர",
       "ken_burns": {
         "mode": "zoom-in",
@@ -17,7 +17,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-02.jpg",
+      "image": "samples/lal-kitab-hub/image-02.png",
       "overlay_text": "லால் கிதாப் பரிகாரங்கள்",
       "ken_burns": {
         "mode": "zoom-out",
@@ -25,7 +25,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-03.jpg",
+      "image": "samples/lal-kitab-hub/image-03.png",
       "overlay_text": "செவ்வாய் மாலை 6 மணி",
       "ken_burns": {
         "mode": "zoom-in",
@@ -33,7 +33,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-04.jpg",
+      "image": "samples/lal-kitab-hub/image-04.png",
       "overlay_text": "செம்பு பாத்திரம் · நீர் · வெல்லம்",
       "ken_burns": {
         "mode": "zoom-out",
@@ -41,7 +41,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-05.jpg",
+      "image": "samples/lal-kitab-hub/image-05.png",
       "overlay_text": "மேற்கு மூலை",
       "ken_burns": {
         "mode": "zoom-in",
@@ -49,7 +49,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-06.jpg",
+      "image": "samples/lal-kitab-hub/image-06.png",
       "overlay_text": "புதன் காலை சூரிய உதயம்",
       "ken_burns": {
         "mode": "zoom-out",
@@ -57,7 +57,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-07.jpg",
+      "image": "samples/lal-kitab-hub/image-07.png",
       "overlay_text": "ஐந்து வெற்றிலை · பச்சை கற்பூரம்",
       "ken_burns": {
         "mode": "zoom-in",
@@ -65,7 +65,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-08.jpg",
+      "image": "samples/lal-kitab-hub/image-08.png",
       "overlay_text": "ஓடும் நீரில் விடுங்கள்",
       "ken_burns": {
         "mode": "zoom-out",
@@ -73,7 +73,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-09.jpg",
+      "image": "samples/lal-kitab-hub/image-09.png",
       "overlay_text": "வெள்ளி மாலை",
       "ken_burns": {
         "mode": "zoom-in",
@@ -81,7 +81,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-10.jpg",
+      "image": "samples/lal-kitab-hub/image-10.png",
       "overlay_text": "இரண்டு நெய் தீபங்கள்",
       "ken_burns": {
         "mode": "zoom-out",
@@ -89,7 +89,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-11.jpg",
+      "image": "samples/lal-kitab-hub/image-11.png",
       "overlay_text": "மகாலட்சுமி · கற்கண்டு",
       "ken_burns": {
         "mode": "zoom-in",
@@ -97,7 +97,7 @@
       }
     },
     {
-      "image": "samples/lal-kitab-hub/image-12.jpg",
+      "image": "samples/lal-kitab-hub/image-12.png",
       "overlay_text": "bkbhakti.com",
       "ken_burns": {
         "mode": "zoom-out",
