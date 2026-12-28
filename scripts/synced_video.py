@@ -171,14 +171,12 @@ def render_synced_job(r: Any, job_path: Path, job: dict[str, Any], output_dir: P
                         f"[bgsrc]scale={width}:{height}:force_original_aspect_ratio=increase,"
                         f"crop={width}:{height},boxblur=24:2,eq=brightness=-0.12[bg]"
                     )
-                    # Show a wider central area: use the full source width when requested,
-                    # otherwise retain a square central region for a larger, readable subject.
+                    # Preserve the entire landscape action; the blurred background fills the vertical frame.
                     filters.append(
-                    f"[fgsrc]crop='trunc(min(iw,ih*0.9)/2)*2':ih:'(iw-ow)*{focus:.4f}':0,"
-                        f"scale={width}:-2:flags=lanczos,unsharp=5:5:0.5:5:5:0[fg]"
+                        f"[fgsrc]scale={width}:-2:flags=lanczos,unsharp=5:5:0.5:5:5:0[fg]"
                     )
                     filters.append("[bg][fg]overlay=0:(H-h)/2,setsar=1,format=rgb24[base0]")
-                    framing = "landscape clip, wide central crop over blurred moving background"
+                    framing = "landscape clip, full frame over blurred moving background"
                 else:
                     filters.append(
                         pre + f",scale={width}:{height}:force_original_aspect_ratio=increase:flags=lanczos,"

@@ -632,7 +632,7 @@ def render_text_overlay(
     elif position == "bottom":
         y = int(height * 0.68) - block_height
     elif position == "lower":
-        y = int(height * (0.77 if height > width else 0.88)) - block_height
+        y = int(height * (0.75 if height > width else 0.88)) - block_height
     else:
         y = (height - block_height) // 2
 

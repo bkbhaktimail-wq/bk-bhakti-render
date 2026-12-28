@@ -125,8 +125,7 @@
       "video": "https://maas-watermark-prod-new.cn-wlcb.ufileos.com/202612290105102a940d9c1fc94f5d_watermark.mp4?UCloudPublicKey=TOKEN_6df395df-5d8c-4f69-90f8-a4fe46088958&Signature=y7PShTlkmcSMIJnYeMpK21fOpJk%3D&Expires=1798563911",
       "video_fallback": "samples/lal-kitab-real-video-v3/video-10.mp4",
       "video_provider": "NovAI",
-      "video_prompt": "Cinematic vertical video of a South Indian woman in her home prayer room at evening, lighting two small brass ghee lamps one after another with a thin burning wick. Exactly two golden flames come alive and flicker. Warm colorful evening atmosphere, centered close-up. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details.",
-      "crop_x": 0.62
+      "video_prompt": "Cinematic vertical video of a South Indian woman in her home prayer room at evening, lighting two small brass ghee lamps one after another with a thin burning wick. Exactly two golden flames come alive and flicker. Warm colorful evening atmosphere, centered close-up. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     },
     {
       "start": 47.61,
@@ -148,5 +147,6 @@
       "type": "website"
     }
   ],
-  "output": "output/lal-kitab-real-video-v3.mp4"
+  "output": "output/lal-kitab-real-video-v3.mp4",
+  "revision": 2
 }
