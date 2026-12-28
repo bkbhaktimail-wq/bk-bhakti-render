@@ -1136,7 +1136,153 @@ def load_job(job_path: Path) -> dict[str, Any]:
     return data
 
 
+
+# --- Shorts opening cover frame (Tamil + BK Bhakti logo thumbnail) ---
+# YouTube Shorts on mobile ignore API-uploaded custom thumbnails and show a frame
+# from the video, so every 9:16 Short starts with its own thumbnail held on screen.
+# Long 16:9 videos keep a separate uploaded custom thumbnail and are never changed.
+OPENING_COVER_REQUESTED_SECONDS = 0.35
+# 0.35s is 10.5 frames at 30 fps. Use 11 frames (0.3667s) so the cover is still on
+# screen at 0.35s and the cut lands exactly on a frame boundary.
+OPENING_COVER_FRAMES = math.ceil(OPENING_COVER_REQUESTED_SECONDS * FPS - 1e-9)
+OPENING_COVER_SECONDS = OPENING_COVER_FRAMES / FPS
+SHORTS_MAX_SECONDS = 60.0
+
+
+def _job_flag(value: Any, default: bool) -> bool:
+    if value is None:
+        return default
+    if isinstance(value, str):
+        return value.strip().lower() not in {"0", "false", "no", "off", ""}
+    return bool(value)
+
+
+def wants_opening_cover(job: dict[str, Any], fmt_name: str, width: int, height: int) -> bool:
+    is_short = fmt_name == "short" or width < height
+    if fmt_name == "long" or width >= height or not is_short:
+        return False
+    flag = job.get("include_opening_thumbnail", job.get("includeOpeningThumbnail"))
+    return _job_flag(flag, True)
+
+
+def prepend_opening_cover(
+    video_path: Path,
+    thumbnail_path: Path,
+    *,
+    width: int,
+    height: int,
+    audio_bitrate: str,
+    dest: Path,
+) -> None:
+    """Put OPENING_COVER_FRAMES of the thumbnail in front of the finished video.
+
+    The picture (including burned-in captions) and the voiceover are both delayed by
+    exactly the same cover length, so narration starts only after the cover and every
+    caption stays locked to the words it belongs to. Nothing from the voiceover is cut.
+    """
+    if not thumbnail_path.is_file():
+        raise RenderError(f"Short thumbnail missing for opening cover: {thumbnail_path}")
+    delay_samples = round(OPENING_COVER_SECONDS * AUDIO_RATE)
+    filters = [
+        f"[0:v]scale={width}:{height}:force_original_aspect_ratio=increase:flags=lanczos,"
+        f"crop={width}:{height},setsar=1,fps={FPS},trim=end_frame={OPENING_COVER_FRAMES},"
+        f"setpts=PTS-STARTPTS,{NORMALIZE}[cover]",
+        f"[1:v]fps={FPS},setpts=PTS-STARTPTS,{NORMALIZE}[main]",
+        "[cover][main]concat=n=2:v=1:a=0[v]",
+        f"[1:a]aformat=sample_fmts=fltp:sample_rates={AUDIO_RATE}:channel_layouts=stereo,"
+        f"adelay=delays={delay_samples}S:all=1,asetpts=PTS-STARTPTS[a]",
+    ]
+    run([
+        "ffmpeg", "-y",
+        "-loop", "1", "-framerate", str(FPS), "-i", str(thumbnail_path),
+        "-i", str(video_path),
+        "-filter_complex", ";".join(filters),
+        "-map", "[v]", "-map", "[a]",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+        *COLOR_ARGS,
+        "-r", str(FPS),
+        "-c:a", "aac", "-b:a", audio_bitrate,
+        "-ar", str(AUDIO_RATE), "-ac", str(AUDIO_CHANNELS),
+        "-movflags", "+faststart",
+        str(dest),
+    ])
+
+
+def apply_short_opening_cover(job_path: Path, report: dict[str, Any]) -> dict[str, Any]:
+    job = load_job(job_path.resolve())
+    fmt_name = str(report.get("format") or normalize_format(str(job.get("format") or "short")))
+    width = int(report.get("width") or FORMATS[fmt_name]["width"])
+    height = int(report.get("height") or FORMATS[fmt_name]["height"])
+    output_path = Path(str(report["file"]))
+    if not wants_opening_cover(job, fmt_name, width, height):
+        report["opening_thumbnail"] = {
+            "enabled": False,
+            "reason": "long 16:9 videos use a separate uploaded thumbnail"
+            if (fmt_name == "long" or width >= height)
+            else "include_opening_thumbnail is false",
+        }
+        write_json(output_path.with_suffix(".qc.json"), report)
+        return report
+
+    thumbnail_path = output_path.with_name(output_path.stem + "-thumb.png")
+    content_duration = media_duration(output_path)
+    tmp_dest = output_path.with_name(output_path.stem + ".opening-cover.mp4")
+    try:
+        prepend_opening_cover(
+            output_path,
+            thumbnail_path,
+            width=width,
+            height=height,
+            audio_bitrate=str(FORMATS[fmt_name]["audio_bitrate"]),
+            dest=tmp_dest,
+        )
+        tmp_dest.replace(output_path)
+    finally:
+        if tmp_dest.exists():
+            tmp_dest.unlink()
+
+    expected = report.get("expected_duration")
+    expected_total = (float(expected) if expected is not None else content_duration) + OPENING_COVER_SECONDS
+    refreshed = qc_report(
+        output_path,
+        expected_width=width,
+        expected_height=height,
+        expected_duration=expected_total,
+        expected_audio_bitrate=str(FORMATS[fmt_name]["audio_bitrate"]),
+    )
+    refreshed["checks"]["shorts_within_60s"] = float(refreshed["duration"]) <= SHORTS_MAX_SECONDS + 0.05
+    refreshed["ok"] = all(refreshed["checks"].values())
+    for key, value in report.items():
+        if key not in refreshed:
+            refreshed[key] = value
+    refreshed["opening_thumbnail"] = {
+        "enabled": True,
+        "thumbnail": thumbnail_path.name,
+        "frames": OPENING_COVER_FRAMES,
+        "seconds": round(OPENING_COVER_SECONDS, 6),
+        "requested_seconds": OPENING_COVER_REQUESTED_SECONDS,
+        "audio_shift_seconds": round(OPENING_COVER_SECONDS, 6),
+        "caption_shift_seconds": round(OPENING_COVER_SECONDS, 6),
+        "content_duration": round(content_duration, 3),
+    }
+    write_json(output_path.with_suffix(".qc.json"), refreshed)
+    print(
+        f"Shorts opening cover: {OPENING_COVER_FRAMES} frames "
+        f"({OPENING_COVER_SECONDS:.4f}s) of {thumbnail_path.name} prepended; "
+        f"voiceover and captions shifted by the same amount."
+    )
+    print_qc(refreshed)
+    if not refreshed["ok"]:
+        raise RenderError(f"QC failed after adding the Shorts opening cover: {output_path}")
+    return refreshed
+
+
 def render_job(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]:
+    report = _render_job_content(job_path, output_dir)
+    return apply_short_opening_cover(job_path, report)
+
+
+def _render_job_content(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]:
     require_tools()
     job_path = job_path.resolve()
     job = load_job(job_path)
