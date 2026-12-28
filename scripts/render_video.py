@@ -523,6 +523,40 @@ def tamil_only(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def add_short_thumbnail_logo(image: Image.Image) -> Image.Image:
+    """Overlay the official circular BK Bhakti badge in the top-right corner."""
+    logo_path = Path(__file__).resolve().parents[1] / "assets" / "logo-512.jpg"
+    if not logo_path.is_file():
+        raise RenderError("Official BK Bhakti logo is missing: assets/logo-512.jpg")
+    width, height = image.size
+    diameter = max(48, round(width * 0.164))
+    margin_x = round(width * 0.052)
+    margin_y = round(height * 0.031)
+    scale = 3
+    size = diameter * scale
+    badge = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(badge)
+    ring = max(2, round(diameter * 0.028)) * scale
+    bd.ellipse((0, 0, size - 1, size - 1), fill=(232, 184, 72, 255))
+    bd.ellipse((ring, ring, size - 1 - ring, size - 1 - ring), fill=(255, 255, 255, 255))
+    with Image.open(logo_path) as source:
+        logo = source.convert("RGB")
+    # Trim the white margin so the temple and brand name remain legible.
+    from PIL import ImageChops
+    diff = ImageChops.difference(logo, Image.new("RGB", logo.size, (255, 255, 255))).convert("L")
+    bbox = diff.point(lambda v: 255 if v > 35 else 0).getbbox()
+    if bbox:
+        logo = logo.crop(bbox)
+    limit = round(size * 0.70)
+    ratio = min(limit / logo.width, limit / logo.height)
+    logo = logo.resize((max(1, round(logo.width * ratio)), max(1, round(logo.height * ratio))), Image.Resampling.LANCZOS)
+    badge.paste(logo, ((size - logo.width) // 2, (size - logo.height) // 2))
+    badge = badge.resize((diameter, diameter), Image.Resampling.LANCZOS)
+    result = image.convert("RGBA")
+    result.alpha_composite(badge, (width - diameter - margin_x, margin_y))
+    return result
+
+
 def render_thumbnail(job: dict[str, Any], source: Path, width: int, height: int, dest: Path) -> dict[str, Any]:
     if is_video_file(source):
         with tempfile.TemporaryDirectory(prefix="bk-thumb-") as tmp:
@@ -592,6 +626,9 @@ def render_thumbnail(job: dict[str, Any], source: Path, width: int, height: int,
         centered_text(draw, line, y, small, width, (255, 250, 235, 255), 4)
         y += sub_h
 
+    if portrait:
+        image = add_short_thumbnail_logo(image)
+
     dest.parent.mkdir(parents=True, exist_ok=True)
     image.convert("RGB").save(dest, "PNG", optimize=True)
     return {"file": dest.name, "text": [problem, subtitle], "width": width, "height": height}
@@ -651,7 +688,7 @@ def render_text_overlay(
     cursor_y = y
     for line, line_height, line_width in zip(lines, heights, widths):
         x = (width - line_width) // 2
-        if tamil and re.search(r"[A-Za-z0-9]", line):
+        if tamil and re.search(r"[A-Za-z0-9&·—–•₹/+|%]", line):
             latin = load_font(LATIN_FONT_CANDIDATES, font_size)
             segments = mixed_segments(line, font, latin)
             total_width = sum(draw.textlength(part, font=f) for part, f in segments)
@@ -679,8 +716,8 @@ def render_text_overlay(
 def mixed_segments(text: str, tamil_font, latin_font):
     if not contains_tamil(text):
         return [(text, latin_font)]
-    parts = re.findall(r"[A-Za-z0-9][A-Za-z0-9./:@_%+?=&-]*|[^A-Za-z0-9]+", text)
-    return [(part, latin_font if re.match(r"[A-Za-z0-9]", part) else tamil_font) for part in parts]
+    parts = re.findall(r"[A-Za-z0-9&·—–•₹/+|%]+(?:[./:@_%+?=&-][A-Za-z0-9&·—–•₹/+|%]*)*|[^A-Za-z0-9&·—–•₹/+|%]+", text)
+    return [(part, latin_font if re.match(r"[A-Za-z0-9&·—–•₹/+|%]", part) else tamil_font) for part in parts]
 
 
 def render_website_badge(width: int, height: int, dest: Path, *, short: bool) -> None:
