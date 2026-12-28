@@ -631,6 +631,8 @@ def render_text_overlay(
         y = int(height * 0.12)
     elif position == "bottom":
         y = int(height * 0.68) - block_height
+    elif position == "lower":
+        y = int(height * (0.77 if height > width else 0.88)) - block_height
     else:
         y = (height - block_height) // 2
 
@@ -1101,6 +1103,9 @@ def render_job(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]
     require_tools()
     job_path = job_path.resolve()
     job = load_job(job_path)
+    if job.get("synced"):
+        from synced_video import render_synced_job
+        return render_synced_job(sys.modules[__name__], job_path, job, output_dir)
     job_dir = job_path.parent
     fmt_name = normalize_format(str(job.get("format") or "short"))
     fmt = FORMATS[fmt_name]
