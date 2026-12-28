@@ -221,6 +221,384 @@ def wrap_text(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont
     return lines
 
 
+
+# --- Animated video, website outro, and thumbnail support ---
+import base64
+import io
+import ipaddress
+import random
+import re
+import socket
+import urllib.parse
+import urllib.request
+
+VIDEO_EXTENSIONS = {".mp4", ".mov", ".webm", ".m4v", ".mkv", ".avi"}
+NORMALIZE = (
+    "scale=out_range=tv:out_color_matrix=bt709,format=yuv420p,"
+    "setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709,"
+    "setsar=1,settb=AVTB"
+)
+COLOR_ARGS = [
+    "-pix_fmt", "yuv420p", "-color_range", "tv",
+    "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+]
+
+TAMIL_FONT_CANDIDATES += [
+    Path.home() / ".fonts" / "NotoSansTamil-Bold.ttf",
+    Path("/usr/share/fonts/truetype/sand-box/google/Hind Madurai/HindMadurai-Bold.ttf"),
+]
+
+
+def clean_caption(text: str) -> str:
+    text = str(text or "")
+    text = re.sub(r"\s*[·•‧∙⋅・●▪◆]\s*", ", ", text)
+    text = re.sub(r"[\u200b\ufeff\ufffd\u25a1\u25af]", "", text)
+    text = text.replace("–", "-").replace("—", "-")
+    depth = 0
+    chars = []
+    for ch in text:
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            if depth == 0:
+                continue
+            depth -= 1
+        chars.append(ch)
+    text = "".join(chars) + ")" * depth
+    text = re.sub(r"\(\s*\)", "", text)
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r"(?:,\s*){2,}", ", ", text)
+    return text.strip(" ,\t")
+
+
+def validate_remote_url(url: str) -> None:
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+        raise RenderError("Remote media must use a public HTTPS URL.")
+    try:
+        addresses = socket.getaddrinfo(parsed.hostname, parsed.port or 443, type=socket.SOCK_STREAM)
+    except OSError as exc:
+        raise RenderError(f"Could not resolve media host: {parsed.hostname}") from exc
+    for address in addresses:
+        ip = ipaddress.ip_address(address[4][0])
+        if not ip.is_global:
+            raise RenderError("Remote media host is not public.")
+
+
+class SafeRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        validate_remote_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def download_media(url: str, dest: Path) -> Path:
+    validate_remote_url(url)
+    opener = urllib.request.build_opener(SafeRedirect())
+    request = urllib.request.Request(url, headers={"User-Agent": "BK-Bhakti-Renderer/2.0"})
+    limit = 150 * 1024 * 1024
+    total = 0
+    try:
+        with opener.open(request, timeout=45) as response, dest.open("wb") as handle:
+            while True:
+                chunk = response.read(1024 * 1024)
+                if not chunk:
+                    break
+                total += len(chunk)
+                if total > limit:
+                    raise RenderError("Remote media exceeds 150 MB.")
+                handle.write(chunk)
+    except Exception:
+        dest.unlink(missing_ok=True)
+        raise
+    if total == 0:
+        raise RenderError("Remote media is empty.")
+    return dest
+
+
+def resolve_media(raw: str, job_dir: Path, tmp_dir: Path, label: str) -> Path:
+    if raw.startswith(("https://", "http://")):
+        suffix = Path(urllib.parse.urlparse(raw).path).suffix.lower()
+        if not re.fullmatch(r"\.[a-z0-9]{1,5}", suffix):
+            suffix = ".bin"
+        return download_media(raw, tmp_dir / f"download-{label}{suffix}")
+    return resolve_path(raw, job_dir)
+
+
+def is_video_file(path: Path) -> bool:
+    if path.suffix.lower() in VIDEO_EXTENSIONS:
+        return True
+    try:
+        with path.open("rb") as handle:
+            head = handle.read(16)
+        return head[4:8] == b"ftyp" or head[:4] == b"\x1aE\xdf\xa3"
+    except OSError:
+        return False
+
+
+def encode_args(crf: int = 18) -> list[str]:
+    return ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), *COLOR_ARGS, "-an"]
+
+
+def make_light_overlay(width: int, height: int, tmp_dir: Path) -> tuple[Path, Path]:
+    """Create seamless, transparent golden sparkle and warm light-leak layers."""
+    sparkle_path = tmp_dir / "golden-sparkles.png"
+    leak_path = tmp_dir / "warm-light.png"
+    sw, sh = width // 2, height // 2
+    rng = random.Random(108)
+    layer = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
+    glow = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    g = ImageDraw.Draw(glow)
+    for _ in range(65):
+        x = rng.uniform(0, sw)
+        y = rng.uniform(0, sh)
+        radius = rng.choice([0.8, 1.0, 1.3, 1.7, 2.2, 3.0])
+        alpha = rng.randint(100, 220)
+        for oy in (-sh, 0, sh):
+            yy = y + oy
+            if -15 <= yy <= sh + 15:
+                gr = radius * 3.5
+                g.ellipse((x-gr, yy-gr, x+gr, yy+gr), fill=(255, 184, 55, int(alpha * 0.55)))
+                d.ellipse((x-radius, yy-radius, x+radius, yy+radius), fill=(255, 226, 145, alpha))
+                if radius >= 2.2:
+                    arm = radius * 2.8
+                    d.line((x-arm, yy, x+arm, yy), fill=(255, 230, 160, int(alpha*.7)), width=1)
+                    d.line((x, yy-arm, x, yy+arm), fill=(255, 230, 160, int(alpha*.7)), width=1)
+    glow = glow.filter(ImageFilter.GaussianBlur(3))
+    layer = Image.alpha_composite(glow, layer).resize((width, height), Image.Resampling.LANCZOS)
+    tiled = Image.new("RGBA", (width, height * 2))
+    tiled.paste(layer, (0, 0))
+    tiled.paste(layer, (0, height))
+    tiled.save(sparkle_path)
+
+    lw, lh = 160, 160
+    leak = Image.new("RGBA", (lw, lh), (255, 170, 60, 0))
+    pixels = leak.load()
+    for y in range(lh):
+        for x in range(lw):
+            a = math.exp(-(((x / lw - .15) / .48) ** 2 + ((y / lh - .2) / .55) ** 2))
+            b = math.exp(-(((x / lw - .95) / .35) ** 2 + ((y / lh - .8) / .4) ** 2))
+            pixels[x, y] = (255, 177, 65, int(48 * a + 30 * b))
+    leak.resize((width, height), Image.Resampling.BICUBIC).save(leak_path)
+    return sparkle_path, leak_path
+
+
+def centered_text(draw, text, y, font, width, fill, stroke=0, center_x=None):
+    cx = width / 2 if center_x is None else center_x
+    box = draw.textbbox((0, 0), text, font=font, stroke_width=stroke)
+    x = cx - (box[2] - box[0]) / 2 - box[0]
+    draw.text((x, y - box[1]), text, font=font, fill=fill,
+              stroke_width=stroke, stroke_fill=(35, 12, 5, 255) if stroke else None)
+
+
+def fit_font(text: str, candidates: list[Path], size: int, max_width: int):
+    while size > 18:
+        font = load_font(candidates, size)
+        if font.getlength(text) <= max_width:
+            return font
+        size -= 2
+    return load_font(candidates, size)
+
+
+def render_website_outro(width: int, height: int, duration: float, dest: Path, tmp_dir: Path,
+                         screenshot: Path | None = None) -> None:
+    screenshot = screenshot or (REPO_ROOT / "assets" / "bkbhakti-mobile-home.png")
+    if not screenshot.is_file():
+        raise RenderError(f"Website outro screenshot not found: {screenshot}")
+    portrait = height > width
+    frames = max(1, round(duration * FPS))
+
+    # Warm devotional background.
+    small = Image.new("RGB", (120, 120))
+    pix = small.load()
+    for y in range(120):
+        for x in range(120):
+            glow = math.exp(-(((x-60)/65)**2 + ((y-62)/65)**2))
+            pix[x, y] = (int(43 + 100*glow), int(12 + 43*glow), int(12 + 12*glow))
+    background = small.resize((width, height), Image.Resampling.BICUBIC).convert("RGBA")
+
+    if portrait:
+        screen_w = 650
+        screen_h = 1320
+        phone_x = (width - screen_w) // 2
+        phone_y = 365
+        text_center = width / 2
+        text_width = width - 100
+        title_y, tag_y = 105, 245
+    else:
+        screen_h = 960
+        screen_w = 466
+        phone_x = int(width * .64)
+        phone_y = (height - screen_h) // 2
+        text_center = width * .32
+        text_width = int(width * .53)
+        title_y, tag_y = 390, 535
+
+    draw = ImageDraw.Draw(background)
+    title_font = fit_font("bkbhakti.com", LATIN_FONT_CANDIDATES, 112 if portrait else 116, text_width)
+    tag_font = fit_font("All Devotional Products in One Place", LATIN_FONT_CANDIDATES, 43 if portrait else 43, text_width)
+    centered_text(draw, "bkbhakti.com", title_y, title_font, width, (255, 220, 125, 255), 2, text_center)
+    centered_text(draw, "All Devotional Products in One Place", tag_y, tag_font, width, (255, 248, 230, 255), 0, text_center)
+
+    if not portrait:
+        d = ImageDraw.Draw(background)
+        line_y = 625
+        d.rounded_rectangle((text_center-150, line_y, text_center+150, line_y+4), radius=2, fill=(232, 184, 92, 220))
+
+    bezel = 16
+    margin = 65
+    pw, ph = screen_w + 2*bezel, screen_h + 2*bezel
+    phone = Image.new("RGBA", (pw + 2*margin, ph + 2*margin), (0, 0, 0, 0))
+    glow = Image.new("RGBA", phone.size, (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    gd.rounded_rectangle((margin-8, margin-8, margin+pw+8, margin+ph+8), radius=65, fill=(255, 190, 65, 175))
+    phone = Image.alpha_composite(phone, glow.filter(ImageFilter.GaussianBlur(25)))
+    pd = ImageDraw.Draw(phone)
+    pd.rounded_rectangle((margin, margin, margin+pw, margin+ph), radius=57,
+                         fill=(20, 18, 17, 255), outline=(255, 220, 145, 255), width=4)
+    pd.rounded_rectangle((margin+6, margin+6, margin+pw-6, margin+ph-6), radius=51,
+                         outline=(100, 83, 59, 255), width=2)
+
+    with Image.open(screenshot) as source:
+        page = source.convert("RGB")
+    scaled_h = max(screen_h, round(page.height * screen_w / page.width))
+    page = page.resize((screen_w, scaled_h), Image.Resampling.LANCZOS)
+    mask = Image.new("L", (screen_w, screen_h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, screen_w-1, screen_h-1), radius=42, fill=255)
+
+    # Show a readable portion of the homepage rather than racing through the entire page.
+    max_scroll = min(page.height - screen_h, int(screen_h * 2.25))
+    rng = random.Random(21)
+    particles = [(rng.random()*width, rng.random()*height, rng.uniform(1.5, 4), rng.uniform(25, 85), rng.random()*6.28)
+                 for _ in range(42)]
+
+    cmd = [
+        "ffmpeg", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{width}x{height}",
+        "-r", str(FPS), "-i", "pipe:0", "-vf", NORMALIZE,
+        "-frames:v", str(frames), *encode_args(), str(dest)
+    ]
+    with tempfile.TemporaryFile() as errors:
+        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=errors)
+        try:
+            assert proc.stdin is not None
+            for n in range(frames):
+                t = n / FPS
+                p = n / max(1, frames - 1)
+                # Hold at the beginning and end, with smooth scrolling between.
+                q = min(1.0, max(0.0, (p - .10) / .78))
+                eased = q*q*(3-2*q)
+                top = int(round(max_scroll * eased))
+                screen = page.crop((0, top, screen_w, top + screen_h))
+                current_phone = phone.copy()
+                current_phone.paste(screen, (margin+bezel, margin+bezel), mask)
+
+                frame = background.copy()
+                fd = ImageDraw.Draw(frame)
+                for x, y, radius, speed, phase in particles:
+                    yy = (y - speed*t) % height
+                    xx = x + math.sin(t*1.4 + phase)*9
+                    alpha = int(100 + 100*(.5+.5*math.sin(t*3+phase)))
+                    fd.ellipse((xx-radius, yy-radius, xx+radius, yy+radius), fill=(255, 218, 130, alpha))
+
+                entrance = min(1.0, t / .65)
+                entrance = 1 - (1-entrance)**3
+                offset = int(round((1-entrance) * 110))
+                frame.alpha_composite(current_phone, (phone_x-bezel-margin, phone_y-bezel-margin+offset))
+                proc.stdin.write(frame.convert("RGB").tobytes())
+            proc.stdin.close()
+            code = proc.wait()
+        except Exception:
+            proc.kill()
+            proc.wait()
+            raise
+        if code != 0:
+            errors.seek(0)
+            raise RenderError("Website outro encoding failed:\n" + errors.read().decode("utf-8", "replace"))
+
+
+def tamil_only(text: str) -> str:
+    text = re.sub(r"(?i)(?:https?://)?(?:www\.)?bkbhakti\.com\S*", " ", str(text or ""))
+    text = re.sub(r"https?://\S+", " ", text)
+    text = "".join(ch if ("\u0b80" <= ch <= "\u0bff" or ch in " ?!") else " " for ch in text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def render_thumbnail(job: dict[str, Any], source: Path, width: int, height: int, dest: Path) -> dict[str, Any]:
+    if is_video_file(source):
+        with tempfile.TemporaryDirectory(prefix="bk-thumb-") as tmp:
+            frame = Path(tmp) / "frame.png"
+            run(["ffmpeg", "-y", "-i", str(source), "-frames:v", "1", str(frame)])
+            with Image.open(frame) as im:
+                image = cover_resize(im, width, height)
+    else:
+        with Image.open(source) as im:
+            image = cover_resize(im, width, height)
+
+    series = str(job.get("series") or "").lower()
+    title = str(job.get("title") or "")
+    is_lal_kitab = "lal-kitab" in series or "lal_kitab" in series or "லால் கிதாப்" in title
+    explicit = job.get("thumbnail_problem")
+    candidates = [explicit, title]
+    scenes = job.get("scenes") or job.get("plates") or []
+    if scenes and isinstance(scenes[0], dict):
+        candidates.append(scenes[0].get("overlay_text", ""))
+
+    problem = ""
+    for candidate in candidates:
+        if not candidate:
+            continue
+        value = str(candidate)
+        value = re.split(r"[·|—–]|\s+-\s+", value)[0]
+        value = value.replace("லால் கிதாப் பரிகாரங்கள்", "")
+        problem = tamil_only(value)
+        if problem:
+            break
+    if not problem:
+        problem = "மன அமைதி பெற" if is_lal_kitab else "இனிய தினசரி வழிபாடு"
+
+    portrait = height > width
+    shade = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shade)
+    start = int(height * (.43 if portrait else .20))
+    for y in range(start, height):
+        alpha = int(205 * min(1.0, (y-start) / max(1, height*.25)))
+        sd.line((0, y, width, y), fill=(24, 8, 2, alpha))
+    image = Image.alpha_composite(image.convert("RGBA"), shade)
+    draw = ImageDraw.Draw(image)
+
+    def fitted_lines(text, initial, max_lines):
+        size = initial
+        while True:
+            font = load_font(TAMIL_FONT_CANDIDATES, size)
+            lines = wrap_text(draw, text, font, int(width*.86))
+            if (len(lines) <= max_lines and all(draw.textlength(line, font=font) <= width*.86 for line in lines)) or size <= 30:
+                return font, lines, size
+            size -= 4
+
+    big, lines, size = fitted_lines(problem, 112 if portrait else 104, 3)
+    subtitle = "லால் கிதாப் பரிகாரங்கள்" if is_lal_kitab else "பி கே பக்தி"
+    small, sublines, subsize = fitted_lines(subtitle, 78 if portrait else 76, 1)
+    line_h = int(size*1.45)
+    sub_h = int(subsize*1.45)
+    total = len(lines)*line_h + 55 + len(sublines)*sub_h
+    y = int(height*(.72 if portrait else .62) - total/2)
+    for line in lines:
+        centered_text(draw, line, y, big, width, (255, 216, 85, 255), 5)
+        y += line_h
+    y += 12
+    draw.rounded_rectangle((width*.35, y, width*.65, y+5), radius=2, fill=(255, 211, 112, 230))
+    y += 43
+    for line in sublines:
+        centered_text(draw, line, y, small, width, (255, 250, 235, 255), 4)
+        y += sub_h
+
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    image.convert("RGB").save(dest, "PNG", optimize=True)
+    return {"file": dest.name, "text": [problem, subtitle], "width": width, "height": height}
+
+# --- End animated support ---
+
+
 def render_text_overlay(
     text: str,
     width: int,
@@ -229,6 +607,7 @@ def render_text_overlay(
     *,
     position: str = "center",
 ) -> None:
+    text = clean_caption(text)
     overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
     tamil = contains_tamil(text)
@@ -236,6 +615,10 @@ def render_text_overlay(
     font = load_font(TAMIL_FONT_CANDIDATES if tamil else LATIN_FONT_CANDIDATES, font_size)
     max_width = int(width * 0.86)
     lines = wrap_text(draw, text.strip(), font, max_width)
+    while font_size > 28 and any(draw.textlength(line, font=font) > max_width for line in lines):
+        font_size -= 2
+        font = load_font(TAMIL_FONT_CANDIDATES if tamil else LATIN_FONT_CANDIDATES, font_size)
+        lines = wrap_text(draw, text.strip(), font, max_width)
     line_gap = int(font_size * 0.28)
     heights = []
     widths = []
@@ -266,17 +649,36 @@ def render_text_overlay(
     cursor_y = y
     for line, line_height, line_width in zip(lines, heights, widths):
         x = (width - line_width) // 2
-        draw.text(
-            (x, cursor_y),
-            line,
-            font=font,
-            fill=(255, 248, 235, 255),
-            stroke_width=3,
-            stroke_fill=(20, 12, 8, 230),
-        )
+        if tamil and re.search(r"[A-Za-z0-9]", line):
+            latin = load_font(LATIN_FONT_CANDIDATES, font_size)
+            segments = mixed_segments(line, font, latin)
+            total_width = sum(draw.textlength(part, font=f) for part, f in segments)
+            x = (width-total_width)/2
+            baseline = cursor_y + font.getmetrics()[0]
+            for part, f in segments:
+                draw.text((x, baseline), part, font=f, fill=(255,248,235,255),
+                          stroke_width=3, stroke_fill=(20,12,8,230), anchor="ls")
+                x += draw.textlength(part, font=f)
+        else:
+            draw.text(
+                (x, cursor_y),
+                line,
+                font=font,
+                fill=(255, 248, 235, 255),
+                stroke_width=3,
+                stroke_fill=(20, 12, 8, 230),
+            )
         cursor_y += line_height + line_gap
 
     overlay.save(dest, "PNG")
+
+
+
+def mixed_segments(text: str, tamil_font, latin_font):
+    if not contains_tamil(text):
+        return [(text, latin_font)]
+    parts = re.findall(r"[A-Za-z0-9][A-Za-z0-9./:@_%+?=&-]*|[^A-Za-z0-9]+", text)
+    return [(part, latin_font if re.match(r"[A-Za-z0-9]", part) else tamil_font) for part in parts]
 
 
 def render_website_badge(width: int, height: int, dest: Path, *, short: bool) -> None:
@@ -328,10 +730,7 @@ def ken_burns_filter(width: int, height: int, duration: float, motion: dict[str,
         pan = str(motion.get("pan") or "")
 
     if mode in {"off", "none", "static"}:
-        return (
-            f"scale={width}:{height}:force_original_aspect_ratio=increase,"
-            f"crop={width}:{height},fps={FPS},setsar=1"
-        )
+        mode = "zoom-in"
 
     src_w = width * 2
     src_h = height * 2
@@ -424,6 +823,7 @@ def plan_scene_durations(
     return durations
 
 
+
 def render_scene_clip(
     *,
     image_path: Path,
@@ -434,58 +834,77 @@ def render_scene_clip(
     overlay_png: Path | None,
     badge_png: Path | None,
     dest: Path,
+    light_overlay: tuple[Path, Path] | None = None,
 ) -> None:
     if not image_path.is_file():
-        raise RenderError(f"Scene image not found: {image_path}")
+        raise RenderError(f"Scene media not found: {image_path}")
 
-    motion_mode = "zoom-in"
-    if motion:
-        motion_mode = str(motion.get("mode") or motion.get("zoom") or "zoom-in")
-    use_zoompan = motion_mode not in {"off", "none", "static"}
-
-    # zoompan expands one still into `d` frames; looping the plate would multiply duration.
-    if use_zoompan:
-        inputs = ["-i", str(image_path)]
+    frames = max(1, int(round(duration * FPS)))
+    if is_video_file(image_path):
+        inputs = ["-stream_loop", "-1", "-i", str(image_path)]
+        base = (
+            f"setpts=PTS-STARTPTS,fps={FPS},"
+            f"scale={width}:{height}:force_original_aspect_ratio=increase:flags=lanczos,"
+            f"crop={width}:{height},setsar=1,format=rgb24"
+        )
     else:
-        inputs = ["-loop", "1", "-i", str(image_path)]
-    filter_parts = [f"[0:v]{ken_burns_filter(width, height, duration, motion)}[base]"]
+        # Decode through Pillow so JPEG full-range metadata cannot leak into the video.
+        normalized = dest.with_suffix(".source.png")
+        with Image.open(image_path) as im:
+            from PIL import ImageOps
+            cover_resize(ImageOps.exif_transpose(im), width, height).save(normalized, "PNG")
+        inputs = ["-i", str(normalized)]
+        base = ken_burns_filter(width, height, duration, motion) + ",format=rgb24"
+
+    filter_parts = [f"[0:v]{base},setpts=PTS-STARTPTS[base]"]
     current = "base"
     next_index = 1
+
+    if light_overlay is not None:
+        sparkles, leak = light_overlay
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(leak)]
+        filter_parts.append(f"[{next_index}:v]format=rgba,fade=t=in:st=0:d=0.5:alpha=1[leak]")
+        filter_parts.append(f"[{current}][leak]overlay=0:0:shortest=1:format=rgb[lit]")
+        current = "lit"
+        next_index += 1
+
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(sparkles)]
+        speed = max(20, int(height * .045))
+        filter_parts.append(
+            f"[{next_index}:v]format=rgba,crop={width}:{height}:x=0:y='mod(t*{speed},{height})'[sparks]"
+        )
+        filter_parts.append(f"[{current}][sparks]overlay=0:0:shortest=1:format=rgb[sparkled]")
+        current = "sparkled"
+        next_index += 1
+
     if overlay_png is not None:
-        inputs += ["-loop", "1", "-i", str(overlay_png)]
-        filter_parts.append(f"[{next_index}:v]format=rgba[txt]")
-        filter_parts.append(f"[{current}][txt]overlay=0:0:format=auto[withtxt]")
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(overlay_png)]
+        fade_out = max(0.0, duration - .25)
+        filter_parts.append(
+            f"[{next_index}:v]format=rgba,fade=t=in:st=0:d=0.22:alpha=1,"
+            f"fade=t=out:st={fade_out:.3f}:d=0.25:alpha=1[txt]"
+        )
+        filter_parts.append(
+            f"[{current}][txt]overlay=x=0:y='if(lt(t,0.3),18*(1-t/0.3),0)':shortest=1:format=rgb[withtxt]"
+        )
         current = "withtxt"
         next_index += 1
+
     if badge_png is not None:
-        inputs += ["-loop", "1", "-i", str(badge_png)]
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(badge_png)]
         filter_parts.append(f"[{next_index}:v]format=rgba[badge]")
-        filter_parts.append(f"[{current}][badge]overlay=0:0:format=auto[withbadge]")
+        filter_parts.append(f"[{current}][badge]overlay=0:0:shortest=1:format=rgb[withbadge]")
         current = "withbadge"
-    filter_parts.append(f"[{current}]format=yuv420p,fps={FPS}[vout]")
-    frames = max(1, int(round(duration * FPS)))
+
+    filter_parts.append(f"[{current}]{NORMALIZE},fps={FPS}[vout]")
     cmd = [
-        "ffmpeg",
-        "-y",
-        *inputs,
-        "-filter_complex",
-        ";".join(filter_parts),
-        "-map",
-        "[vout]",
-        "-frames:v",
-        str(frames),
-        "-c:v",
-        "libx264",
-        "-preset",
-        "veryfast",
-        "-crf",
-        "18",
-        "-pix_fmt",
-        "yuv420p",
-        "-an",
-        str(dest),
+        "ffmpeg", "-y", *inputs,
+        "-filter_complex", ";".join(filter_parts),
+        "-map", "[vout]", "-frames:v", str(frames),
+        *encode_args(), str(dest),
     ]
     run(cmd)
+
 
 
 def assemble_video(
@@ -502,39 +921,36 @@ def assemble_video(
     inputs: list[str] = []
     for clip in clips:
         inputs += ["-i", str(clip)]
-
-    filter_parts: list[str] = []
-    current = "[0:v]"
-    timeline = durations[0]
-    for index in range(1, len(clips)):
-        offset = max(0.0, timeline - crossfade)
-        out = f"[xf{index}]"
-        filter_parts.append(
-            f"{current}[{index}:v]xfade=transition={transition}:duration={crossfade:.3f}:offset={offset:.3f}{out}"
-        )
-        current = out
-        timeline = timeline + durations[index] - crossfade
-    filter_parts.append(f"{current}format=yuv420p,fps={FPS}[vout]")
-    cmd = [
-        "ffmpeg",
-        "-y",
-        *inputs,
-        "-filter_complex",
-        ";".join(filter_parts),
-        "-map",
-        "[vout]",
-        "-c:v",
-        "libx264",
-        "-preset",
-        "veryfast",
-        "-crf",
-        "18",
-        "-pix_fmt",
-        "yuv420p",
-        "-an",
-        str(dest),
+    filters = [
+        f"[{i}:v]setpts=PTS-STARTPTS,fps={FPS},settb=1/{FPS}[n{i}]"
+        for i in range(len(clips))
     ]
-    run(cmd)
+    current = "[n0]"
+    timeline = durations[0]
+    if crossfade <= 0:
+        filters.append("".join(f"[n{i}]" for i in range(len(clips))) + f"concat=n={len(clips)}:v=1:a=0[joined]")
+        current = "[joined]"
+    else:
+        glows = []
+        for index in range(1, len(clips)):
+            offset = max(0.0, timeline-crossfade)
+            out = f"[xf{index}]"
+            chosen = "dissolve" if transition == "fade" and index % 3 == 0 else transition
+            filters.append(
+                f"{current}[n{index}]xfade=transition={chosen}:duration={crossfade:.6f}:offset={offset:.6f}{out}"
+            )
+            current = out
+            mid = offset + crossfade/2
+            half = crossfade/2
+            glows.append(f"if(between(t,{offset:.6f},{offset+crossfade:.6f}),0.045*(1-abs(t-{mid:.6f})/{half:.6f}),0)")
+            timeline += durations[index]-crossfade
+        filters.append(f"{current}eq=brightness='{'+'.join(glows)}':eval=frame[glowing]")
+        current = "[glowing]"
+    filters.append(f"{current}{NORMALIZE},fps={FPS}[vout]")
+    run([
+        "ffmpeg","-y",*inputs,"-filter_complex",";".join(filters),
+        "-map","[vout]",*encode_args(),str(dest)
+    ])
 
 
 def mux_audio(
@@ -562,6 +978,16 @@ def mux_audio(
         "0:v:0",
         "-map",
         "[a]",
+        "-vf",
+        NORMALIZE,
+        "-color_range",
+        "tv",
+        "-colorspace",
+        "bt709",
+        "-color_primaries",
+        "bt709",
+        "-color_trc",
+        "bt709",
         "-c:v",
         "libx264",
         "-preset",
@@ -614,6 +1040,8 @@ def qc_report(
         "width": bool(video and int(video.get("width") or 0) == expected_width),
         "height": bool(video and int(video.get("height") or 0) == expected_height),
         "pix_fmt_yuv420p": bool(video and video.get("pix_fmt") == "yuv420p"),
+        "limited_color_range": bool(video and video.get("color_range") == "tv"),
+        "square_pixels": bool(video and video.get("sample_aspect_ratio") in {"1:1", None}),
         "fps_30": bool(fps is not None and abs(fps - FPS) < 0.05),
         "faststart": mp4_has_faststart(path),
     }
@@ -631,6 +1059,7 @@ def qc_report(
         "video_codec": None if video is None else video.get("codec_name"),
         "audio_codec": None if audio is None else audio.get("codec_name"),
         "pix_fmt": None if video is None else video.get("pix_fmt"),
+        "color_range": None if video is None else video.get("color_range"),
         "fps": None if fps is None else round(fps, 3),
         "audio_bitrate": None if audio is None else audio.get("bit_rate"),
         "expected_audio_bitrate": expected_audio_bitrate,
@@ -702,18 +1131,39 @@ def render_job(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]
     if total_duration <= 0.4:
         raise RenderError("Output duration must be greater than 0.4 seconds.")
 
-    default_crossfade = 0.6 if fmt_name == "long" and len(scenes) > 1 else (0.4 if len(scenes) > 1 else 0.0)
+    scenes = [dict(scene) if isinstance(scene, dict) else scene for scene in scenes]
+    show_outro = bool(job.get("showWebsiteOutro", job.get("show_website_outro", True)))
+    outro_duration = 0.0
+    if show_outro:
+        requested = float(job.get("website_outro_seconds", 6.0))
+        outro_duration = min(6.0, max(5.0, requested))
+        # Preserve the length of very short smoke-test and sample jobs.
+        if total_duration < 12:
+            outro_duration = max(1.0 / FPS, total_duration * .5)
+        outro_duration = round(outro_duration * FPS) / FPS
+        # Replace the old final website-only caption with the actual website showcase.
+        if len(scenes) > 1 and isinstance(scenes[-1], dict):
+            last_text = scene_overlay_text(scenes[-1], job).strip().lower()
+            if last_text in {"bkbhakti.com", "www.bkbhakti.com", "https://bkbhakti.com"}:
+                scenes.pop()
+
+    default_crossfade = 0.6 if fmt_name == "long" else 0.4
     crossfade = float(job.get("crossfade_seconds", default_crossfade))
-    if len(scenes) == 1:
-        crossfade = 0.0
     crossfade = max(0.0, min(crossfade, 1.5))
-    transition = str(job.get("transition") or ("fade" if fmt_name == "short" else "fade"))
-    if fmt_name == "long" and not job.get("transition") and len(scenes) > 1:
-        transition = "fade"
+    main_duration = total_duration - outro_duration if show_outro else total_duration
+    shortest = min(main_duration / max(1, len(scenes)), outro_duration if show_outro else total_duration)
+    crossfade = min(crossfade, max(0.0, shortest / 3))
+    crossfade = round(crossfade * FPS) / FPS
+    if len(scenes) == 1 and not show_outro:
+        crossfade = 0.0
+    transition = str(job.get("transition") or "fade")
+    if not re.fullmatch(r"[a-z]+", transition):
+        raise RenderError(f"Unsupported transition: {transition}")
 
     website_badge = bool(job.get("website_badge", True))
     ken_burns_default = job.get("ken_burns", True)
-    durations = plan_scene_durations(scenes, total_duration, crossfade)
+    durations = plan_scene_durations(scenes, main_duration, crossfade)
+    durations = [max(1, round(d * FPS)) / FPS for d in durations]
 
     job_id = str(job.get("id") or job_path.stem)
     out_dir = Path(output_dir) if output_dir else DEFAULT_OUTPUT_DIR
@@ -731,23 +1181,36 @@ def render_job(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]
             badge_png = tmp_dir / "badge.png"
             render_website_badge(width, height, badge_png, short=(fmt_name == "short"))
 
+        light_overlay = make_light_overlay(width, height, tmp_dir)
         clips: list[Path] = []
-        for index, scene in enumerate(scenes):
-            if not isinstance(scene, dict) or not scene.get("image"):
-                raise RenderError(f"Scene {index} must be an object with an 'image' path.")
-            image_path = resolve_path(str(scene["image"]), job_dir)
-            motion: dict[str, Any] | None
-            if scene.get("ken_burns") is False or ken_burns_default is False:
-                motion = {"mode": "off"}
-            elif isinstance(scene.get("ken_burns"), dict):
-                motion = scene["ken_burns"]
-            elif isinstance(ken_burns_default, dict):
-                motion = ken_burns_default
-            else:
-                cycle = ["zoom-in", "pan-right", "zoom-out", "pan-left"]
-                motion = {"mode": cycle[index % len(cycle)]}
+        scene_report: list[dict[str, Any]] = []
+        thumbnail_source: Path | None = None
+        cycle = ["zoom-in", "pan-right", "zoom-out", "pan-left"]
 
-            overlay_text = scene_overlay_text(scene, job)
+        for index, scene in enumerate(scenes):
+            if not isinstance(scene, dict):
+                raise RenderError(f"Scene {index} must be an object.")
+            video_ref = scene.get("video") or scene.get("videoUrl") or scene.get("video_url") or scene.get("clip")
+            image_ref = scene.get("image") or scene.get("imageUrl") or scene.get("image_url")
+            if not video_ref and not image_ref:
+                generic = scene.get("src") or scene.get("asset")
+                if generic:
+                    image_ref = generic
+            if not video_ref and not image_ref:
+                raise RenderError(f"Scene {index} must include an image or video.")
+
+            motion: dict[str, Any]
+            supplied_motion = scene.get("ken_burns", ken_burns_default)
+            if isinstance(supplied_motion, dict) and str(supplied_motion.get("mode") or supplied_motion.get("zoom") or "") not in {"off","none","static"}:
+                motion = dict(supplied_motion)
+                motion["zoom_end"] = max(1.10, float(motion.get("zoom_end", 1.12)))
+                # Legacy hub jobs only alternated zooms; vary those with lateral pans.
+                if job.get("series") == "8am-lal-kitab" or "mode" not in motion:
+                    motion["mode"] = cycle[index % len(cycle)]
+            else:
+                motion = {"mode": cycle[index % len(cycle)], "zoom_end": 1.12}
+
+            overlay_text = clean_caption(scene_overlay_text(scene, job))
             overlay_png = None
             if overlay_text:
                 overlay_png = tmp_dir / f"overlay-{index}.png"
@@ -755,22 +1218,65 @@ def render_job(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]
                 render_text_overlay(overlay_text, width, height, overlay_png, position=position)
 
             clip_path = tmp_dir / f"scene-{index:02d}.mp4"
-            print(f"Rendering scene {index + 1}/{len(scenes)} ({durations[index]:.2f}s) from {image_path.name}")
-            render_scene_clip(
-                image_path=image_path,
-                duration=durations[index],
-                width=width,
-                height=height,
-                motion=motion,
-                overlay_png=overlay_png,
-                badge_png=badge_png,
-                dest=clip_path,
-            )
+            refs = []
+            if video_ref:
+                refs.append(("video", str(video_ref)))
+            if image_ref:
+                refs.append(("image", str(image_ref)))
+            errors = []
+            rendered = False
+            for attempt, (kind, ref) in enumerate(refs):
+                try:
+                    media = resolve_media(ref, job_dir, tmp_dir, f"{index}-{attempt}")
+                    if kind == "video" and not is_video_file(media):
+                        raise RenderError(f"Scene {index} video is not a supported video file: {media.name}")
+                    print(f"Rendering scene {index + 1}/{len(scenes)} ({durations[index]:.2f}s) from {media.name}")
+                    render_scene_clip(
+                        image_path=media, duration=durations[index], width=width, height=height,
+                        motion=motion, overlay_png=overlay_png, badge_png=badge_png,
+                        dest=clip_path, light_overlay=light_overlay,
+                    )
+                    if thumbnail_source is None:
+                        thumbnail_source = media
+                    scene_report.append({
+                        "scene": index, "type": "video" if is_video_file(media) else "image",
+                        "provider": scene.get("video_provider") if kind == "video" else "FFmpeg",
+                        "fallback_errors": errors,
+                    })
+                    rendered = True
+                    break
+                except (RenderError, OSError, ValueError) as exc:
+                    errors.append(str(exc)[:500])
+                    print(f"Scene {index + 1} media failed: {str(exc)[:500]}", file=sys.stderr)
+            if not rendered:
+                raise RenderError(f"Scene {index} could not be rendered: " + " | ".join(errors))
             clips.append(clip_path)
+
+        if show_outro:
+            outro = tmp_dir / "website-outro.mp4"
+            screenshot = None
+            if job.get("website_screenshot"):
+                screenshot = resolve_media(str(job["website_screenshot"]), job_dir, tmp_dir, "website")
+            print(f"Rendering bkbhakti.com website outro ({outro_duration:.2f}s)")
+            render_website_outro(width, height, outro_duration + crossfade, outro, tmp_dir, screenshot)
+            clips.append(outro)
+            durations.append(outro_duration + crossfade)
 
         assembled = tmp_dir / "assembled.mp4"
         assemble_video(clips, durations, crossfade, transition, assembled)
         mux_audio(assembled, audio_path, total_duration, str(fmt["audio_bitrate"]), output_path)
+
+        assert thumbnail_source is not None
+        thumbnail_path = output_path.with_name(output_path.stem + "-thumb.png")
+        thumb_source = thumbnail_source
+        if job.get("thumbnail_image"):
+            thumb_source = resolve_media(str(job["thumbnail_image"]), job_dir, tmp_dir, "thumbnail")
+        elif isinstance(scenes[0], dict) and scenes[0].get("image"):
+            try:
+                thumb_source = resolve_media(str(scenes[0]["image"]), job_dir, tmp_dir, "thumbnail")
+            except (RenderError, OSError, ValueError):
+                thumb_source = thumbnail_source
+        thumbnail = render_thumbnail(job, thumb_source, width, height, thumbnail_path)
 
     report = qc_report(
         output_path,
@@ -782,7 +1288,23 @@ def render_job(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]
     report["job"] = str(job_path)
     report["format"] = fmt_name
     report["website_badge"] = website_badge
+    report["website_outro"] = {
+        "enabled": show_outro,
+        "duration": outro_duration,
+        "source": "assets/bkbhakti-mobile-home.png" if not job.get("website_screenshot") else str(job["website_screenshot"]),
+    }
+    report["scenes"] = scene_report
+    report["thumbnail"] = thumbnail
     write_json(qc_path, report)
+    # The existing workflow uploads *.qc.json. Carry the PNG in a separate report
+    # so the hub can retrieve it without changing workflow permissions.
+    thumbnail_transport = output_path.with_name(output_path.stem + ".thumbnail.qc.json")
+    write_json(thumbnail_transport, {
+        "file": thumbnail_path.name,
+        "mime": "image/png",
+        "text": thumbnail["text"],
+        "base64": base64.b64encode(thumbnail_path.read_bytes()).decode("ascii"),
+    })
     print_qc(report)
     print(f"QC report: {qc_path}")
     if not report["ok"]:

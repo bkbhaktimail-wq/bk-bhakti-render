@@ -96,3 +96,13 @@ The workflow installs FFmpeg, Noto fonts, and Lohit Tamil, runs `scripts/render_
 3. The archive contains the `.mp4` files and matching `.qc.json` reports.
 
 Artifacts are kept for **14 days**.
+
+## Animated scenes and website outro
+
+Each scene accepts an image or a video field (also videoUrl). Both can be repository paths or public HTTPS URLs. If a video cannot be downloaded or rendered, the scene image is used as a fallback. Short video clips loop to fill their scene, and clip audio is muted so the narration remains unchanged.
+
+Every still image receives alternating zoom and pan motion. All scenes include subtle golden sparkles, warm light, and crossfade transitions. Output is limited-range yuv420p.
+
+Every video ends with a scrolling view of the real bkbhakti.com mobile homepage inside a phone frame, using assets/bkbhakti-mobile-home.png. Set showWebsiteOutro to false only when an outro is explicitly unwanted. The outro is six seconds on normal-length videos and shorter on very short test videos.
+
+Each render also writes output/<name>-thumb.png. Lal Kitab thumbnails contain only the Tamil problem and லால் கிதாப் பரிகாரங்கள். Set thumbnail_problem to choose the problem text. The same PNG is included as base64 in output/<name>.thumbnail.qc.json, which the existing workflow uploads as an artifact.
