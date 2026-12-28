@@ -1,0 +1,152 @@
+{
+  "id": "lal-kitab-real-video-v3",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "கடன் தொல்லை தீர · லால் கிதாப் பரிகாரங்கள்",
+  "audio": "samples/lal-kitab-hub/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": true,
+  "require_real_video": false,
+  "thumbnail_problem": "கடன் தொல்லை தீர",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.02,
+      "duration": 5.02,
+      "narration": "கடன் தொல்லைகளால் நிம்மதி இழந்து தவிக்கிறீர்களா? பணத்தடை உங்களை வாட்டி வதைக்கிறதா?",
+      "overlay_text": "கடன் தொல்லைகளால் நிம்மதி இழந்து தவிக்கிறீர்களா? பணத்தடை உங்களை வாட்டி வதைக்கிறதா?",
+      "type": "video",
+      "video": "https://maas-watermark-prod-new.cn-wlcb.ufileos.com/20261229005700b4642567a0f84b87_watermark.mp4?UCloudPublicKey=TOKEN_6df395df-5d8c-4f69-90f8-a4fe46088958&Signature=EXTnM4GOc76U8w%2BrEcaF9igWukw%3D&Expires=1798563421",
+      "video_fallback": "samples/lal-kitab-real-video-v3/video-01.mp4",
+      "video_provider": "NovAI",
+      "video_prompt": "Cinematic vertical video of a worried middle-aged South Indian man sitting at a wooden table in his home, holding his head in his hands in distress, then opening an empty plain leather wallet and turning it upside down. Warm dim evening light, medium close-up, centered subject. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.02,
+      "end": 10.7,
+      "duration": 5.68,
+      "narration": "கவலை வேண்டாம், லால் கிதாப் பரிகாரங்கள் மூலம் உங்கள் பொருளாதார சிக்கல்களை எளிதாக தீர்க்க முடியும்.",
+      "overlay_text": "கவலை வேண்டாம், லால் கிதாப் பரிகாரங்கள் மூலம் உங்கள் பொருளாதார சிக்கல்களை எளிதாக தீர்க்க முடியும்.",
+      "type": "image",
+      "image": "samples/lal-kitab-real-video-v3/fallback-02.jpg",
+      "video_provider": "FFmpeg",
+      "video_prompt": "Cinematic vertical video of a South Indian woman sitting in her home, taking a deep breath as her worried expression changes into a calm, hopeful smile. She relaxes her shoulders and looks up with relief. Beautiful warm natural light gradually fills the room, medium close-up. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 10.7,
+      "end": 12.91,
+      "duration": 2.21,
+      "narration": "இதோ மூன்று எளிய வழிமுறைகள்.",
+      "overlay_text": "இதோ மூன்று எளிய வழிமுறைகள்.",
+      "type": "image",
+      "image": "samples/lal-kitab-real-video-v3/fallback-03.jpg",
+      "video_provider": "FFmpeg",
+      "video_prompt": "Cinematic vertical video of a smiling South Indian woman in a colorful silk saree standing in her bright home, raising one hand toward the camera and clearly showing three fingers, her face expressing reassurance. Centered medium shot. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 12.91,
+      "end": 19.49,
+      "duration": 6.58,
+      "narration": "முதல் பரிகாரம், செவ்வாய்க்கிழமை மாலை ஆறு மணிக்கு, ஒரு சிறிய செம்பு பாத்திரத்தில் சுத்தமான நீரை நிரப்பி,",
+      "overlay_text": "முதல் பரிகாரம், செவ்வாய்க்கிழமை மாலை ஆறு மணிக்கு, ஒரு சிறிய செம்பு பாத்திரத்தில் சுத்தமான நீரை நிரப்பி,",
+      "type": "video",
+      "video": "https://maas-watermark-prod-new.cn-wlcb.ufileos.com/20261229010500b78edd6bbf614767_watermark.mp4?UCloudPublicKey=TOKEN_6df395df-5d8c-4f69-90f8-a4fe46088958&Signature=9k0JcK4v6y3FGEvjZrWyQk%2BttzU%3D&Expires=1798563902",
+      "video_fallback": "samples/lal-kitab-real-video-v3/video-04.mp4",
+      "video_provider": "NovAI",
+      "video_prompt": "Cinematic vertical video of South Indian hands pouring a clear stream of water from a steel jug into a small polished copper vessel, filling it with shimmering water. Evening golden sunset light streams through a window into an Indian home. Close-up, copper vessel centered. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.49,
+      "end": 23.58,
+      "duration": 4.09,
+      "narration": "அதில் சிறிதளவு வெல்லம் கலந்து உங்கள் வீட்டின் மேற்கு மூலையில் வைத்து விடுங்கள்.",
+      "overlay_text": "அதில் சிறிதளவு வெல்லம் கலந்து உங்கள் வீட்டின் மேற்கு மூலையில் வைத்து விடுங்கள்.",
+      "type": "image",
+      "image": "samples/lal-kitab-real-video-v3/fallback-05.jpg",
+      "video_provider": "FFmpeg",
+      "video_prompt": "Cinematic vertical video of South Indian hands dropping small golden-brown pieces of jaggery into a small polished copper vessel filled with clear water and stirring gently, then carrying the copper vessel and placing it on the floor in a corner of an Indian home beside a window with orange evening sunset light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.58,
+      "end": 28.91,
+      "duration": 5.33,
+      "narration": "மறுநாள் காலை அந்த நீரை செடிகளுக்கு ஊற்றிவிடவும். இது கடன் சுமையை விரைவில் குறைக்கும்.",
+      "overlay_text": "மறுநாள் காலை அந்த நீரை செடிகளுக்கு ஊற்றிவிடவும். இது கடன் சுமையை விரைவில் குறைக்கும்.",
+      "type": "image",
+      "image": "samples/lal-kitab-real-video-v3/fallback-06.jpg",
+      "video_provider": "FFmpeg",
+      "video_prompt": "Cinematic vertical video of a South Indian woman in a morning garden tilting a small polished copper vessel and pouring water onto green leafy plants, water splashing onto the leaves and soil. She then smiles with relief. Bright golden morning sunlight, centered action. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.91,
+      "end": 32.43,
+      "duration": 3.52,
+      "narration": "இரண்டாவது, புதன்கிழமை காலை சூரிய உதயத்திற்கு முன்,",
+      "overlay_text": "இரண்டாவது, புதன்கிழமை காலை சூரிய உதயத்திற்கு முன்,",
+      "type": "image",
+      "image": "samples/lal-kitab-real-video-v3/fallback-07.jpg",
+      "video_provider": "FFmpeg",
+      "video_prompt": "Cinematic vertical video of a South Indian woman in a traditional saree walking slowly toward a quiet riverbank before sunrise, blue pre-dawn sky, gentle morning mist drifting over the water, her saree moving in the breeze. Centered subject, beautiful cinematic lighting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 32.43,
+      "end": 36.66,
+      "duration": 4.23,
+      "narration": "ஐந்து வெற்றிலைகளை எடுத்துக்கொண்டு, அதில் சிறிதளவு பச்சை கற்பூரம் வைத்து மடித்து,",
+      "overlay_text": "ஐந்து வெற்றிலைகளை எடுத்துக்கொண்டு, அதில் சிறிதளவு பச்சை கற்பூரம் வைத்து மடித்து,",
+      "type": "video",
+      "video": "https://maas-watermark-prod-new.cn-wlcb.ufileos.com/202612290105301e14f5d0220245ed_watermark.mp4?UCloudPublicKey=TOKEN_6df395df-5d8c-4f69-90f8-a4fe46088958&Signature=b%2FqC6WkQ46i3dO%2BryMBt2axsyDc%3D&Expires=1798563931",
+      "video_fallback": "samples/lal-kitab-real-video-v3/video-08.mp4",
+      "video_provider": "NovAI",
+      "video_prompt": "Cinematic vertical video close-up of South Indian hands picking up exactly five fresh green heart-shaped betel leaves, stacking them together, placing a few small translucent green camphor crystals in the center, and folding the leaves into a small packet. Soft blue pre-dawn morning light, centered hands. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 36.66,
+      "end": 41.67,
+      "duration": 5.01,
+      "narration": "குலதெய்வத்தை நினைத்து ஓடும் நீரில் விட்டுவிடுங்கள். இது பண வரவுக்கான தடைகளை நீக்கும்.",
+      "overlay_text": "குலதெய்வத்தை நினைத்து ஓடும் நீரில் விட்டுவிடுங்கள். இது பண வரவுக்கான தடைகளை நீக்கும்.",
+      "type": "image",
+      "image": "samples/lal-kitab-real-video-v3/fallback-09.jpg",
+      "video_provider": "FFmpeg",
+      "video_prompt": "Cinematic vertical video of a South Indian woman kneeling at a riverbank in the early morning, gently releasing folded green betel leaves into a flowing river. The folded leaves float away on the moving water as she presses her palms together in prayer. Sparkling ripples, centered action. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 41.67,
+      "end": 47.61,
+      "duration": 5.94,
+      "narration": "மூன்றாவது, வெள்ளிக்கிழமை மாலை வேளையில், உங்கள் வீட்டின் பூஜை அறையில் இரண்டு நெய் தீபங்களை ஏற்றி வைத்து,",
+      "overlay_text": "மூன்றாவது, வெள்ளிக்கிழமை மாலை வேளையில், உங்கள் வீட்டின் பூஜை அறையில் இரண்டு நெய் தீபங்களை ஏற்றி வைத்து,",
+      "type": "video",
+      "video": "https://maas-watermark-prod-new.cn-wlcb.ufileos.com/202612290105102a940d9c1fc94f5d_watermark.mp4?UCloudPublicKey=TOKEN_6df395df-5d8c-4f69-90f8-a4fe46088958&Signature=y7PShTlkmcSMIJnYeMpK21fOpJk%3D&Expires=1798563911",
+      "video_fallback": "samples/lal-kitab-real-video-v3/video-10.mp4",
+      "video_provider": "NovAI",
+      "video_prompt": "Cinematic vertical video of a South Indian woman in her home prayer room at evening, lighting two small brass ghee lamps one after another with a thin burning wick. Exactly two golden flames come alive and flicker. Warm colorful evening atmosphere, centered close-up. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details.",
+      "crop_x": 0.62
+    },
+    {
+      "start": 47.61,
+      "end": 52.33,
+      "duration": 4.72,
+      "narration": "மகாலட்சுமிக்கு கற்கண்டு நிவேதனம் செய்யுங்கள். இது வீட்டில் செல்வத்தை நிலைக்கச் செய்யும்.",
+      "overlay_text": "மகாலட்சுமிக்கு கற்கண்டு நிவேதனம் செய்யுங்கள். இது வீட்டில் செல்வத்தை நிலைக்கச் செய்யும்.",
+      "type": "image",
+      "image": "samples/lal-kitab-real-video-v3/fallback-11.jpg",
+      "video_provider": "FFmpeg",
+      "video_prompt": "Cinematic vertical video of South Indian hands offering a small brass plate filled with translucent white rock sugar crystals to a beautiful golden statue of Goddess Mahalakshmi seated on a pink lotus, in a warm home prayer room. The hands gently place the offering before her, then fold in prayer. Centered composition. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 52.33,
+      "end": 58.371,
+      "duration": 6.041,
+      "narration": "முழுமையான வழிகாட்டுதல் மற்றும் கூடுதல் பரிகார விவரங்களுக்கு பி கே பக்தி டாட் காம் இணையதளத்தைப் பாருங்கள்.",
+      "overlay_text": "bkbhakti.com",
+      "type": "website"
+    }
+  ],
+  "output": "output/lal-kitab-real-video-v3.mp4"
+}
