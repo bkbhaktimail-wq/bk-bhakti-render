@@ -1,0 +1,92 @@
+name: Render 5PM Product Short (HyperFrames)
+run-name: "HyperFrames 5PM Product ${{ inputs.job_id || 'sample-5pm-product-hyperframes' }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_id:
+        description: Unique job id for output/<job_id>.mp4 and artifact naming
+        type: string
+        default: sample-5pm-product-hyperframes
+      product_json_b64:
+        description: Base64-encoded product.json payload (empty uses sample Brass Deeplakshmi product.json)
+        type: string
+        default: ""
+      dry_run:
+        description: Test mode flag (workflow always renders artifact only; hub handles YouTube upload)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hyperframes-product-${{ inputs.job_id || 'sample' }}
+  cancel-in-progress: false
+
+jobs:
+  render-product-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg, Noto Tamil fonts, and edge-tts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+          pip install --no-cache-dir edge-tts
+          ffmpeg -version | head -n 2
+          fc-list :lang=ta family | head -n 10
+
+      - name: Install HyperFrames 0.10.81 and Chromium
+        run: |
+          npm --prefix hyperframes-product install --no-save --no-fund --no-audit hyperframes@0.10.81
+          hyperframes-product/node_modules/.bin/hyperframes browser ensure
+
+      - name: Prepare product.json
+        id: prep
+        env:
+          JOB_ID: ${{ inputs.job_id || 'sample-5pm-product-hyperframes' }}
+          PRODUCT_B64: ${{ inputs.product_json_b64 }}
+        run: |
+          SAFE_ID="$(echo "$JOB_ID" | tr -cd 'a-zA-Z0-9._-')"
+          if [ -z "$SAFE_ID" ]; then SAFE_ID="sample-5pm-product-hyperframes"; fi
+          echo "job_id=$SAFE_ID" >> "$GITHUB_OUTPUT"
+          mkdir -p output
+          if [ -n "$PRODUCT_B64" ]; then
+            printf '%s' "$PRODUCT_B64" | base64 -d > /tmp/product.json
+            echo "cfg=/tmp/product.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "cfg=hyperframes-product/product.json" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Render 5PM Product Short with HyperFrames
+        env:
+          HYPERFRAMES_BIN: ${{ github.workspace }}/hyperframes-product/node_modules/.bin/hyperframes
+        run: |
+          chmod +x hyperframes-product/render.sh hyperframes-product/build_product.py
+          bash hyperframes-product/render.sh "${{ steps.prep.outputs.cfg }}" "output/${{ steps.prep.outputs.job_id }}.mp4"
+          ls -lh "output/${{ steps.prep.outputs.job_id }}.mp4" "output/${{ steps.prep.outputs.job_id }}-thumb.jpg" "output/${{ steps.prep.outputs.job_id }}.meta.json"
+
+      - name: Upload rendered MP4 + thumbnail artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyperframes-product-${{ steps.prep.outputs.job_id }}
+          path: |
+            output/${{ steps.prep.outputs.job_id }}.mp4
+            output/${{ steps.prep.outputs.job_id }}-thumb.jpg
+            output/${{ steps.prep.outputs.job_id }}.meta.json
+          retention-days: 14
+          if-no-files-found: error

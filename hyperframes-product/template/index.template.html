@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ta" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Noto Sans Tamil";
+        src: url("assets/fonts/NotoSansTamil-Regular.ttf") format("truetype");
+        font-weight: 400;
+      }
+      @font-face {
+        font-family: "Noto Sans Tamil";
+        src: url("assets/fonts/NotoSansTamil-SemiBold.ttf") format("truetype");
+        font-weight: 600;
+      }
+      @font-face {
+        font-family: "Noto Sans Tamil";
+        src: url("assets/fonts/NotoSansTamil-Bold.ttf") format("truetype");
+        font-weight: 700;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #2a070c;
+        font-family: "Noto Sans Tamil", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 50% 18%, #7a1d28 0%, #4a0e16 38%, #24060b 72%, #160407 100%);
+      }
+      .kolam {
+        position: absolute;
+        left: 50%;
+        top: 46%;
+        width: 1280px;
+        height: 1280px;
+        margin-left: -640px;
+        margin-top: -640px;
+        opacity: 0.22;
+        pointer-events: none;
+      }
+      .vignette {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse at center, transparent 52%, rgba(10, 2, 4, 0.55) 100%);
+        pointer-events: none;
+      }
+      .scene { position: absolute; inset: 0; }
+
+      /* COVER — fully painted at frame 0 */
+      #cover { z-index: 8; }
+      .cover-logo {
+        position: absolute;
+        left: 330px;
+        top: 250px;
+        width: 420px;
+        height: 420px;
+        border-radius: 36px;
+        box-shadow: 0 18px 50px rgba(0,0,0,0.45), 0 0 0 6px rgba(212,175,55,0.85);
+        object-fit: cover;
+        background: #fff;
+      }
+      .cover-kicker {
+        position: absolute;
+        left: 70px;
+        right: 160px;
+        top: 730px;
+        text-align: center;
+        color: #f6d365;
+        font-size: 42px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+      }
+      .cover-title {
+        position: absolute;
+        left: 60px;
+        right: 150px;
+        top: 810px;
+        text-align: center;
+        color: #fff6df;
+        font-size: 86px;
+        font-weight: 700;
+        line-height: 1.28;
+        text-shadow: 0 6px 18px rgba(0,0,0,0.45);
+      }
+      .cover-sub {
+        position: absolute;
+        left: 70px;
+        right: 160px;
+        top: 1080px;
+        text-align: center;
+        color: #f3d48a;
+        font-size: 52px;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+      .gold-rule {
+        position: absolute;
+        left: 340px;
+        top: 1040px;
+        width: 400px;
+        height: 4px;
+        background: linear-gradient(90deg, transparent, #f6d365, #d4af37, transparent);
+      }
+
+      /* PRODUCT */
+      #product { z-index: 4; opacity: 0; }
+      .brand-row {
+        position: absolute;
+        left: 64px;
+        top: 72px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+      .brand-row img {
+        width: 92px;
+        height: 86px;
+        border-radius: 18px;
+        box-shadow: 0 0 0 3px rgba(212,175,55,0.9);
+        background: #fff;
+      }
+      .brand-row span {
+        color: #f6d365;
+        font-size: 36px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+      .halo {
+        position: absolute;
+        left: 190px;
+        top: 210px;
+        width: 700px;
+        height: 575px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(246,211,101,0.55) 0%, rgba(212,175,55,0.18) 42%, rgba(212,175,55,0) 70%);
+        filter: blur(2px);
+      }
+      .card {
+        position: absolute;
+        left: 168px;
+        top: 196px;
+        width: 744px;
+        height: 760px;
+        border-radius: 36px;
+        background: linear-gradient(180deg, #fffdf8 0%, #f7efe2 100%);
+        border: 5px solid #d4af37;
+        box-shadow: 0 28px 60px rgba(0,0,0,0.42), inset 0 0 0 2px rgba(255,244,210,0.7);
+        overflow: hidden;
+        transform-origin: 50% 60%;
+      }
+      .card img.prod {
+        position: absolute;
+        left: 50%;
+        top: 18px;
+        height: 575px;
+        width: auto;
+        transform: translateX(-50%);
+      }
+      .pill {
+        position: absolute;
+        left: 50%;
+        bottom: 22px;
+        transform: translateX(-50%);
+        background: #6e1420;
+        color: #f6d365;
+        border: 2px solid #d4af37;
+        border-radius: 999px;
+        padding: 8px 28px;
+        font-size: 30px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .pname {
+        position: absolute;
+        left: 64px;
+        right: 150px;
+        top: 978px;
+        text-align: center;
+        color: #fff4d6;
+        font-size: 52px;
+        font-weight: 700;
+        line-height: 1.25;
+      }
+      .benefits {
+        position: absolute;
+        left: 64px;
+        top: 1070px;
+        width: 856px;
+      }
+      .benefit {
+        position: relative;
+        height: 86px;
+        margin-bottom: 12px;
+        border-radius: 22px;
+        background: linear-gradient(90deg, rgba(92, 16, 26, 0.92), rgba(58, 10, 18, 0.88));
+        border: 2px solid rgba(212, 175, 55, 0.85);
+        box-shadow: 0 0 0 0 rgba(246, 211, 101, 0);
+        display: flex;
+        align-items: center;
+        padding: 0 28px 0 22px;
+        opacity: 0;
+      }
+      .benefit .num {
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 35% 30%, #f6d365, #c8962e);
+        color: #4a0e16;
+        font-weight: 700;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 20px;
+        flex: 0 0 58px;
+      }
+      .benefit .txt {
+        color: #fff6df;
+        font-size: 34px;
+        font-weight: 700;
+        line-height: 1.2;
+        white-space: nowrap;
+      }
+      .disclosure {
+        position: absolute;
+        left: 64px;
+        width: 856px;
+        top: 1490px;
+        color: #f0d7a2;
+        font-size: 28px;
+        font-weight: 600;
+        line-height: 1.35;
+        text-align: center;
+        opacity: 0;
+      }
+
+      /* END */
+      #end { z-index: 6; opacity: 0; }
+      .end-logo {
+        position: absolute;
+        left: 454px;
+        top: 78px;
+        width: 172px;
+        height: 172px;
+        border-radius: 28px;
+        box-shadow: 0 0 0 4px rgba(212,175,55,0.9);
+        background: #fff;
+      }
+      .phone {
+        position: absolute;
+        left: 292px;
+        top: 278px;
+        width: 496px;
+        height: 980px;
+        border-radius: 54px;
+        background: #12080a;
+        border: 8px solid #d4af37;
+        box-shadow: 0 30px 70px rgba(0,0,0,0.5), 0 0 40px rgba(246,211,101,0.25);
+        overflow: hidden;
+      }
+      .phone img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top center;
+      }
+      .phone-notch {
+        position: absolute;
+        left: 50%;
+        top: 14px;
+        width: 140px;
+        height: 22px;
+        margin-left: -70px;
+        border-radius: 12px;
+        background: #12080a;
+      }
+      .url {
+        position: absolute;
+        left: 70px;
+        right: 150px;
+        top: 1290px;
+        text-align: center;
+        color: #f6d365;
+        font-size: 78px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+      }
+      .end-line {
+        position: absolute;
+        left: 64px;
+        right: 150px;
+        top: 1400px;
+        text-align: center;
+        color: #fff4d6;
+        font-size: 40px;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+      .end-disc {
+        position: absolute;
+        left: 64px;
+        width: 856px;
+        top: 1548px;
+        text-align: center;
+        color: #f0d7a2;
+        font-size: 28px;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="26.616" data-fps="30" data-width="1080" data-height="1920">
+      <svg class="kolam" id="kolam" viewBox="0 0 800 800" aria-hidden="true">
+        <g fill="none" stroke="#f6d365" stroke-width="2.2">
+          <circle cx="400" cy="400" r="360"/>
+          <circle cx="400" cy="400" r="300"/>
+          <circle cx="400" cy="400" r="230"/>
+          <circle cx="400" cy="400" r="150"/>
+          <circle cx="400" cy="400" r="70"/>
+          <g id="petals">
+            <ellipse cx="400" cy="250" rx="46" ry="120"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(30 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(60 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(90 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(120 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(150 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(180 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(210 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(240 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(270 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(300 400 400)"/>
+            <ellipse cx="400" cy="250" rx="46" ry="120" transform="rotate(330 400 400)"/>
+          </g>
+        </g>
+      </svg>
+      <div class="vignette"></div>
+
+      <div id="cover" class="scene clip" data-start="0" data-duration="26.616" data-track-index="1">
+        <img class="cover-logo" src="assets/logo.jpg" alt="BK Bhakti" />
+        <div class="cover-kicker">BK BHAKTI · 5 PM</div>
+        <div class="cover-title">இன்றைய<br/>பக்திப் பொருள்</div>
+        <div class="gold-rule"></div>
+        <div class="cover-sub">பித்தளை தீபலட்சுமி விளக்கு</div>
+      </div>
+
+      <div id="product" class="scene clip" data-start="0" data-duration="26.616" data-track-index="2">
+        <div class="brand-row">
+          <img src="assets/logo.jpg" alt="BK Bhakti" />
+          <span>BK BHAKTI</span>
+        </div>
+        <div class="halo" id="halo"></div>
+        <div class="card" id="card">
+          <img class="prod" src="assets/deeplakshmi.jpg" alt="12 inch brass Deeplakshmi lamp" />
+          <div class="pill">விளக்குகள் &amp; தீபங்கள்</div>
+        </div>
+        <div class="pname" id="pname">பித்தளை தீபலட்சுமி விளக்கு</div>
+        <div class="benefits">
+          <div class="benefit" id="b1"><div class="num">1</div><div class="txt">கையில் தீபம் ஏந்திய லட்சுமி</div></div>
+          <div class="benefit" id="b2"><div class="num">2</div><div class="txt">தினசரி பூஜைத் தீபம் ஏற்ற உகந்தது</div></div>
+          <div class="benefit" id="b3"><div class="num">3</div><div class="txt">பூஜை அறை அலங்காரம், பரிசுக்கு ஏற்றது</div></div>
+          <div class="benefit" id="b4"><div class="num">4</div><div class="txt">வாசலில் வரவேற்கும் விளக்கு</div></div>
+        </div>
+        <div class="disclosure" id="disc">குறிப்பு: இணைப்பு மூலம் வாங்கினால் BK Bhakti-க்கு சிறிய கமிஷன் கிடைக்கலாம்</div>
+      </div>
+
+      <div id="end" class="scene clip" data-start="0" data-duration="26.616" data-track-index="3">
+        <img class="end-logo" src="assets/logo.jpg" alt="BK Bhakti" />
+        <div class="phone" id="phone">
+          <img src="assets/site-mobile.png" alt="bkbhakti.com" />
+          
+        </div>
+        <div class="url">bkbhakti.com</div>
+        <div class="end-line">இந்தப் பொருளும் மேலும் பல<br/>பூஜைப் பொருட்களும் இங்கே</div>
+        <div class="end-disc">குறிப்பு: இணைப்பு மூலம் வாங்கினால் BK Bhakti-க்கு சிறிய கமிஷன் கிடைக்கலாம்</div>
+      </div>
+
+      <audio id="vo" src="assets/audio/voice.wav" data-start="0" data-duration="26.616" data-track-index="4" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const T = {
+        intro: 0.400,
+        hero: 3.797,
+        b1: 7.624,
+        b2: 10.160,
+        b3: 13.069,
+        b4: 16.043,
+        cta: 18.973,
+        end: 26.616
+      };
+
+      // slow sacred kolam rotation across the film
+      tl.fromTo("#kolam", { rotation: 0 }, { rotation: 28, duration: T.end, ease: "none" }, 0);
+      tl.fromTo("#halo", { scale: 0.92, opacity: 0.55 }, { scale: 1.06, opacity: 0.95, duration: 1.6, yoyo: true, repeat: 6, ease: "sine.inOut" }, T.hero);
+
+      // cover holds fully visible from 0 through well past 0.37s, then hands off
+      tl.set("#cover", { opacity: 1 }, 0);
+      tl.to("#cover", { opacity: 0, duration: 0.32, ease: "power2.in" }, 3.42);
+
+      // product hero enters with the hero line
+      tl.set("#product", { opacity: 1 }, 3.46);
+      tl.fromTo("#card",
+        { opacity: 0, scale: 0.82, rotationY: -16, y: 70 },
+        { opacity: 1, scale: 1, rotationY: 0, y: 0, duration: 0.62, ease: "power3.out" },
+        3.50);
+      tl.fromTo("#pname",
+        { opacity: 0, y: 28 },
+        { opacity: 1, y: 0, duration: 0.38, ease: "power2.out" },
+        3.78);
+      tl.fromTo(".brand-row",
+        { opacity: 0, y: -16 },
+        { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" },
+        3.62);
+
+      function popBenefit(sel, at) {
+        tl.fromTo(sel,
+          { opacity: 0, x: -46, scale: 0.96 },
+          { opacity: 1, x: 0, scale: 1, duration: 0.38, ease: "power3.out" },
+          at);
+        tl.fromTo(sel,
+          { boxShadow: "0 0 0 0 rgba(246,211,101,0)" },
+          { boxShadow: "0 0 28px 4px rgba(246,211,101,0.55)", duration: 0.28, yoyo: true, repeat: 1, ease: "sine.inOut" },
+          at + 0.05);
+      }
+      popBenefit("#b1", T.b1);
+      popBenefit("#b2", T.b2);
+      popBenefit("#b3", T.b3);
+      popBenefit("#b4", T.b4);
+      tl.fromTo("#disc", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.b1 + 0.15);
+
+      // end website reveal on the CTA line
+      tl.to("#product", { opacity: 0, duration: 0.32, ease: "power2.in" }, T.cta - 0.28);
+      tl.to("#end", { opacity: 1, duration: 0.28, ease: "power2.out" }, T.cta - 0.12);
+      tl.fromTo("#phone",
+        { y: 80, scale: 0.9, opacity: 0 },
+        { y: 0, scale: 1, opacity: 1, duration: 0.62, ease: "power3.out" },
+        T.cta - 0.05);
+      tl.fromTo(".url",
+        { opacity: 0, y: 24 },
+        { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" },
+        T.cta + 0.35);
+      tl.fromTo(".end-line",
+        { opacity: 0, y: 18 },
+        { opacity: 1, y: 0, duration: 0.38, ease: "power2.out" },
+        T.cta + 0.55);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
