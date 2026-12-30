@@ -11,7 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
-  "render_retry": 2,
+  "render_retry": 3,
   "thumbnail_problem": "முருகப்பெருமானின் அருளாற்றல்",
   "scenes": [
     {
