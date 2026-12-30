@@ -1,0 +1,136 @@
+{
+  "id": "video-750e655d",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "வியாழக்கிழமை முருகன் வழிபாடு: முழுமையான பலன்கள் பெற! #Shorts",
+  "audio": "samples/video-750e655d/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "வியாழக்கிழமை முருகன் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 6.78,
+      "duration": 6.78,
+      "narration": "இன்று ஜனவரி 14, 2027, வியாழக்கிழமை. குரு பகவானின் ஆதிக்கம் நிறைந்த இந்த நன்னாளில்,",
+      "overlay_text": "இன்று ஜனவரி 14, 2027, வியாழக்கிழமை. குரு பகவானின் ஆதிக்கம் நிறைந்த இந்த நன்னாளில்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a serene sunrise illuminating a traditional South Indian courtyard. Golden morning light bathes the scene, symbolizing the auspiciousness of the day. No people are present, only the warm, glowing atmosphere of a peaceful morning setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 6.78,
+      "end": 10.34,
+      "duration": 3.56,
+      "narration": "சிவ-பார்வதியின் புதல்வனான கந்தனை வழிபடுவது சிறப்பானது.",
+      "overlay_text": "சிவ-பார்வதியின் புதல்வனான கந்தனை வழிபடுவது சிறப்பானது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing in a prayer posture, hands folded in reverence before a statue of Lord Murugan. The person is facing forward with a calm, respectful expression, embodying the act of worship. The background is softly blurred, keeping the focus entirely on the devotee's devotional stance. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 10.34,
+      "end": 16.29,
+      "duration": 5.95,
+      "narration": "முருகப்பெருமானின் ஆறுபடை வீடுகளில் ஒன்றான திருத்தணி தலம், சினம் தணிந்து அருளும் பெருமை கொண்டது.",
+      "overlay_text": "முருகப்பெருமானின் ஆறுபடை வீடுகளில் ஒன்றான திருத்தணி தலம், சினம் தணிந்து அருளும் பெருமை கொண்டது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the Thiruttani temple entrance with stone steps leading up to the sanctum. The architecture features traditional South Indian design elements. The scene is calm and majestic, representing the sacred location where Lord Murugan is worshipped, emphasizing the peaceful atmosphere of the holy hill temple. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 16.29,
+      "end": 22.51,
+      "duration": 6.22,
+      "narration": "இன்று உங்கள் இல்லத்தில் முருகனுக்கு செவ்வரளி தவிர்த்த செந்நிற மலர்களைச் சூட்டி, தூப தீபம் காட்டி வழிபடவும்.",
+      "overlay_text": "இன்று உங்கள் இல்லத்தில் முருகனுக்கு செவ்வரளி தவிர்த்த செந்நிற மலர்களைச் சூட்டி, தூப தீபம் காட்டி வழிபடவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands placing red flowers, excluding oleander, onto a small altar. The hands then light a small oil lamp and incense stick. The actions are performed slowly and carefully, showing the physical act of offering flowers and lighting the lamp before an image of Lord Murugan. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 22.51,
+      "end": 26.65,
+      "duration": 4.14,
+      "narration": "நைவேத்தியமாக நாவல் பழம் அல்லது பால் பாயசம் படைப்பது விசேஷம்.",
+      "overlay_text": "நைவேத்தியமாக நாவல் பழம் அல்லது பால் பாயசம் படைப்பது விசேஷம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a hand placing a bowl of milk payasam and a plate of jamun fruit onto a wooden table. The food items are arranged neatly for offering to Lord Murugan. The focus is on the physical placement of the food items, highlighting the creamy texture of the milk. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 26.65,
+      "end": 31.06,
+      "duration": 4.41,
+      "narration": "'ஓம் சரவண பவ' என்ற ஆறெழுத்து மந்திரத்தை 108 முறை உச்சரித்து,",
+      "overlay_text": "'ஓம் சரவண பவ' என்ற ஆறெழுத்து மந்திரத்தை 108 முறை உச்சரித்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting cross-legged, lips moving silently in a rhythmic chanting motion. The individual holds a rudraksha mala in their hands, counting beads with each repetition. The expression is focused and meditative, illustrating the act of reciting the six-syllable mantra of Lord Murugan. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 31.06,
+      "end": 34.73,
+      "duration": 3.67,
+      "narration": "தேவராய சுவாமிகளின் கந்த சஷ்டி கவசத்தை பாராயணம் செய்யுங்கள்.",
+      "overlay_text": "தேவராய சுவாமிகளின் கந்த சஷ்டி கவசத்தை பாராயணம் செய்யுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a quiet room, eyes closed in deep concentration, reciting prayers. The individual is focused on the meditative act of chanting, with hands resting in a prayer position. The focus is on the physical action of devotion and the concentration on the face. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 34.73,
+      "end": 39.49,
+      "duration": 4.76,
+      "narration": "முருகனின் திருஆயுதமான வேல், நம் வாழ்வில் உள்ள தடைகளை நீக்கி வெற்றியைத் தரும்.",
+      "overlay_text": "முருகனின் திருஆயுதமான வேல், நம் வாழ்வில் உள்ள தடைகளை நீக்கி வெற்றியைத் தரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a close-up of a golden spear, the Vel of Lord Murugan, standing upright on a pedestal. The spear is polished and reflective. The camera focuses on the intricate details of the weapon, symbolizing the removal of obstacles and the granting of victory to the devotee. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 39.49,
+      "end": 45.62,
+      "duration": 6.13,
+      "narration": "அருணகிரிநாதரின் திருப்புகழைப் பாடி முருகனின் அருளைப் பெறுங்கள்.",
+      "overlay_text": "அருணகிரிநாதரின் திருப்புகழைப் பாடி முருகனின் அருளைப் பெறுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person singing with their eyes closed, head tilted slightly back, praising Lord Murugan. The individual is expressing deep devotion and emotion through their voice. The background is simple, ensuring the viewer focuses on the singer's passionate performance and facial expressions of spiritual joy. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 45.62,
+      "end": 49.4,
+      "duration": 3.78,
+      "narration": "மேலும் பல ஆன்மீகத் தகவல்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "மேலும் பல ஆன்மீகத் தகவல்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/08/30/228847_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a hand holding a smartphone, scrolling through a blank digital interface. The screen displays a clean, wordless layout. The hand moves the thumb to scroll down, representing the action of seeking more spiritual information online through a mobile device. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2024/04/17/208314_small.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-750e655d.mp4"
+}
