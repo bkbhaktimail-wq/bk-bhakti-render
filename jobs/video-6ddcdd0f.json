@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "முருகன் அருள் யாருக்கு",
   "scenes": [
     {
@@ -104,9 +105,7 @@
   ],
   "stock_fallbacks": [
     "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
-    "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
-    "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
-    "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4"
+    "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4"
   ],
   "output": "output/video-6ddcdd0f.mp4"
 }
