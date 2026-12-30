@@ -1,0 +1,136 @@
+{
+  "id": "video-de5db7f1",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "இன்று வெள்ளிக்கிழமை பெருமாள் வழிபாடு | 15 ஜனவரி 2027 #Shorts",
+  "audio": "samples/video-de5db7f1/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "பெருமாள் அருள் தரும் வெள்ளிக்கிழமை",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.36,
+      "duration": 4.36,
+      "narration": "அனைவருக்கும் இனிய காலை வணக்கம். இன்று 2027 ஜனவரி 15, வெள்ளிக்கிழமை.",
+      "overlay_text": "அனைவருக்கும் இனிய காலை வணக்கம். இன்று 2027 ஜனவரி 15, வெள்ளிக்கிழமை.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing on a sunlit balcony at dawn, raising both hands in a traditional namaste greeting toward the camera, warm golden light illuminating their face, gentle morning breeze moving loose fabric, centered composition, peaceful morning atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.36,
+      "end": 11.1,
+      "duration": 6.74,
+      "narration": "தை மாதத்தின் தொடக்கத்தில், மகாவிஷ்ணுவின் அருளைப் பெறும் புனிதமான நாள்.",
+      "overlay_text": "தை மாதத்தின் தொடக்கத்தில், மகாவிஷ்ணுவின் அருளைப் பெறும் புனிதமான நாள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Mahavishnu standing majestically on a coiled serpent throne in a celestial ocean, four arms holding conch, discus, mace and lotus, radiant golden light emanating from his blue form, gentle waves lapping, divine grace flowing downward, centered deity. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.1,
+      "end": 18.184,
+      "duration": 7.084,
+      "narration": "இன்று பெருமாளை வழிபடுவது நம் வாழ்வில் சகல ஐஸ்வர்யங்களையும் வழங்கும்.",
+      "overlay_text": "இன்று பெருமாளை வழிபடுவது நம் வாழ்வில் சகல ஐஸ்வர்யங்களையும் வழங்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee kneeling before a standing Vishnu deity adorned with tulsi garland and gold ornaments, hands folded in worship, offering fresh tulsi leaves at the deity's feet, soft morning light through a home shrine window, centered worshipper and deity. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 18.184,
+      "end": 25.56,
+      "duration": 7.376,
+      "narration": "ஓம் நமோ நாராயணாய. இந்த மந்திரத்திற்கு 'நாராயணா உனக்கு நமஸ்காரம்' என்பது பொருள்.",
+      "overlay_text": "ஓம் நமோ நாராயணாய. இந்த மந்திரத்திற்கு 'நாராயணா உனக்கு நமஸ்காரம்' என்பது பொருள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting cross-legged on a floor mat, eyes closed, lips moving silently chanting 'Om Namo Narayanaya', right hand counting on rudraksha mala beads, breath steady, morning sunlight falling across their peaceful face, centered meditative figure. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.56,
+      "end": 30,
+      "duration": 4.44,
+      "narration": "இது நம் மனதின் குழப்பங்களை நீக்கி, அமைதியைத் தரும்.",
+      "overlay_text": "இது நம் மனதின் குழப்பங்களை நீக்கி, அமைதியைத் தரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person's tense shoulders visibly dropping, furrowed brow smoothing into serenity, eyes opening wide and calm, a slow deep exhale, morning light washing away shadow from their face, centered transformation from confusion to peace. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 30,
+      "end": 36.07,
+      "duration": 6.07,
+      "narration": "இன்று மேஷம் முதல் மீனம் வரையிலான அனைத்து ராசிகளுக்கும்",
+      "overlay_text": "இன்று மேஷம் முதல் மீனம் வரையிலான அனைத்து ராசிகளுக்கும்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of twelve diverse individuals standing in a wide semicircle at sunrise, each representing a zodiac sign through subtle posture and attire, all facing forward with hands over hearts, golden dawn light uniting them, centered group composition. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 36.07,
+      "end": 41.38,
+      "duration": 5.31,
+      "narration": "பெருமாளின் அருள் பரிபூரணமாகக் கிடைக்கட்டும்.",
+      "overlay_text": "பெருமாளின் அருள் பரிபூரணமாகக் கிடைக்கட்டும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Perumal standing benevolent with four arms, right hand raised in abhaya mudra showering golden light particles onto the twelve devotees below, each receiving the radiance with upturned palms and closed eyes, divine grace descending, centered deity and recipients. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 41.38,
+      "end": 46.9,
+      "duration": 5.52,
+      "narration": "உங்கள் இல்லத்தில் துளசி தீபம் ஏற்றி, பெருமாளை மனதார தியானியுங்கள்.",
+      "overlay_text": "உங்கள் இல்லத்தில் துளசி தீபம் ஏற்றி, பெருமாளை மனதார தியானியுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands lighting a small clay lamp with a tulsi plant beside it in a home prayer corner, flame catching steadily, then the person sitting back cross-legged, eyes closed, palms upward on knees in meditation, soft lamp glow illuminating their face, centered devotional act. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 46.9,
+      "end": 50.55,
+      "duration": 3.65,
+      "narration": "துன்பங்கள் நீங்கி, இன்பங்கள் பெருகும்.",
+      "overlay_text": "துன்பங்கள் நீங்கி, இன்பங்கள் பெருகும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person's hands opening from clenched fists to relaxed open palms, a visible weight lifting from their posture, mouth curving into a genuine smile, eyes brightening with tears of relief, morning light expanding around them, centered emotional release. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 50.55,
+      "end": 57.49,
+      "duration": 6.94,
+      "narration": "மேலும் ஆன்மீகத் தகவல்களுக்குப் பாருங்கள் https: //bkbhakti. com",
+      "overlay_text": "மேலும் ஆன்மீகத் தகவல்களுக்குப் பாருங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/08/30/228847_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person gently closing a plain blank journal, placing it on a wooden shelf, then turning toward a sunlit window with hands folded at heart, taking a deep breath, footsteps moving forward out of frame, centered transition from devotion to daily life. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2024/04/17/208314_small.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-de5db7f1.mp4"
+}
