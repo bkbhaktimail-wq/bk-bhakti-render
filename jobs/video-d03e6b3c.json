@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "முருகப்பெருமானின் சக்திவாய்ந்த வழிபாடு",
   "scenes": [
     {
