@@ -1,0 +1,147 @@
+{
+  "id": "video-01ac08a4",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "புதன்கிழமை முருகன் வழிபாடு: வெற்றியைத் தரும் வழிமுறைகள் #Shorts",
+  "audio": "samples/video-01ac08a4/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "முருகன் வழிபாடு மற்றும் மந்திரங்கள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.16,
+      "duration": 5.16,
+      "narration": "இன்று புதன்கிழமை, முருகப்பெருமானை வழிபட உகந்த நாள். சிவபெருமானின் புதல்வனான கந்தனை,",
+      "overlay_text": "இன்று புதன்கிழமை, முருகப்பெருமானை வழிபட உகந்த நாள். சிவபெருமானின் புதல்வனான கந்தனை,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a Tamil calendar page flipping to Wednesday morning, warm sunlight illuminating a bronze Murugan statue with six faces and twelve arms, a small Shiva lingam beside it, devotee's hands folding in reverence toward the deity, gentle incense smoke rising, temple bells faintly visible in background. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.16,
+      "end": 9.131,
+      "duration": 3.971,
+      "narration": "சண்முகனை, கார்த்திகேயனை மனதார நினைப்போம்.",
+      "overlay_text": "சண்முகனை, கார்த்திகேயனை மனதார நினைப்போம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee sitting cross-legged on a cotton mat, eyes closed in meditation, lips silently moving while visualizing Murugan's six-faced Shanmugan form transitioning to youthful Karthikeyan holding a vel, soft golden light enveloping the meditator's face, breath steady and slow. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.131,
+      "end": 13.218,
+      "duration": 4.087,
+      "narration": "இன்று உங்கள் இல்லத்தில் அல்லது அருகில் உள்ள ஆலயத்தில்",
+      "overlay_text": "இன்று உங்கள் இல்லத்தில் அல்லது அருகில் உள்ள ஆலயத்தில்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a home shrine corner with wooden mandapam holding a Murugan vel and framed photo, morning light through window, then cut to stone temple entrance with colorful gopuram, devotee removing sandals, stepping onto cool stone threshold, hands raised in prayer. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.218,
+      "end": 19.29,
+      "duration": 6.072,
+      "narration": "முருகனுக்கு பால் அல்லது சந்தன அபிஷேகம் செய்து, செவ்வரளி மலர்களால் அர்ச்சனை செய்யுங்கள்.",
+      "overlay_text": "முருகனுக்கு பால் அல்லது சந்தன அபிஷேகம் செய்து, செவ்வரளி மலர்களால் அர்ச்சனை செய்யுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands pouring fresh cow milk from a silver tumbler over a standing Murugan vigraham, milk cascading down six faces, then sandalwood paste applied with fingertips, followed by red arali flowers scattered petal by petal onto the deity's feet, steam rising gently. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.29,
+      "end": 25.88,
+      "duration": 6.59,
+      "narration": "முருகனின் திருஆயுதமான வேல், தீமைகளை அழித்து வெற்றியைத் தரும் வல்லமை கொண்டது.",
+      "overlay_text": "முருகனின் திருஆயுதமான வேல், தீமைகளை அழித்து வெற்றியைத் தரும் வல்லமை கொண்டது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a divine vel spear standing upright on a peacock feather pedestal, polished steel shaft catching light, intricate etchings glowing faintly, a subtle energy ripple emanating from its tip, shadows of defeated asuras dissolving on surrounding walls, victory symbolized by radiant beams. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.88,
+      "end": 29.966,
+      "duration": 4.086,
+      "narration": "வழிபாட்டின் போது 'ஓம் சரவண பவ' அல்லது 'ஓம் சுப்பிரமண்யாய",
+      "overlay_text": "வழிபாட்டின் போது 'ஓம் சரவண பவ' அல்லது 'ஓம் சுப்பிரமண்யாய",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee's lips forming 'Om Saravana Bava' then 'Om Subramanyaya' in slow motion, breath visible in cool air, rudraksha mala beads sliding through fingers, each syllable synchronized with bead movement, eyes focused on the vel before them, serene concentration. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 29.966,
+      "end": 33.88,
+      "duration": 3.914,
+      "narration": "நமஹ' என்ற மந்திரங்களை 108 முறை உச்சரிப்பது சிறந்தது.",
+      "overlay_text": "நமஹ' என்ற மந்திரங்களை 108 முறை உச்சரிப்பது சிறந்தது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of thumb and middle finger counting 108 rudraksha beads in rhythmic motion, each bead pulled toward palm with mantra completion, hands resting on folded legs, final bead reached, palms pressing together at heart center, deep exhale, peaceful stillness settling. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 33.88,
+      "end": 38.844,
+      "duration": 4.964,
+      "narration": "அருணகிரிநாதரின் திருப்புகழ் அல்லது தேவராய சுவாமிகளின் கந்த சஷ்டி",
+      "overlay_text": "அருணகிரிநாதரின் திருப்புகழ் அல்லது தேவராய சுவாமிகளின் கந்த சஷ்டி",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of aged palm-leaf manuscript pages turning slowly, Tamil script edges visible but unreadable, devotee's finger tracing lines reverently, oil lamp flickering beside the text, shadow of peacock feather bookmark dancing on the page, ancient wisdom transmitted through touch. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 38.844,
+      "end": 44.64,
+      "duration": 5.796,
+      "narration": "கவசத்தை பாராயணம் செய்வது உங்கள் வாழ்வில் உள்ள தடைகளை நீக்கி, மன அமைதியைத் தரும்.",
+      "overlay_text": "கவசத்தை பாராயணம் செய்வது உங்கள் வாழ்வில் உள்ள தடைகளை நீக்கி, மன அமைதியைத் தரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee's furrowed brow smoothing into tranquility, shoulders dropping, clenched fists opening palm-up on knees, imaginary chains falling away from wrists and ankles, breath deepening, soft smile emerging, golden light touching face, mental peace visibly manifesting in relaxed posture. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 44.64,
+      "end": 47.58,
+      "duration": 2.94,
+      "narration": "ஆறுபடை வீடுகளை நினைத்து முருகனை வணங்குங்கள்.",
+      "overlay_text": "ஆறுபடை வீடுகளை நினைத்து முருகனை வணங்குங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/08/30/228847_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of six distinct temple gopurams appearing sequentially in thought bubbles above a meditating devotee: Thiruparankundram, Tiruchendur, Palani, Swamimalai, Thiruthani, Pazhamudircholai, each with unique architecture, then devotee bowing low before a central Murugan vel, forehead touching ground. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 47.58,
+      "end": 52.22,
+      "duration": 4.64,
+      "narration": "மேலதிக ஆன்மீகத் தகவல்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "மேலதிக ஆன்மீகத் தகவல்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a smartphone screen glowing in dark hands, thumb scrolling upward, a clean interface with spiritual imagery but no readable text, warm light reflecting on face, finger tapping a generic link button, screen fading to soft om symbol, connection established. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-01ac08a4.mp4"
+}
