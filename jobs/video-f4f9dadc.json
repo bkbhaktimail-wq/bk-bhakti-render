@@ -1,0 +1,134 @@
+{
+  "id": "video-f4f9dadc",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "முருகன் அருளால் கடன் தொல்லை தீர சக்தி வாய்ந்த பரிகாரம் #Shorts",
+  "audio": "samples/video-f4f9dadc/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "முருகன் அருள் பெற இந்த பரிகாரம்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.05,
+      "duration": 4.05,
+      "narration": "செவ்வாய்க்கிழமை மாலை ஆறு மணிக்கு முருகன் கோவிலுக்குச் செல்லுங்கள்.",
+      "overlay_text": "செவ்வாய்க்கிழமை மாலை ஆறு மணிக்கு முருகன் கோவிலுக்குச் செல்லுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee walking along a stone path toward a South Indian temple at Tuesday twilight, six o'clock, sky glowing amber, bare feet on cool granite, hands folded in reverence, temple silhouette centered against dimming light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.05,
+      "end": 9.24,
+      "duration": 5.19,
+      "narration": "ஆறு அகல் விளக்குகளில் நல்லெண்ணெய் ஊற்றி, சிவப்பு நிற திரி போட்டு தீபம் ஏற்றுங்கள்.",
+      "overlay_text": "ஆறு அகல் விளக்குகளில் நல்லெண்ணெய் ஊற்றி, சிவப்பு நிற திரி போட்டு தீபம் ஏற்றுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands pouring golden sesame oil from a brass spoon into six wide clay lamps arranged in a row, placing crimson cotton wicks into each, then touching a flame to light them, wicks catching fire sequentially, warm glow spreading. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.24,
+      "end": 13.72,
+      "duration": 4.48,
+      "narration": "மூலவர் சன்னதியில் முருகனுக்கு சிவப்பு நிற அரளி மலர்களைச் சமர்ப்பித்து,",
+      "overlay_text": "மூலவர் சன்னதியில் முருகனுக்கு சிவப்பு நிற அரளி மலர்களைச் சமர்ப்பித்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video inside a sanctum sanctorum, a bronze Murugan statue adorned with silk, devotee's hands gently placing a cascade of fresh red oleander flowers at the feet of Murugan, petals scattering, fragrance implied by slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.72,
+      "end": 18.11,
+      "duration": 4.39,
+      "narration": "'ஓம் சரவணபவ' மந்திரத்தை மனதார 108 முறை ஜபிக்கவும்.",
+      "overlay_text": "'ஓம் சரவணபவ' மந்திரத்தை மனதார 108 முறை ஜபிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee seated cross-legged on stone floor, eyes closed, lips moving silently, right thumb rhythmically touching each fingertip of folded hands counting 108 repetitions, face serene, breath steady, centered in dim lamp light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 18.11,
+      "end": 23.52,
+      "duration": 5.41,
+      "narration": "வழிபாட்டின் முடிவில், முருகனின் பிரசாதமாகத் தரப்படும் விபூதியை நெற்றியில் பூசிக்கொண்டு,",
+      "overlay_text": "வழிபாட்டின் முடிவில், முருகனின் பிரசாதமாகத் தரப்படும் விபூதியை நெற்றியில் பூசிக்கொண்டு,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video close-up of three fingertips lifting gray sacred ash from a copper plate, pressing gently onto the center of a forehead in three horizontal lines, ash adhering to skin, devotee's eyes closed in gratitude. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.52,
+      "end": 27.38,
+      "duration": 3.86,
+      "narration": "கோவிலின் வலம் வரும் போது ஒன்பது முறை முருகனைத் தியானிக்கவும்.",
+      "overlay_text": "கோவிலின் வலம் வரும் போது ஒன்பது முறை முருகனைத் தியானிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee walking clockwise around a temple corridor, pausing at each cardinal point to bring palms together at heart, bowing head briefly nine times total while meditating on Murugan, bare feet on carved stone, pillars flanking the path. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 27.38,
+      "end": 32.17,
+      "duration": 4.79,
+      "narration": "இந்த சக்தி வாய்ந்த பரிகாரத்தை தொடர்ந்து ஆறு செவ்வாய்க்கிழமைகள் செய்து வந்தால்,",
+      "overlay_text": "இந்த சக்தி வாய்ந்த பரிகாரத்தை தொடர்ந்து ஆறு செவ்வாய்க்கிழமைகள் செய்து வந்தால்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the same devotee returning to the temple entrance on six successive Tuesday evenings, each arrival marked by changing twilight hues, carrying fresh flowers and oil, footsteps echoing devotion, focus on the repeated ritual act. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 32.17,
+      "end": 38.16,
+      "duration": 5.99,
+      "narration": "உங்களை வாட்டி வதைக்கும் தீராத கடன் தொல்லைகள் மற்றும் எதிரிகளின் தொல்லைகள் அனைத்தும் விலகி ஓடும்.",
+      "overlay_text": "உங்களை வாட்டி வதைக்கும் தீராத கடன் தொல்லைகள் மற்றும் எதிரிகளின் தொல்லைகள் அனைத்தும் விலகி ஓடும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing tall at dawn, heavy dark shadows representing burdens and adversaries fading away into the morning mist, face uplifted, shoulders relaxing, breath deepening in relief, standing in a serene, open space. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 38.16,
+      "end": 43.52,
+      "duration": 5.36,
+      "narration": "வாழ்வில் நினைத்து பார்க்க முடியாத முன்னேற்றமும், சகல ஐஸ்வர்யங்களும் உங்களைத் தேடி வரும்.",
+      "overlay_text": "வாழ்வில் நினைத்து பார்க்க முடியாத முன்னேற்றமும், சகல ஐஸ்வர்யங்களும் உங்களைத் தேடி வரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing in a bright, sunlit home, hands open to receive a shower of golden light and prosperity, face glowing with joy, eyes wide, smile blooming as they embrace a sense of newfound abundance and success. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 43.52,
+      "end": 48.971,
+      "duration": 5.451,
+      "narration": "மேலும் ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com ஐப் பார்க்கவும்",
+      "overlay_text": "மேலும் ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com ஐப் பார்க்கவும்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/08/30/228847_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a seeker seated under a banyan tree at sunrise, holding a smartphone with a blank, dark screen, finger scrolling slowly, posture attentive, soft light illuminating face, suggesting quiet pursuit of spiritual knowledge without any visible text or labels. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2024/04/17/208314_small.mp4"
+  ],
+  "output": "output/video-f4f9dadc.mp4"
+}
