@@ -1,0 +1,134 @@
+{
+  "id": "video-ee7e4efd",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "தைப்பூசம் 13 நாட்கள்! முருகன் வீட்டு பூஜை மாதிரி தயாரிக்கலாம் #Shorts",
+  "audio": "samples/video-ee7e4efd/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பூசம் தயாரிப்பு முருகன் அருள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.11,
+      "duration": 5.11,
+      "narration": "தைப்பூசம் 13 நாட்களில்! முருகன் அருள் பெற மாதிரி தயாரிக்கலாமா?",
+      "overlay_text": "தைப்பூசம் 13 நாட்களில்! முருகன் அருள் பெற மாதிரி தயாரிக்கலாமா?",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a sunlit home hallway, looking at a blank wall, counting thirteen days on their fingers, expression focused and hopeful, morning light streaming through a nearby window, dust motes drifting, subtle breath visible in the cool air, no calendars or written dates visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.11,
+      "end": 8.31,
+      "duration": 3.2,
+      "narration": "தைப்பூசம் தெய்வநாயகி வேல் அருளிய தினம்.",
+      "overlay_text": "தைப்பூசம் தெய்வநாயகி வேல் அருளிய தினம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a close-up of a person looking at a small, ornate statue of Lord Murugan, soft morning glow illuminating the deity, hands resting in a prayer position, quiet reverence in slow deliberate movement, no other objects or printed paper visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 8.31,
+      "end": 12.37,
+      "duration": 4.06,
+      "narration": "குடும்பம் முழுவதும் விரதம், காவடி, பால் குடம் தயாரிக்கவும்.",
+      "overlay_text": "குடும்பம் முழுவதும் விரதம், காவடி, பால் குடம் தயாரிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of three family members in a kitchen: an older woman tying a yellow cloth bundle, a man polishing a brass milk pot, a younger woman arranging peacock feathers on a wooden kavadi frame, coordinated movements, steam rising, morning light, no text or labels visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 12.37,
+      "end": 17.51,
+      "duration": 5.14,
+      "narration": "பூஜை நாள் முன்பு வீட்டு வேதியை தூய்மைப்படுத்தி, முருகன் சன்னதியில் மஞ்சள்,",
+      "overlay_text": "பூஜை நாள் முன்பு வீட்டு வேதியை தூய்மைப்படுத்தி, முருகன் சன்னதியில் மஞ்சள்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a woman sweeping a tiled house entrance with a coconut-frond broom, sweeping outward, then walking to a corner shelf, lifting a small brass bowl of yellow turmeric powder, sprinkling it gently onto a clean cloth near a statue of Lord Murugan, morning shadows long. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 17.51,
+      "end": 23.86,
+      "duration": 6.35,
+      "narration": "குங்குமம், சந்தனம், செவ்வள்ளி மலர்கள், பழங்கள் (வாழைப்பழம், தேங்காய்),",
+      "overlay_text": "குங்குமம், சந்தனம், செவ்வள்ளி மலர்கள், பழங்கள் (வாழைப்பழம், தேங்காய்),",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands placing items on a cloth before a statue of Lord Murugan: a red kumkum container, a sandalwood paste block, a bunch of red oleander flowers, a banana, a whole coconut with husk, each item set down deliberately, fingers arranging spacing, soft daylight. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.86,
+      "end": 29.48,
+      "duration": 5.62,
+      "narration": "பஞ்சாமிர்தம், கற்பூரம், தூபம், வெற்றிலை, பாக்கு வைக்கவும்.",
+      "overlay_text": "பஞ்சாமிர்தம், கற்பூரம், தூபம், வெற்றிலை, பாக்கு வைக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands continuing to arrange items before a statue of Lord Murugan: a small bowl of panchamirtham, a camphor tablet, an incense stick standing in a holder, a fresh betel leaf, two areca nuts, each placed in sequence, fingertips adjusting positions, calm unhurried pace. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 29.48,
+      "end": 31.88,
+      "duration": 2.4,
+      "narration": "பூஜை நேரம்: காலை மணிநேரம் குளித்து,",
+      "overlay_text": "பூஜை நேரம்: காலை மணிநேரம் குளித்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person pouring water from a brass mug over their head in a tiled bathroom, water cascading down shoulders, eyes closed, steam rising, then stepping out wrapping a towel, morning light through a frosted window, droplets glistening, no visible writing. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 31.88,
+      "end": 37.73,
+      "duration": 5.85,
+      "narration": "தீபம் ஏற்றி, ஓம் சரவண பவ, ஓம் சுப்பிரமண்யாய நமஹ, ஓம் சண்முகாய நமஹ என ஜபிக்கவும்.",
+      "overlay_text": "தீபம் ஏற்றி, ஓம் சரவண பவ, ஓம் சுப்பிரமண்யாய நமஹ, ஓம் சண்முகாய நமஹ என ஜபிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person striking a match, lighting a cotton wick in a brass lamp before a statue of Lord Murugan, flame catching, then sitting cross-legged, hands forming prayer mudra, lips moving silently in chant, eyes closed, flame flickering, warm glow on face. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 37.73,
+      "end": 44.6,
+      "duration": 6.87,
+      "narration": "கந்த சஷ்டி கவசம், திருப்புகழ் பாடவும். பூஜை கிட் மற்றும் விவரங்கள் https: //bkbhakti.",
+      "overlay_text": "கந்த சஷ்டி கவசம், திருப்புகழ் பாடவும். பூஜை கிட் மற்றும் விவரங்கள் https: //bkbhakti.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the same person remaining seated before a statue of Lord Murugan, head slightly tilted back, mouth opening and closing in melodic recitation, hands resting on knees, no book or paper, pure vocal devotion, lamp flame steady beside them, morning brightness increasing. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 44.6,
+      "end": 50.251,
+      "duration": 5.651,
+      "narration": "com/kit-thai-poosam-murugan. மேலும் விவரங்கள் https: //bkbhakti. com",
+      "overlay_text": "com/kit-thai-poosam-murugan. மேலும் விவரங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/08/30/228847_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the person sitting peacefully before a statue of Lord Murugan, hands resting on knees, eyes closed in meditation, lamp flame burning steadily, morning brightness increasing, no smartphone or electronic devices visible, session concluding with a peaceful transition. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2024/04/17/208314_small.mp4"
+  ],
+  "output": "output/video-ee7e4efd.mp4"
+}
