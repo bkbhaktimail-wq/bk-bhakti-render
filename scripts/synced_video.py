@@ -194,12 +194,17 @@ def render_synced_job(r: Any, job_path: Path, job: dict[str, Any], output_dir: P
             for extra_fallback in job.get("stock_fallbacks") or []:
                 if isinstance(extra_fallback, str) and ("video", extra_fallback) not in candidates:
                     candidates.append(("video", extra_fallback))
+            for extra_fallback in job.get("stock_fallbacks") or []:
+                if isinstance(extra_fallback, str) and ("video", extra_fallback) not in candidates:
+                    candidates.append(("video", extra_fallback))
             if scene.get("image") and not require_video:
                 candidates.append(("image", str(scene["image"])))
 
             score = None
             for attempt, (candidate_kind, ref) in enumerate(candidates):
                 try:
+                    if ref != video_ref and ref in (job.get("stock_fallbacks") or []) and ref in (job.get("_used_stock_fallbacks") or []):
+                        continue
                     if ref != video_ref and ref in (job.get("stock_fallbacks") or []) and ref in (job.get("_used_stock_fallbacks") or []):
                         continue
                     if ref != video_ref and ref in (job.get("stock_fallbacks") or []) and ref in (job.get("_used_stock_fallbacks") or []):
