@@ -11,7 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
-  "render_retry": 1,
+  "render_retry": 2,
   "thumbnail_problem": "தைப்பூசத்திற்கு தயாராகுவோம்",
   "scenes": [
     {
@@ -32,7 +32,7 @@
       "narration": "இன்று ஜனவரி 10, 2027, ஞாயிற்றுக்கிழமை. ஞாயிறு என்பது சூரியனுக்கு உரிய நாள் என்றாலும்,",
       "overlay_text": "இன்று ஜனவரி 10, 2027, ஞாயிற்றுக்கிழமை. ஞாயிறு என்பது சூரியனுக்கு உரிய நாள் என்றாலும்,",
       "type": "video",
-      "video": "https://cdn.pixabay.com/video/2026/06/16/358693_small.mp4",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
       "video_provider": "Pixabay",
       "video_prompt": "Cinematic horizontal video of a bright golden sun rising slowly over a calm horizon at dawn, casting warm orange and yellow light across the sky, symbolizing the start of a Sunday morning. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     },
@@ -307,7 +307,7 @@
       "narration": "'ஓம் சுப்பிரமண்யாய நமஹ' மற்றும் 'ஓம் சண்முகாய நமஹ' ஆகிய மந்திரங்களை இன்று 108 முறை ஜபிப்பது உத்தமம்.",
       "overlay_text": "'ஓம் சுப்பிரமண்யாய நமஹ' மற்றும் 'ஓம் சண்முகாய நமஹ' ஆகிய மந்திரங்களை இன்று 108 முறை ஜபிப்பது உத்தமம்.",
       "type": "video",
-      "video": "https://cdn.pixabay.com/video/2026/06/16/358693_small.mp4",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
       "video_provider": "Pixabay",
       "video_prompt": "Cinematic horizontal video of a person sitting in a meditative posture, counting wooden prayer beads held in their right hand, lips moving silently in rhythmic repetition of mantras, with a focused and devout expression in a clean, quiet home setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     },
@@ -400,5 +400,6 @@
       "video_prompt": "Cinematic horizontal video of a person closing a laptop after viewing a blank screen, then looking directly into the camera with a peaceful, inviting smile, encouraging viewers to follow the provided spiritual resources for continued guidance. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     }
   ],
+  "stock_fallbacks": [],
   "output": "output/video-2261f766.mp4"
 }
