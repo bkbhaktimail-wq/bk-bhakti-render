@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "தைப்பூச சிறப்பு ராசி பலன்",
   "scenes": [
     {
@@ -168,11 +169,6 @@
       "video_prompt": "Cinematic vertical video of a bronze temple bell swinging gently after being struck, resonant vibration visible in air, cut to close-up of camphor flame arcing in circular aarti before a Murugan vel, smoke curling upward, hands in anjali mudra, golden hour light, peaceful wordless closure. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     }
   ],
-  "stock_fallbacks": [
-    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
-    "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4",
-    "https://cdn.pixabay.com/video/2018/08/12/17763-285184092_large.mp4",
-    "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4"
-  ],
+  "stock_fallbacks": [],
   "output": "output/video-003a853b.mp4"
 }
