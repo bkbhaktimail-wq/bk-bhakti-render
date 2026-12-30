@@ -1,0 +1,112 @@
+{
+  "id": "video-21d59903",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "தைப்பூசம் 10 நாள் முன்: வேல் பெறும் விதி #Shorts",
+  "audio": "samples/video-21d59903/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பூசம் வேல் பெறும் நாள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.99,
+      "duration": 5.99,
+      "narration": "தைப்பூசம் 10 நாள்கள் முன்! முருகன் அன்னை பார்வதியிடம் வேல் பெற்ற நாள் தைப்பூசம்.",
+      "overlay_text": "தைப்பூசம் 10 நாள்கள் முன்! முருகன் அன்னை பார்வதியிடம் வேல் பெற்ற நாள் தைப்பூசம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Murugan standing radiant as Goddess Parvati gently places a golden Vel into his outstretched right hand, both deities glowing in warm divine light, Parvati's silk saree flowing, Murugan's peacock feathers shimmering, the Vel gleaming with celestial energy at the moment of transfer, capturing the sacred bestowal in a serene celestial setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.99,
+      "end": 9.94,
+      "duration": 3.95,
+      "narration": "தை மாதம் பூசம் நட்சத்திரத்தில் ஞான வேல் அருளப்பட்டது.",
+      "overlay_text": "தை மாதம் பூசம் நட்சத்திரத்தில் ஞான வேல் அருளப்பட்டது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a luminous golden Vel descending through a starlit night sky, the spear rotating slowly as it radiates brilliant jnana light, tiny constellation stars forming a pattern above, the Vel's tip touching a devotee's forehead in silent blessing, emphasizing the spiritual grace of the Thai month Poosam nakshatra without any visible text or labels. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.94,
+      "end": 14.55,
+      "duration": 4.61,
+      "narration": "குடும்பம் தயாரிப்பு: வீட்டு தூய்மை, கலசம் வைப்பு.",
+      "overlay_text": "குடும்பம் தயாரிப்பு: வீட்டு தூய்மை, கலசம் வைப்பு.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a family of four sweeping and mopping a tiled home entrance at morning light, mother arranging a brass kalasam filled with water, mango leaves, and coconut on a rice mound near the doorway, father wiping surfaces, children carrying flower petals in small brass bowls, showing domestic purity preparations for the festival. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14.55,
+      "end": 19.38,
+      "duration": 4.83,
+      "narration": "பால்குடம், பஞ்சாமிர்தம், எள்ளு உருளை, தேங்காய் தயாரிக்கவும்.",
+      "overlay_text": "பால்குடம், பஞ்சாமிர்தம், எள்ளு உருளை, தேங்காய் தயாரிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands preparing offerings on a banana leaf: pouring fresh milk into a silver kudam, mixing panchamirtham with banana, honey, ghee, jaggery, dates, rolling black sesame-jaggery ellu urundai into spheres, breaking a coconut halves revealing white flesh, steam rising from warm milk, focusing on the tactile preparation of traditional festival foods. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.38,
+      "end": 25.59,
+      "duration": 6.21,
+      "narration": "விரதம், உபவாசம், ஓம் சரவண பவ, ஓம் சுப்பிரமண்யாய நமஹ என ஜபிக்கவும்.",
+      "overlay_text": "விரதம், உபவாசம், ஓம் சரவண பவ, ஓம் சுப்பிரமண்யாய நமஹ என ஜபிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee seated cross-legged on a cotton mat at sunrise, eyes closed, lips moving silently chanting, rudraksha mala beads sliding through fingers, empty brass plate nearby indicating upavasam fast, soft golden light on peaceful face, conveying the meditative state of viraatam and silent japa without any audible sound or visible text. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.59,
+      "end": 28.57,
+      "duration": 2.98,
+      "narration": "கோயில் சென்று வேல் வழிபாடு, அபிஷேகம் செய்யவும்.",
+      "overlay_text": "கோயில் சென்று வேல் வழிபாடு, அபிஷேகம் செய்யவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee entering a stone temple corridor, approaching a silver Vel mounted on a pedestal, offering white flowers with both hands, then a priest pouring milk, honey, vibhuti, sandalwood water over the Vel in steady streams, liquid cascading down the spear's length into a bronze vessel, depicting the ritual abhishekam process. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.57,
+      "end": 33.56,
+      "duration": 4.99,
+      "narration": "விவரமான பூஜை கைட்: https: //bkbhakti. com/kit-thai-poosam-murugan .",
+      "overlay_text": "விவரமான பூஜை கைட்: https: //bkbhakti. com/kit-thai-poosam-murugan .",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands opening a woven bamboo puja kit box revealing organized compartments: turmeric powder, kumkum, camphor, incense sticks, sandalwood paste, betel leaves, nuts, flowers, small brass bell, each item lifted and placed in a neat row on a wooden plank, showcasing the detailed contents of the festival kit without any visible labels or text. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 33.56,
+      "end": 38.011,
+      "duration": 4.451,
+      "narration": "மேலும் பக்தி வீடியோக்கள்: https: //bkbhakti. com",
+      "overlay_text": "மேலும் பக்தி வீடியோக்கள்: https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee holding a smartphone horizontally at eye level, thumb scrolling, screen reflecting devotional video thumbnails without visible text, soft temple lamp light illuminating their focused face, other hand resting on knee in chin mudra, peaceful absorption in spiritual content, ensuring no readable writing appears on the device screen. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2023/06/23/168438-839220662_small.mp4"
+  ],
+  "output": "output/video-21d59903.mp4"
+}
