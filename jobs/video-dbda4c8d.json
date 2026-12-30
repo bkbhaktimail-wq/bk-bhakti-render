@@ -1,0 +1,123 @@
+{
+  "id": "video-dbda4c8d",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "தைப்பூசம் முருகன் வழிபாடு – 8 AM லல் கிதாப் உபாயம் #Shorts",
+  "audio": "samples/video-dbda4c8d/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பூசம் முருகன் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 2.25,
+      "duration": 2.25,
+      "narration": "தைப்பூசம் நாளில் முருகன் அருள் பெற வேண்டுமா?",
+      "overlay_text": "தைப்பூசம் நாளில் முருகன் அருள் பெற வேண்டுமா?",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing before a home altar at dawn, gazing at a stone Murugan vigraham with folded hands, eyes closed in prayer, soft morning light illuminating the deity's vel and peacock, gentle breath visible in cool air. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 2.25,
+      "end": 6.821,
+      "duration": 4.571,
+      "narration": "சुब் 6 மணி முதல் 8 மணி வரை ராது காலம் தவிர் தூய்மையாக இருங்கள்",
+      "overlay_text": "சुब் 6 மணி முதல் 8 மணி வரை ராது காலம் தவிர் தூய்மையாக இருங்கள்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a man pouring water from a brass pot over his head in a courtyard at 6 AM, dawn light breaking, then draping a clean white veshti, wiping droplets from skin, movements deliberate and unhurried, quiet neighborhood waking. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 6.821,
+      "end": 11.939,
+      "duration": 5.118,
+      "narration": "வெள்ளை பூ, மஞ்சள், குங்குமம், பழம், நெய் விளக்கு, அரிசி, தீபம், தூபம் எல்லாம் தயாரிக்கவும்",
+      "overlay_text": "வெள்ளை பூ, மஞ்சள், குங்குமம், பழம், நெய் விளக்கு, அரிசி, தீபம், தூபம் எல்லாம் தயாரிக்கவும்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands arranging items on a banana leaf: white jasmine flowers, yellow turmeric powder in a small mound, red kumkum, a ripe banana, a brass ghee lamp with cotton wick, raw rice grains, an oil deepam, incense sticks standing in a holder, morning shadows lengthening. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.939,
+      "end": 15.669,
+      "duration": 3.73,
+      "narration": "முருகன் விகிரகத்தை சுத்தம் செய்து அமர்த்தி அபிஷேகம் செய்க",
+      "overlay_text": "முருகன் விகிரகத்தை சுத்தம் செய்து அமர்த்தி அபிஷேகம் செய்க",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a woman gently wiping a stone Murugan vigraham with a damp cloth, placing it on a wooden peetam, then pouring milk from a silver tumbler over the deity's head, followed by water, honey, and vibhuti, each liquid cascading down the vel and peacock feathers. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 15.669,
+      "end": 20.47,
+      "duration": 4.801,
+      "narration": "அரிசி, தீபம், தூபம், பழம், நெய் விளக்கு ஆகியவற்றை அர்ப்பித்து காவடி ஏற்றவும்",
+      "overlay_text": "அரிசி, தீபம், தூபம், பழம், நெய் விளக்கு ஆகியவற்றை அர்ப்பித்து காவடி ஏற்றவும்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands placing rice at the Murugan vigraham's feet, lighting an oil deepam and ghee lamp, waving incense in circles, offering a banana, then a man lifting a decorated wooden kavadi arch onto his shoulders, adjusting the ropes, peacock feathers swaying as he rises. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 20.47,
+      "end": 22.971,
+      "duration": 2.501,
+      "narration": "பிரசாதம் குடும்பத்தாருக்கு விதிக்கவும்",
+      "overlay_text": "பிரசாதம் குடும்பத்தாருக்கு விதிக்கவும்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a woman handing banana pieces and rice prasadam to seated family members—an elderly man, a woman, two children—each receiving with cupped palms, heads bowed, steam rising from the offerings, shared smiles in the lamplit room. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 22.971,
+      "end": 26.85,
+      "duration": 3.879,
+      "narration": "இதனால் ஆரோக்கியம், வெற்றி, குடும்ப சமாதானம் கிடைக்கும்",
+      "overlay_text": "இதனால் ஆரோக்கியம், வெற்றி, குடும்ப சமாதானம் கிடைக்கும்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the family embracing in the living room, the elderly man placing a hand on a child's head in blessing, the woman pressing palms together at her chest, sunlight streaming through windows, laughter lines visible, bodies relaxed in mutual affection. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 26.85,
+      "end": 31.7,
+      "duration": 4.85,
+      "narration": "மேலும் விவரங்கள் https: //bkbhakti. com/kit-thai-poosam-murugan",
+      "overlay_text": "மேலும் விவரங்கள் https: //bkbhakti. com/kit-thai-poosam-murugan",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee holding a smartphone at chest level, thumb scrolling on a blank screen, face illuminated by soft glow, Murugan vel pendant visible at neck, other hand resting on knee, seated cross-legged on a mat, peaceful expression. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 31.7,
+      "end": 34.8,
+      "duration": 3.1,
+      "narration": "நீங்கள் இப்போது https: //bkbhakti. com",
+      "overlay_text": "நீங்கள் இப்போது https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a woman tapping a blank smartphone screen with her index finger, eyes looking at the device, a brass Murugan statue blurred in background, morning tea cup beside her, fingers moving naturally, calm focus in early light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4"
+  ],
+  "output": "output/video-dbda4c8d.mp4"
+}
