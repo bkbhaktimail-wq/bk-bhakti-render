@@ -1647,6 +1647,29 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def _unrelated_to_current_push(job: str) -> bool:
+    import os
+    import json
+
+    if os.environ.get("GITHUB_EVENT_NAME") != "push":
+        return False
+    try:
+        with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+            event = json.load(f)
+        before = str(event.get("before") or "")
+        after = str(event.get("after") or "")
+        if not before or set(before) == {"0"} or not after:
+            return False
+        result = subprocess.run(
+            ["git", "diff", "--name-only", before, after, "--", "jobs"],
+            check=True, capture_output=True, text=True,
+        )
+        changed = {line.strip() for line in result.stdout.splitlines() if line.strip().endswith(".json")}
+        return bool(changed) and Path(job).as_posix() not in changed
+    except Exception:
+        return False
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -1657,6 +1680,9 @@ def main(argv: list[str] | None = None) -> int:
         job = args.job_flag or args.job
         if not job:
             parser.error("Provide a job manifest path or pass --smoke-test.")
+        if _unrelated_to_current_push(job):
+            print(f"Skipping unchanged manifest: {job}", flush=True)
+            return 0
         render_job(Path(job))
         return 0
     except RenderError as exc:

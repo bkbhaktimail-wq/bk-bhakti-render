@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "தைப்பூசத்திற்கு தயாராகுவோம்",
   "scenes": [
     {

@@ -28,7 +28,8 @@ def caption_chunks(text: str) -> list[str]:
     if current:
         chunks.append(" ".join(current))
     if len(chunks) > 1 and len(chunks[-1]) < 12 and len(chunks[-2]) + len(chunks[-1]) < 65:
-        chunks[-2] += " " + chunks.pop()
+        last = chunks.pop()
+        chunks[-1] += " " + last
     return chunks
 
 
