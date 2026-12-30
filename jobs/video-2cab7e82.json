@@ -1,0 +1,103 @@
+{
+  "id": "video-2cab7e82",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "முருகன் கதை மற்றும் மந்திரம் - ஐந்து மணி பக்தி #Shorts",
+  "audio": "samples/video-2cab7e82/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "முருகன் வேல் ஆசீர்வாதம்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.38,
+      "duration": 3.38,
+      "narration": "உதயம் முருகன் ஆசீர்வாதம் தரும் நேரம்!",
+      "overlay_text": "உதயம் முருகன் ஆசீர்வாதம் தரும் நேரம்!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Murugan standing atop a misty hill at dawn, six faces serene, golden vel resting on his shoulder, right hand raised in abhaya mudra blessing downward, warm amber light breaking through clouds illuminating his peacock feather crown and saffron dhoti, gentle breeze moving garlands. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 3.38,
+      "end": 8.08,
+      "duration": 4.7,
+      "narration": "சூரபத்மன் வதை செய்து முருகன் வேல் ஏற்றினார்.",
+      "overlay_text": "சூரபத்மன் வதை செய்து முருகன் வேல் ஏற்றினார்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Murugan victorious on a battlefield at midday, demon Surapadman's mango tree form collapsing behind him, Murugan's muscular arm thrusting the divine vel skyward, vel tip blazing with golden fire, peacock feathers fluttering at his waist, dust motes dancing in harsh sunlight. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 8.08,
+      "end": 12.64,
+      "duration": 4.56,
+      "narration": "அவருடைய வேல் நமக்கும் விதை தருவார்.",
+      "overlay_text": "அவருடைய வேல் நமக்கும் விதை தருவார்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the radiant vel hovering horizontally at chest level, emitting streams of golden light particles that drift downward onto cupped palms of devotees kneeling below, each hand receiving glowing seeds that sprout tiny green shoots instantly, vel shaft smooth and unadorned, soft focus background. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 12.64,
+      "end": 19.57,
+      "duration": 6.93,
+      "narration": "ஓம் சரவணபவாய நம: என்ற மந்திரம் முருகனின் சக்தியை அழைக்கிறது.",
+      "overlay_text": "ஓம் சரவணபவாய நம: என்ற மந்திரம் முருகனின் சக்தியை அழைக்கிறது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee seated cross-legged on a stone floor at twilight, eyes closed, rudraksha mala beads flowing through fingers, lips moving silently, each breath creating visible ripples in the air that coalesce into a faint six-pointed star above the crown, oil lamp flame steady beside folded hands. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.57,
+      "end": 25.81,
+      "duration": 6.24,
+      "narration": "இதன் அர்த்தம்: சரவணன் எனும் முருகன் எங்கள் மனதில் வாசிக்கும்.",
+      "overlay_text": "இதன் அர்த்தம்: சரவணன் எனும் முருகன் எங்கள் மனதில் வாசிக்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee's chest close-up, hand pressing flat over heart center, warm golden glow emanating from beneath palm spreading through ribcage like sunrise, subtle silhouette of a youthful six-faced Lord Murugan pulsing within the light, eyes opening slowly with tears of recognition, soft bokeh background. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.81,
+      "end": 31.72,
+      "duration": 5.91,
+      "narration": "பூஜை செய்து மந்திரம் ஜபிக்கும் போது அமைதி பெறுவோம்.",
+      "overlay_text": "பூஜை செய்து மந்திரம் ஜபிக்கும் போது அமைதி பெறுவோம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a woman performing archana at a home shrine before sunrise, offering jasmine flowers one by one onto a small vel icon, then settling into meditation with mala, shoulders dropping, facial muscles smoothing into profound stillness, breath barely moving a nearby flame, morning light creeping across floor. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 31.72,
+      "end": 36.61,
+      "duration": 4.89,
+      "narration": "தேடுங்கள் https: //bkbhakti. com",
+      "overlay_text": "தேடுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands holding a smartphone at eye level in a dim room, thumb scrolling on a glowing screen reflecting in wide eyes, face illuminated by cool blue light, other hand forming chin mudra, posture intent and searching, background blurred into darkness, screen displaying only abstract light patterns. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/10/18/236928_small.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-2cab7e82.mp4"
+}
