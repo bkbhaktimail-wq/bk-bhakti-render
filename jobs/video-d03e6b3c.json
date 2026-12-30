@@ -11,7 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
-  "render_retry": 1,
+  "render_retry": 2,
   "thumbnail_problem": "முருகப்பெருமானின் சக்திவாய்ந்த வழிபாடு",
   "scenes": [
     {
@@ -32,7 +32,7 @@
       "narration": "இன்று உங்கள் இல்லத்தில் முருகனுக்கு எப்படி வழிபாடு செய்வது என்று பார்ப்போம்.",
       "overlay_text": "இன்று உங்கள் இல்லத்தில் முருகனுக்கு எப்படி வழிபாடு செய்வது என்று பார்ப்போம்.",
       "type": "video",
-      "video": "https://cdn.pixabay.com/video/2026/06/16/358693_small.mp4",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
       "video_provider": "Pixabay",
       "video_prompt": "Cinematic vertical video of a person standing in a clean home puja corner at daytime, turning toward a blank wall space, palms open in welcoming gesture, soft natural light from window, preparing for a worship setup dedicated to Lord Murugan. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     },
@@ -125,5 +125,6 @@
       "video_prompt": "Cinematic vertical video of the devotee holding a blank smartphone at chest level at daytime, thumb scrolling on screen, face illuminated by soft glow, posture relaxed and connected, suggesting seeking further spiritual knowledge without any visible website addresses or text. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     }
   ],
+  "stock_fallbacks": [],
   "output": "output/video-d03e6b3c.mp4"
 }
