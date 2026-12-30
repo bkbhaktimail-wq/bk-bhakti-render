@@ -1,0 +1,112 @@
+{
+  "id": "video-6ddcdd0f",
+  "format": "short",
+  "series": "2am-rasi-palan",
+  "title": "2 AM ராசி பலன்: இன்று முருகனின் அருள் யாருக்கு? #Shorts",
+  "audio": "samples/video-6ddcdd0f/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "முருகன் அருள் யாருக்கு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.26,
+      "duration": 3.26,
+      "narration": "இரவு இரண்டு மணி! நிசப்தமான இந்த வேளையில்,",
+      "overlay_text": "இரவு இரண்டு மணி! நிசப்தமான இந்த வேளையில்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a dark, silent bedroom at 2:00 AM, faint moonlight filtering through curtains, absolute stillness, deep shadows, cool blue tones, a sense of quiet waiting in the middle of the night, no clocks or visible numbers. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 3.26,
+      "end": 9.11,
+      "duration": 5.85,
+      "narration": "உங்கள் ராசிக்கு முருகப்பெருமான் என்ன அருளாசி வழங்குகிறார் என்று பார்ப்போம்!",
+      "overlay_text": "உங்கள் ராசிக்கு முருகப்பெருமான் என்ன அருளாசி வழங்குகிறார் என்று பார்ப்போம்!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Murugan standing majestically, adorned in traditional golden jewelry and a silk dhoti, holding his divine Vel spear, soft golden light radiating from his figure, serene and powerful expression, dark temple background, divine presence. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.11,
+      "end": 14.83,
+      "duration": 5.72,
+      "narration": "இன்று தைப்பூசத்திற்கு முந்தைய நாள், ஆறுபடை வீடுகளிலும் அருட்கடாட்சம் பொழியும் நேரம்.",
+      "overlay_text": "இன்று தைப்பூசத்திற்கு முந்தைய நாள், ஆறுபடை வீடுகளிலும் அருட்கடாட்சம் பொழியும் நேரம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a grand stone temple gateway tower silhouetted against a pre-dawn sky, a single oil lamp flickering at the threshold, subtle mist rising, peaceful atmosphere, no calendars or written dates. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14.83,
+      "end": 19.58,
+      "duration": 4.75,
+      "narration": "மேஷம் முதல் மீனம் வரை உள்ள பன்னிரண்டு ராசிக்காரர்களின் இன்னல்கள் தீர,",
+      "overlay_text": "மேஷம் முதல் மீனம் வரை உள்ள பன்னிரண்டு ராசிக்காரர்களின் இன்னல்கள் தீர,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of twelve diverse individuals standing in a gentle arc, wearing simple cotton clothes, shoulders relaxing, faces shifting from worry to relief, warm sunrise light washing over them, slow motion, unified sense of release. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.58,
+      "end": 23.33,
+      "duration": 3.75,
+      "narration": "கந்தனின் வேல் உங்களைக் காக்கட்டும்.",
+      "overlay_text": "கந்தனின் வேல் உங்களைக் காக்கட்டும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a radiant silver Vel spear hovering vertically in mid-air, emitting soft golden particles that form a protective dome around a kneeling devotee, divine glow pulsing rhythmically, dark background, sacred energy visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.33,
+      "end": 29.44,
+      "duration": 6.11,
+      "narration": "மனமுருகி 'அரோகரா' என்று கந்தனை நினைப்போம். இன்றைய நாளின் முழுமையான ஆன்மீக வழிகாட்டுதல்களையும்,",
+      "overlay_text": "மனமுருகி 'அரோகரா' என்று கந்தனை நினைப்போம். இன்றைய நாளின் முழுமையான ஆன்மீக வழிகாட்டுதல்களையும்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee with tear-filled eyes, hands pressed together at heart level, lips moving silently in prayer, golden light expanding from their chest outward, body swaying gently, overwhelming devotion, close-up intimate framing. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 29.44,
+      "end": 36.8,
+      "duration": 7.36,
+      "narration": "உங்கள் ராதிக்கான சிறப்பு பரிகாரங்களையும் அறிய এখনই நமது வலைத்தளத்தைப் பார்வையிடுங்கள் https:",
+      "overlay_text": "உங்கள் ராதிக்கான சிறப்பு பரிகாரங்களையும் அறிய এখনই நமது வலைத்தளத்தைப் பார்வையிடுங்கள் https:",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a dim room, hands folded in prayer, looking towards a glowing, ethereal vision of Lord Murugan appearing in the air, soft light illuminating their face, expression of deep spiritual focus and reverence. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 36.8,
+      "end": 38.491,
+      "duration": 1.691,
+      "narration": "//bkbhakti. com",
+      "overlay_text": "//bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a quiet room, hands held in a prayer position, looking at a blank, glowing smartphone screen held in their palm, soft light reflecting on their face, calm and meditative posture. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+    "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+    "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
+    "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4"
+  ],
+  "output": "output/video-6ddcdd0f.mp4"
+}
