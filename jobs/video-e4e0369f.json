@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "முருகன் காலை அருள்",
   "scenes": [
     {
@@ -81,10 +82,7 @@
     }
   ],
   "stock_fallbacks": [
-    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
-    "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
-    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
-    "https://cdn.pixabay.com/video/2024/10/18/236928_small.mp4"
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4"
   ],
   "output": "output/video-e4e0369f.mp4"
 }
