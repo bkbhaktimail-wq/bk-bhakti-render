@@ -11,7 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
-  "render_retry": 1,
+  "render_retry": 2,
   "thumbnail_problem": "தைப்பூசத் திருநாளுக்குத் தயாராவோம்",
   "scenes": [
     {
