@@ -1,0 +1,136 @@
+{
+  "id": "video-208ceb91",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "முருகன் கதை மற்றும் மந்திரம் – 5 மணி பக்தி #Shorts",
+  "audio": "samples/video-208ceb91/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "முருகன் ஆசீர்வாதம் உதயம்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.72,
+      "duration": 3.72,
+      "narration": "வணக்கம், முருகன் ஆசீர்வாதம் உங்கள் நாளை ஒளிமயமாக்கும்!",
+      "overlay_text": "வணக்கம், முருகன் ஆசீர்வாதம் உங்கள் நாளை ஒளிமயமாக்கும்!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of two palms pressing together in namaste at chest level, golden morning light flooding the frame from behind, warm rays illuminating the joined hands and face, slow gentle motion, centered composition. Lord Murugan is present in the golden light, blessing the scene with a subtle divine radiance. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 3.72,
+      "end": 9.09,
+      "duration": 5.37,
+      "narration": "சிவன் மற்றும் பார்வதியின் திருமணத்தில் பிறந்த சக்தி முருகன்,",
+      "overlay_text": "சிவன் மற்றும் பார்வதியின் திருமணத்தில் பிறந்த சக்தி முருகன்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Shiva and Goddess Parvati seated side by side on a sacred wedding dais, adorned in traditional bridal silk and jewelry, a radiant young Murugan manifesting as a luminous child between them, divine glow, centered. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.09,
+      "end": 15.52,
+      "duration": 6.43,
+      "narration": "சூரபத்மனை வென்றதால் தேவர்கள் அனைவரும் வenerate செய்தார்கள்.",
+      "overlay_text": "சூரபத்மனை வென்றதால் தேவர்கள் அனைவரும் வenerate செய்தார்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Murugan standing victorious atop a fallen demon Surapadman, vel spear raised triumphantly, multiple devas with folded hands bowing in reverence around him, celestial battlefield lighting, centered composition. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 15.52,
+      "end": 21.98,
+      "duration": 6.46,
+      "narration": "உதய காலையில் முருகன் மந்திரம் ஓம் சரவணபவாய நம: என ஜபிக்கும்போது, மனம் அமைதியடைகிறது.",
+      "overlay_text": "உதய காலையில் முருகன் மந்திரம் ஓம் சரவணபவாய நம: என ஜபிக்கும்போது, மனம் அமைதியடைகிறது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee seated cross-legged at dawn, lips moving in silent chant, eyes closed, face bathed in soft amber sunrise light, expression shifting from tension to deep serenity, slow breathing, centered. A divine image of Murugan appears faintly in the golden morning light before the devotee. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 21.98,
+      "end": 28.64,
+      "duration": 6.66,
+      "narration": "இந்த மந்திரம் சரவணபவன் என்ற முருகனின் திருநாமத்தை வலியுறுத்துகிறது,",
+      "overlay_text": "இந்த மந்திரம் சரவணபவன் என்ற முருகனின் திருநாமத்தை வலியுறுத்துகிறது,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the same devotee continuing the chant at dawn, each syllable visibly resonating as subtle golden vibrations emanating from the throat and heart center, centered. The divine form of Murugan stands gracefully in the background, radiating a soft, golden light that fills the space around the devotee. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.64,
+      "end": 32.17,
+      "duration": 3.53,
+      "narration": "தீவிர சக்தியை உங்கள் உள்ளே அழைக்கிறது.",
+      "overlay_text": "தீவிர சக்தியை உங்கள் உள்ளே அழைக்கிறது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of intense golden-white light spiraling downward from above, entering the devotee's crown and chest, body arching slightly as radiant energy saturates the torso, fingers tingling with luminous power, centered vertical frame. The divine presence of Murugan is visible, guiding the light into the devotee. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 32.17,
+      "end": 36.55,
+      "duration": 4.38,
+      "narration": "மாலை நேரம் முருகன் திருவடியில் பூசை செய்து,",
+      "overlay_text": "மாலை நேரம் முருகன் திருவடியில் பூசை செய்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of evening twilight, a devotee kneeling before a stone Murugan statue, performing archana with bare hands placing fresh flowers at the deity's feet, oil lamp flickering beside, dimming blue-purple sky, centered. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 36.55,
+      "end": 40.48,
+      "duration": 3.93,
+      "narration": "தினமும் இம்மந்திரத்தை பத்து முறை ஓதுங்கள்.",
+      "overlay_text": "தினமும் இம்மந்திரத்தை பத்து முறை ஓதுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the devotee sitting in evening light, right thumb rhythmically touching each fingertip of the right hand counting to ten, lips moving in mantra repetition, rudraksha mala resting on knee, focused calm expression, centered. Murugan stands nearby, watching the devotee with a peaceful, blessing expression. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 40.48,
+      "end": 45.08,
+      "duration": 4.6,
+      "narration": "உங்கள் வாழ்க்கை வெற்றி மற்றும் சாந்தியால் நிரம்பும்.",
+      "overlay_text": "உங்கள் வாழ்க்கை வெற்றி மற்றும் சாந்தியால் நிரம்பும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the devotee now walking confidently through a sunlit doorway into a bright home, family members smiling in welcome, hands raised in blessing gesture, atmosphere warm and harmonious, success and peace embodied, centered. Murugan is visible in the light of the doorway, bestowing blessings upon the devotee. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 45.08,
+      "end": 48,
+      "duration": 2.92,
+      "narration": "தேடுங்கள் https: //bkbhakti. com",
+      "overlay_text": "தேடுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a peaceful seeker gazing upward with gentle curiosity, one hand resting over heart, soft golden light illuminating the face, suggesting inward search for divine connection, serene vertical portrait, centered. The divine form of Murugan appears in the golden light above, guiding the seeker's gaze. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
+    "https://cdn.pixabay.com/video/2024/08/30/228847_tiny.mp4",
+    "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-208ceb91.mp4"
+}
