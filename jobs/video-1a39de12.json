@@ -1,0 +1,134 @@
+{
+  "id": "video-1a39de12",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "காலை 5 மணி முருகன் அருள்: ரகசியமும் மந்திரமும் #Shorts",
+  "audio": "samples/video-1a39de12/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "காலை 5 மணி முருகன் அருள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 6.08,
+      "duration": 6.08,
+      "narration": "காலை ஐந்து மணி பிரம்ம முகூர்த்த நேரம். இந்த அமைதியான பொழுதில், அறுபடை வீடுகளின் நாயகன்,",
+      "overlay_text": "காலை ஐந்து மணி பிரம்ம முகூர்த்த நேரம். இந்த அமைதியான பொழுதில், அறுபடை வீடுகளின் நாயகன்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a tranquil pre-dawn sky at five AM, soft indigo light spreading over a quiet village lane, gentle breeze moving neem leaves, serene Brahma Muhurta atmosphere, no people, centered composition, slow cinematic pace. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 6.08,
+      "end": 11.652,
+      "duration": 5.572,
+      "narration": "ஞானத்தின் வடிவமான முருகப்பெருமானை நாம் எப்படி வழிபட வேண்டும் தெரியுமா?",
+      "overlay_text": "ஞானத்தின் வடிவமான முருகப்பெருமானை நாம் எப்படி வழிபட வேண்டும் தெரியுமா?",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Murugan standing majestic as wisdom incarnate, six faces radiant, vel spear in hand, peacock beside him, golden aura pulsing, soft morning light illuminates the deity, centered, slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.652,
+      "end": 16.45,
+      "duration": 4.798,
+      "narration": "ஸ்கந்த புராணம் கூறும் முருகனின் ரகசிய அவதார கதையை கேட்போம்.",
+      "overlay_text": "ஸ்கந்த புராணம் கூறும் முருகனின் ரகசிய அவதார கதையை கேட்போம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of an elderly sage seated on kusha grass, an empty blank palm-leaf bundle on lap, gesturing as if telling a story, a young listener kneels absorbed, Lord Murugan's subtle form shimmers above, warm candlelight, centered, reverent slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 16.45,
+      "end": 20.73,
+      "duration": 4.28,
+      "narration": "'ஓம் சரவண பவ' - இந்த ஆறெழுத்து மந்திரத்தின் அர்த்தம் என்ன?",
+      "overlay_text": "'ஓம் சரவண பவ' - இந்த ஆறெழுத்து மந்திரத்தின் அர்த்தம் என்ன?",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee sitting cross-legged at dawn, eyes closed, lips moving silently chanting, breath steady, faint golden light ripples in air around head, peaceful expression, soft side lighting, centered, meditative slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 20.73,
+      "end": 25.7,
+      "duration": 4.97,
+      "narration": "'ச' என்றால் சக்தி, 'ர' என்றால் அக்னி, 'வ' என்றால் வருணன், 'ந' என்றால் ஞானம்,",
+      "overlay_text": "'ச' என்றால் சக்தி, 'ர' என்றால் அக்னி, 'வ' என்றால் வருணன், 'ந' என்றால் ஞானம்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of four sequential close-ups: hands cupping glowing energy for Shakti, fingertips touching a small flame for Agni, palms offering water for Varuna, index finger touching forehead for Jnana, each gesture fluid, warm golden tones, centered, slow deliberate pace. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.7,
+      "end": 29.5,
+      "duration": 3.8,
+      "narration": "'ப' என்றால் பிரகாசம், 'வ' என்றால் விக்ன நிவாரணம்.",
+      "overlay_text": "'ப' என்றால் பிரகாசம், 'வ' என்றால் விக்ன நிவாரணம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of two sequential close-ups: palm opening releasing radiant light for Prakasham, then hand sweeping forward clearing invisible obstacles for Vigna Nivarana, particles dissolving, serene face, soft glow, centered, smooth cinematic flow. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 29.5,
+      "end": 35.14,
+      "duration": 5.64,
+      "narration": "இந்த ஆறு எழுத்துக்கள் உங்கள் உடல் சக்கரங்களை இயக்கி, पूरे நாளையும் ஆற்றலோடு மாற்றும்.",
+      "overlay_text": "இந்த ஆறு எழுத்துக்கள் உங்கள் உடல் சக்கரங்களை இயக்கி, पूरे நாளையும் ஆற்றலோடு மாற்றும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a meditator's spine glowing with six chakra points activating sequentially from base to crown, each pulsing in rhythm, then figure rises vibrant, walks through bright day radiating energy, centered, dynamic slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 35.14,
+      "end": 38.17,
+      "duration": 3.03,
+      "narration": "அதிகாலையில் குளித்து முடித்து,",
+      "overlay_text": "அதிகாலையில் குளித்து முடித்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person finishing early morning bath, pouring final mug of water over head, droplets sparkling, toweling wet hair, steam rising in cool air, fresh skin glowing, peaceful dawn backyard, centered, intimate slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 38.17,
+      "end": 44.67,
+      "duration": 6.5,
+      "narration": "விளக்கேற்றி, இந்த மந்திரத்தை 108 முறை சொல்லி முருகனை தியானியுங்கள்.",
+      "overlay_text": "விளக்கேற்றி, இந்த மந்திரத்தை 108 முறை சொல்லி முருகனை தியானியுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands lighting a brass oil lamp, flame steady, then thumb moving over 108 rudraksha beads, lips moving, eyes closed visualizing Lord Murugan's form glowing in heart space, warm amber light, centered, devotional slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 44.67,
+      "end": 50.971,
+      "duration": 6.301,
+      "narration": "வாழ்வில் சகல ஐஸ்வர்யங்களும் தேடி வரும். ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com செல்லுங்கள்",
+      "overlay_text": "வாழ்வில் சகல ஐஸ்வர்யங்களும் தேடி வரும். ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com செல்லுங்கள்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a modest home filling with golden abundance: overflowing grain jars, new clothes on a line, children laughing, elderly couple smiling, sunlight streaming through doorway, prosperity arriving naturally, no symbols or text, centered, uplifting slow motion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
+    "https://cdn.pixabay.com/video/2024/08/30/228847_tiny.mp4",
+    "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4"
+  ],
+  "output": "output/video-1a39de12.mp4"
+}
