@@ -1,0 +1,147 @@
+{
+  "id": "video-c888259c",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "புதன் கிழமை முருகன் வழிபாடு: தடைகள் நீங்க எளிய பரிகாரம் #Shorts",
+  "audio": "samples/video-c888259c/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "முருகன் அருளால் தடைகள் நீங்கும்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.84,
+      "duration": 4.84,
+      "narration": "புதன் கிழமை, ஞானத்தின் வடிவான முருகப்பெருமானை வழிபட உகந்த நாள்.",
+      "overlay_text": "புதன் கிழமை, ஞானத்தின் வடிவான முருகப்பெருமானை வழிபட உகந்த நாள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a Tamil calendar page turning smoothly to reveal Wednesday, soft golden pre-dawn light washing over the blank page, a simple brass-framed image of Lord Murugan with vel spear resting beside it, sheer curtains stirring in a gentle breeze, peaceful atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.84,
+      "end": 10.67,
+      "duration": 5.83,
+      "narration": "உங்கள் வாழ்க்கையில் உள்ள தடைகள் நீங்கி, காரிய வெற்றி கிடைக்க இந்த எளிய பரிகாரத்தை செய்யுங்கள்.",
+      "overlay_text": "உங்கள் வாழ்க்கையில் உள்ள தடைகள் நீங்கி, காரிய வெற்றி கிடைக்க இந்த எளிய பரிகாரத்தை செய்யுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person seated cross-legged on a woven mat, brow furrowed with concern, shoulders tense, then slowly exhaling as facial muscles relax, jaw unclenching, hands opening on knees, morning light strengthening across their face, visible shift from burden to resolve. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 10.67,
+      "end": 14.92,
+      "duration": 4.25,
+      "narration": "இன்று காலை பிரம்ம முகூர்த்தத்தில் அல்லது சூரிய உதயத்திற்கு முன்,",
+      "overlay_text": "இன்று காலை பிரம்ம முகூர்த்தத்தில் அல்லது சூரிய உதயத்திற்கு முன்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of deep indigo pre-dawn sky gradually lightening to pale blue at the horizon, faint stars dissolving, no sun yet visible, cool mist clinging to a quiet residential lane, utter stillness marking Brahma Muhurtha. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14.92,
+      "end": 19.72,
+      "duration": 4.8,
+      "narration": "ஒரு சுத்தமான செம்பு பாத்திரத்தில் நீர் எடுத்துக்கொண்டு,",
+      "overlay_text": "ஒரு சுத்தமான செம்பு பாத்திரத்தில் நீர் எடுத்துக்கொண்டு,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands lifting a polished copper lota brimming with clear water from a stone slab, water surface glassy reflecting early light, vessel glowing with reddish-gold patina, deliberate careful movement, droplets clinging to the rim. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.72,
+      "end": 25.08,
+      "duration": 5.36,
+      "narration": "அதில் சிறிதளவு பன்னீர் மற்றும் ஒரு சிட்டிகை மஞ்சள் தூள் கலக்கவும்.",
+      "overlay_text": "அதில் சிறிதளவு பன்னீர் மற்றும் ஒரு சிட்டிகை மஞ்சள் தூள் கலக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a small silver spoon releasing rose water into the copper lota, fingertips pinching bright yellow turmeric powder and sprinkling it in, a slender wooden rod stirring clockwise until the liquid turns pale golden-orange, uniform color spreading. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.08,
+      "end": 30.47,
+      "duration": 5.39,
+      "narration": "அருகில் உள்ள முருகன் சன்னதிக்குச் சென்று, அந்த நீரை முருகனின் பாதங்களில் சமர்ப்பித்து,",
+      "overlay_text": "அருகில் உள்ள முருகன் சன்னதிக்குச் சென்று, அந்த நீரை முருகனின் பாதங்களில் சமர்ப்பித்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of bare feet padding on cool stone corridor toward a carved stone archway, kneeling before a standing Murugan statue holding a vel, pouring the golden water slowly over the deity's feet, liquid cascading over ankles and onto the stone base. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 30.47,
+      "end": 34.445,
+      "duration": 3.975,
+      "narration": "'ஓம் சரவண பவ' என்ற மந்திரத்தை 108 முறை உச்சரிக்கவும்.",
+      "overlay_text": "'ஓம் சரவண பவ' என்ற மந்திரத்தை 108 முறை உச்சரிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of thumb and forefinger drawing rudraksha beads one by one, lips silently shaping each syllable of the mantra, eyes closed in concentration, the strand completing a full circuit as the thumb reaches the guru bead, serene unwavering focus. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 34.445,
+      "end": 41.51,
+      "duration": 7.065,
+      "narration": "தொடர்ந்து, ஒரு கைப்பிடி அளவு பச்சை பயறு தானத்தை ஏழை எளியவர்களுக்கு தானமாக வழங்குங்கள்.",
+      "overlay_text": "தொடர்ந்து, ஒரு கைப்பிடி அளவு பச்சை பயறு தானத்தை ஏழை எளியவர்களுக்கு தானமாக வழங்குங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a cupped palm extending raw green gram toward an elderly woman seated on a threshold, her weathered hands receiving the grains with both palms, a gentle smile passing between giver and receiver, grains settling into her folded sari edge. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 41.51,
+      "end": 47.37,
+      "duration": 5.86,
+      "narration": "இந்த பரிகாரத்தை செய்வதன் மூலம் புதன் கிரகத்தின் தோஷங்கள் நீங்கி, புத்தி தெளிவு பிறக்கும்.",
+      "overlay_text": "இந்த பரிகாரத்தை செய்வதன் மூலம் புதன் கிரகத்தின் தோஷங்கள் நீங்கி, புத்தி தெளிவு பிறக்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the same person now standing in brighter morning light, eyes wide and clear, head tilting slightly as if catching a sudden insight, breath deepening, shoulders dropping, facial muscles smoothing into an expression of quiet understanding. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 47.37,
+      "end": 51.01,
+      "duration": 3.64,
+      "narration": "தடைகள் விலகி காரியங்கள் வெற்றியில் முடியும்.",
+      "overlay_text": "தடைகள் விலகி காரியங்கள் வெற்றியில் முடியும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/08/30/228847_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a wooden door swinging inward without resistance, a narrow path parting through tall grass, the person striding forward unhurried toward a sunlit clearing where scattered tools await, confident steps, no backward glance. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 51.01,
+      "end": 55.371,
+      "duration": 4.361,
+      "narration": "மேலும் பல ஆன்மீக தகவல்களுக்கு உடனே செல்லுங்கள் https: //bkbhakti. com",
+      "overlay_text": "மேலும் பல ஆன்மீக தகவல்களுக்கு உடனே செல்லுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a smartphone held in an open palm, screen glowing with a clean blank homepage, thumb hovering above the surface ready to tap, warm morning light catching the glass edges, simple wordless invitation to explore further. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-c888259c.mp4"
+}
