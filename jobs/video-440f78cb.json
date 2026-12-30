@@ -1,0 +1,134 @@
+{
+  "id": "video-440f78cb",
+  "format": "short",
+  "series": "2am-rasi-palan",
+  "title": "தைப்பூச திருவிழா சிறப்புகள் மற்றும் இன்றைய ராசி பலன் 10-01-2027 #Shorts",
+  "audio": "samples/video-440f78cb/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பூச வழிபாட்டு முறைகள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.59,
+      "duration": 5.59,
+      "narration": "அனைவருக்கும் இனிய ஞாயிற்றுக்கிழமை வணக்கம். தைப்பூச திருவிழாவிற்கு இன்னும் 12 நாட்களே உள்ளன.",
+      "overlay_text": "அனைவருக்கும் இனிய ஞாயிற்றுக்கிழமை வணக்கம். தைப்பூச திருவிழாவிற்கு இன்னும் 12 நாட்களே உள்ளன.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a bright, sunlit courtyard on a Sunday morning, smiling warmly and folding their hands in a traditional greeting gesture. The background is a clean, empty wall, focusing on the person's peaceful expression and the soft, natural morning light illuminating the scene. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.59,
+      "end": 11.83,
+      "duration": 6.24,
+      "narration": "முருகப்பெருமானின் அருளைப் பெற விரதமிருந்து, பால் காவடி எடுத்து, அபிஷேகப் பொருட்களை வழங்கி வழிபடுவது சிறப்பு.",
+      "overlay_text": "முருகப்பெருமானின் அருளைப் பெற விரதமிருந்து, பால் காவடி எடுத்து, அபிஷேகப் பொருட்களை வழங்கி வழிபடுவது சிறப்பு.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee walking barefoot while carrying a decorated wooden milk kavadi on their shoulders, followed by a close-up of hands pouring fresh milk from a silver vessel over a stone idol of Lord Murugan, capturing the devotion and rhythmic movement of the ritual. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.83,
+      "end": 17.59,
+      "duration": 5.76,
+      "narration": "பூஜைக்குத் தேவையான பொருட்கள் மற்றும் வழிபாட்டு முறைகளை அறிய https: //bkbhakti.",
+      "overlay_text": "பூஜைக்குத் தேவையான பொருட்கள் மற்றும் வழிபாட்டு முறைகளை அறிய https: //bkbhakti.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person carefully arranging various puja items including small brass bowls, turmeric powder, kumkum, and sandalwood paste on a clean wooden tray, focusing on the meticulous preparation and the textures of the traditional materials used for the upcoming worship. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 17.59,
+      "end": 20.65,
+      "duration": 3.06,
+      "narration": "com/kit-thai-poosam-murugan காணுங்கள்.",
+      "overlay_text": "com/kit-thai-poosam-murugan காணுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person looking at a smartphone screen held in their hands, showing a blank, neutral interface, with a soft-focus background of a home altar, emphasizing the act of searching for spiritual guidance and ritual instructions. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 20.65,
+      "end": 25.22,
+      "duration": 4.57,
+      "narration": "இன்றைய ராசி பலன்: மேஷம் - காரிய வெற்றி, ரிஷபம் - பணவரவு உண்டு,",
+      "overlay_text": "இன்றைய ராசி பலன்: மேஷம் - காரிய வெற்றி, ரிஷபம் - பணவரவு உண்டு,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person representing Aries looking confident while successfully completing a task, followed by a person representing Taurus smiling while holding a stack of gold coins in their palm, both scenes captured in bright, clear daylight to signify success and financial gain. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.22,
+      "end": 30.2,
+      "duration": 4.98,
+      "narration": "மிதுனம் - நிதானம் தேவை, கடகம் - மகிழ்ச்சி கூடும், சிம்மம் - தொழில் முன்னேற்றம்,",
+      "overlay_text": "மிதுனம் - நிதானம் தேவை, கடகம் - மகிழ்ச்சி கூடும், சிம்மம் - தொழில் முன்னேற்றம்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person representing Gemini pausing thoughtfully before taking a step, followed by a person representing Cancer laughing joyfully with friends, and a person representing Leo working diligently at a desk, showcasing distinct human reactions to daily horoscope predictions. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 30.2,
+      "end": 36.49,
+      "duration": 6.29,
+      "narration": "கன்னி - சுபச் செய்தி, துலாம் - பொறுமை அவசியம், விருச்சிகம் - புதிய முயற்சி,",
+      "overlay_text": "கன்னி - சுபச் செய்தி, துலாம் - பொறுமை அவசியம், விருச்சிகம் - புதிய முயற்சி,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person representing Virgo smiling with joy, followed by a person representing Libra sitting calmly and practicing deep breathing, and a person representing Scorpio starting to paint on a fresh canvas, illustrating various life activities. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 36.49,
+      "end": 41.39,
+      "duration": 4.9,
+      "narration": "தனுசு - மன அமைதி, மகரம் - வரவு திருப்தி, கும்பம் - வெற்றி நிச்சயம்,",
+      "overlay_text": "தனுசு - மன அமைதி, மகரம் - வரவு திருப்தி, கும்பம் - வெற்றி நிச்சயம்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person representing Sagittarius sitting in a peaceful garden with eyes closed in meditation, followed by a person representing Capricorn looking satisfied while looking at a blank notebook, and a person representing Aquarius raising their arms in a triumphant victory gesture. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 41.39,
+      "end": 47.01,
+      "duration": 5.62,
+      "narration": "மீனம் - நற்பலன் உண்டு. சவாலான ராசிக்காரர்கள் முருகனுக்கு செவ்வரளி மாலை சாற்றி வழிபடவும்.",
+      "overlay_text": "மீனம் - நற்பலன் உண்டு. சவாலான ராசிக்காரர்கள் முருகனுக்கு செவ்வரளி மாலை சாற்றி வழிபடவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person representing Pisces smiling with a sense of relief, followed by a close-up of hands gently placing a vibrant garland of red oleander flowers around the neck of a Lord Murugan statue, showing deep reverence and devotion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 47.01,
+      "end": 50.28,
+      "duration": 3.27,
+      "narration": "முழுமையான ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "முழுமையான ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a quiet, serene room, peacefully browsing a blank screen on a tablet, with soft golden light filtering through a nearby window, creating a calm and focused atmosphere for learning about spiritual information. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+    "https://cdn.pixabay.com/video/2023/06/23/168438-839220662_small.mp4",
+    "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4"
+  ],
+  "output": "output/video-440f78cb.mp4"
+}
