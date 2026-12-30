@@ -14,6 +14,7 @@ It never signs in and never opens Qikink.
 from __future__ import annotations
 
 import argparse
+import time
 import base64
 import json
 import os
@@ -365,7 +366,21 @@ def normalize_pack(data: Any, slot_id: str | None) -> dict[str, Any]:
     if not isinstance(products, list) or not products:
         raise ValueError("POD pack has no products array.")
     pack = dict(data)
-    pack["products"] = products
+    fixed = [dict(p) if isinstance(p, dict) else p for p in products]
+    counts: dict[str, int] = {}
+    for p in fixed:
+        if isinstance(p, dict):
+            t = str(p.get("store_title") or p.get("title") or p.get("product_name") or "").strip().lower()
+            counts[t] = counts.get(t, 0) + 1
+    suffixes = {"keychain": "Keychain", "a5_poster": "Poster", "frame_5x7": "Photo Frame", "mug": "Mug", "tote": "Tote Bag", "sticker": "Sticker"}
+    for p in fixed:
+        if isinstance(p, dict):
+            title = str(p.get("store_title") or p.get("title") or p.get("product_name") or "").strip()
+            if title and counts.get(title.lower(), 0) > 1:
+                kind = normalize_product_type(str(p.get("product_type") or p.get("type") or ""))
+                suffix = " - " + suffixes[kind]
+                p["store_title"] = truncate_graphemes(title, TITLE_MAX - len(suffix)).rstrip() + suffix
+    pack["products"] = fixed
     if slot_id and not pack.get("slot_id"):
         pack["slot_id"] = slot_id
     return pack
@@ -759,6 +774,35 @@ def login_form_visible(page: Any) -> bool:
         return False
 
 
+LOGIN_DIAGNOSTICS: list[dict[str, Any]] = []
+LOGIN_REPORT = [""]
+
+
+def safe_login_text(text: str) -> str:
+    out = redact(text)
+    out = re.sub(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", "[email]", out)
+    out = re.sub(r"\b[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{10,}(?:\.[A-Za-z0-9_-]+)?\b", "[token]", out)
+    return re.sub(r"\s+", " ", out).strip()
+
+
+def report_login(page: Any, reason: str) -> None:
+    path = urllib.parse.urlparse(page.url or "").path
+    alerts: list[str] = []
+    try:
+        loc = page.locator('[role="alert"], [data-sonner-toast], .Toastify__toast, .toast, [aria-live="assertive"], [class*="error" i]')
+        for i in range(min(loc.count(), 8)):
+            if loc.nth(i).is_visible():
+                t = safe_login_text(loc.nth(i).inner_text())[:200]
+                if t and t not in alerts:
+                    alerts.append(t)
+    except Exception:
+        pass
+    message = {"reason": reason, "path": path, "responses": LOGIN_DIAGNOSTICS, "alerts": alerts}
+    LOGIN_DIAGNOSTICS[:] = LOGIN_DIAGNOSTICS[:5]
+    log("Qikink login diagnostic: " + json.dumps(message, ensure_ascii=False))
+    LOGIN_REPORT[0] = safe_login_text(json.dumps(message, ensure_ascii=False))[:500]
+
+
 def login(page: Any, out_dir: Path, shots: list[str]) -> str | None:
     email = os.environ.get("QIKINK_EMAIL") or ""
     password = os.environ.get("QIKINK_PASSWORD") or ""
@@ -782,6 +826,10 @@ def login(page: Any, out_dir: Path, shots: list[str]) -> str | None:
     if challenge:
         shots.append(shot(page, out_dir, "login-challenge"))
         return challenge
+    try:
+        page.wait_for_load_state("networkidle", timeout=10000)
+    except Exception:
+        pass
     filled_email = fill_first(
         page,
         [
@@ -806,19 +854,82 @@ def login(page: Any, out_dir: Path, shots: list[str]) -> str | None:
     if not filled_email or not filled_password:
         shots.append(shot(page, out_dir, "login-form-missing"))
         return "login_form_not_found"
-    # Exact "Login" only. "Login with OTP" and "Google" must not be clicked.
-    if not click_exact_button(page, "Login"):
-        click_first(page, ['button[type="submit"]'])
-    page.wait_for_timeout(4000)
-    challenge = looks_like_challenge(page)
-    if challenge:
-        shots.append(shot(page, out_dir, "login-challenge"))
-        return challenge
-    if login_form_visible(page):
+    LOGIN_DIAGNOSTICS.clear()
+
+    def on_login_response(response: Any) -> None:
+        try:
+            path = urllib.parse.urlparse(response.url).path
+            if "/auth/login" in path and response.request.method == "POST":
+                LOGIN_DIAGNOSTICS.append({"path": path, "status": response.status})
+                try:
+                    data = response.json()
+                except Exception:
+                    data = None
+                if isinstance(data, dict):
+                    entry = LOGIN_DIAGNOSTICS[-1]
+                    # Record only flags and error messages; never tokens or user data.
+                    for key in ("requiresMfa", "requires2FA", "requiresOtp", "mfaRequired", "requiresVerification", "code"):
+                        if key in data and isinstance(data[key], (bool, int, str)):
+                            entry[key] = safe_login_text(str(data[key]))[:120]
+                    if response.status >= 400:
+                        for key in ("message", "error"):
+                            value = data.get(key)
+                            if isinstance(value, str):
+                                entry[key] = safe_login_text(value)[:200]
+                            elif isinstance(value, list):
+                                entry[key] = safe_login_text(" ".join(str(v) for v in value))[:200]
+                    payload = data.get("data") if isinstance(data.get("data"), dict) else data
+                    if payload.get("requiresMfa") or payload.get("requires2FA") or payload.get("requiresOtp") or payload.get("mfaRequired") or payload.get("requiresVerification"):
+                        entry["challenge"] = "otp"
+        except Exception:
+            pass
+
+    page.on("response", on_login_response)
+    try:
+        # Exact "Login" only. "Login with OTP" and "Google" must not be clicked.
+        if not click_exact_button(page, "Login"):
+            click_first(page, ['button[type="submit"]'])
+        # The creator portal can take longer than four seconds to finish signing in.
+        deadline = time.monotonic() + 30
+        absent = 0
+        while time.monotonic() < deadline:
+            page.wait_for_timeout(1000)
+            challenge = looks_like_challenge(page)
+            if not challenge and any(d.get("challenge") for d in LOGIN_DIAGNOSTICS):
+                challenge = "otp"
+            if not challenge:
+                try:
+                    otp = page.locator('input[autocomplete="one-time-code"], input[name="otp"], input[id*="otp" i]')
+                    if otp.count() and otp.first.is_visible():
+                        challenge = "otp"
+                except Exception:
+                    pass
+            if challenge:
+                report_login(page, "challenge: " + challenge)
+                shots.append(shot(page, out_dir, "login-challenge"))
+                return challenge
+            if login_form_visible(page):
+                absent = 0
+            else:
+                absent += 1
+                # Wait for the authenticated page rather than treating a transient redirect as success.
+                body = page_text(page).lower()
+                api_ok = any(200 <= int(d.get("status") or 0) < 300 for d in LOGIN_DIAGNOSTICS)
+                if any(k in page.url.lower() for k in ("dashboard", "my-products", "/products", "/home")) or "my products" in body or "add new product" in body or (absent >= 3 and body.strip() and (api_ok or absent >= 8)):
+                    log("Qikink login succeeded.")
+                    shots.append(shot(page, out_dir, "03-after-login"))
+                    return None
+            if any(int(d.get("status") or 0) >= 400 for d in LOGIN_DIAGNOSTICS):
+                page.wait_for_timeout(1000)
+                challenge = looks_like_challenge(page)
+                report_login(page, "server rejected login")
+                shots.append(shot(page, out_dir, "login-challenge" if challenge else "login-failed"))
+                return challenge or "login_failed"
+        report_login(page, "timed out waiting for signed-in page")
         shots.append(shot(page, out_dir, "login-failed"))
         return "login_failed"
-    shots.append(shot(page, out_dir, "03-after-login"))
-    return None
+    finally:
+        page.remove_listener("response", on_login_response)
 
 
 def normalize_title(value: str) -> str:
@@ -1176,7 +1287,7 @@ def run_live(prepared: list[dict[str, Any]], out_dir: Path, result: dict[str, An
                         "login_issue": login_issue,
                         "created_products": [],
                         "skipped_duplicates": [],
-                        "errors": [f"Login stopped: {login_issue}. No retry was attempted."],
+                        "errors": [f"Login stopped: {login_issue}. No retry was attempted." + (" " + LOGIN_REPORT[0] if LOGIN_REPORT[0] else "")],
                         "screenshots": shots,
                     }
                 )
