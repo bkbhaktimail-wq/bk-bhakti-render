@@ -1,0 +1,90 @@
+{
+  "id": "video-e4e0369f",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "முருகன் 5AM வழிபாடு: காலை மந்திரம் #Shorts",
+  "audio": "samples/video-e4e0369f/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "முருகன் காலை அருள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 6.47,
+      "duration": 6.47,
+      "narration": "காலை 5 மணி. உங்கள் மனம் அமைதியாக இருக்கிறதா? இன்று முருகனின் அருளைப் பெறுவது எப்படி?",
+      "overlay_text": "காலை 5 மணி. உங்கள் மனம் அமைதியாக இருக்கிறதா? இன்று முருகனின் அருளைப் பெறுவது எப்படி?",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person lying peacefully in bed at 5 AM dawn, soft golden light filtering through sheer curtains onto their calm face, eyes gently opening, one hand resting on chest in quiet contemplation, breath steady, room bathed in pale morning glow, dust motes drifting in the still air. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 6.47,
+      "end": 11.86,
+      "duration": 5.39,
+      "narration": "'ஓம் சரவண பவன ஸரணம்' என்று மனதில் நினைத்து, முருகனை நினைவுபடுத்தவும்.",
+      "overlay_text": "'ஓம் சரவண பவன ஸரணம்' என்று மனதில் நினைத்து, முருகனை நினைவுபடுத்தவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the person sitting cross-legged on the bed, eyes closed in deep meditation, hands resting palms-up on knees, morning light deepening to warm amber across their serene face, a statue of Lord Murugan placed on a simple wooden stand in front of them. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.86,
+      "end": 15.35,
+      "duration": 3.49,
+      "narration": "இந்த மந்திரம் உங்கள் மனம் மற்றும் உடலைப் புதுப்பிக்கும்.",
+      "overlay_text": "இந்த மந்திரம் உங்கள் மனம் மற்றும் உடலைப் புதுப்பிக்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the person's face in extreme close-up, tension dissolving from forehead and jaw, eyes fluttering open bright and clear, shoulders dropping visibly, skin glowing in the strengthening dawn light, a deep inhale expanding the chest, whole body visibly recharging. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 15.35,
+      "end": 21.82,
+      "duration": 6.47,
+      "narration": "காலை சூரிய உதயத்தில், முருகனின் அருள் உங்கள் வாழ்வில் புதிய ஒளியைக் கொண்டு வரும்.",
+      "overlay_text": "காலை சூரிய உதயத்தில், முருகனின் அருள் உங்கள் வாழ்வில் புதிய ஒளியைக் கொண்டு வரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the person standing before a statue of Lord Murugan at sunrise, horizon blazing gold and rose, rays streaming onto the deity and the person's upturned palms, light particles dancing around them, expression rapt with wonder as illumination spreads across the room. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 21.82,
+      "end": 26.61,
+      "duration": 4.79,
+      "narration": "இன்று காலை, 5 மணியில் எழுந்து, இந்த வழிபாட்டைச் செய்யுங்கள்.",
+      "overlay_text": "இன்று காலை, 5 மணியில் எழுந்து, இந்த வழிபாட்டைச் செய்யுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person rising smoothly from bed at dawn, feet touching the floor, hands pressing together at heart center in front of a statue of Lord Murugan, silhouetted against the brightening window, beginning the ritual of worship with a bowed head. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 26.61,
+      "end": 32.891,
+      "duration": 6.281,
+      "narration": "உங்கள் வாழ்க்கை மாறும். மேலும் தகவல்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "உங்கள் வாழ்க்கை மாறும். மேலும் தகவல்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the person walking forward along a sun-dappled path at early morning, stride confident and light, posture erect, face radiant with quiet joy, golden light enveloping them completely, the world ahead brilliant and clear, no shadows remaining. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2024/10/18/236928_small.mp4"
+  ],
+  "output": "output/video-e4e0369f.mp4"
+}
