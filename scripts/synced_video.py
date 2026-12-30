@@ -119,12 +119,17 @@ def render_synced_job(r: Any, job_path: Path, job: dict[str, Any], output_dir: P
                 candidates.append(("video", str(video_ref)))
             if scene.get("video_fallback"):
                 candidates.append(("video", str(scene["video_fallback"])))
+            for extra_fallback in job.get("stock_fallbacks") or []:
+                if isinstance(extra_fallback, str) and ("video", extra_fallback) not in candidates:
+                    candidates.append(("video", extra_fallback))
             if scene.get("image") and not require_video:
                 candidates.append(("image", str(scene["image"])))
 
             score = None
             for attempt, (candidate_kind, ref) in enumerate(candidates):
                 try:
+                    if ref != video_ref and ref in (job.get("stock_fallbacks") or []) and ref in (job.get("_used_stock_fallbacks") or []):
+                        continue
                     downloaded = r.resolve_media(ref, job_dir, td, f"{i}-{attempt}")
                     if candidate_kind == "video":
                         if not r.is_video_file(downloaded):
@@ -136,6 +141,9 @@ def render_synced_job(r: Any, job_path: Path, job: dict[str, Any], output_dir: P
                         if score < 0.35:
                             raise r.RenderError(f"Video clip has insufficient motion ({score}).")
                     media, kind = downloaded, candidate_kind
+                    if ref in (job.get("stock_fallbacks") or []):
+                        job.setdefault("_used_stock_fallbacks", []).append(ref)
+                        scene["video_provider"] = "Pixabay"
                     break
                 except (r.RenderError, OSError, ValueError, subprocess.CalledProcessError) as exc:
                     errors.append(str(exc)[:300])

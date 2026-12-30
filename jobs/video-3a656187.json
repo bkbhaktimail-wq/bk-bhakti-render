@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": false,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "முருகப்பெருமானின் அருளாற்றல்",
   "scenes": [
     {
@@ -240,7 +241,7 @@
       "narration": "முருகன் எப்போதும் தன் பக்தர்களைக் காக்கும் வேலனாக இருக்கிறான்.",
       "overlay_text": "முருகன் எப்போதும் தன் பக்தர்களைக் காக்கும் வேலனாக இருக்கிறான்.",
       "type": "video",
-      "video": "https://cdn.pixabay.com/video/2026/06/16/358693_small.mp4",
+      "video": "https://cdn.pixabay.com/video/2024/07/16/221547_small.mp4",
       "video_provider": "Pixabay",
       "video_prompt": "Cinematic horizontal video of six-faced Murugan standing firm on a rocky peak, a spear held vertically in his right hand, his left hand raised palm-outward, a group of devotees standing behind his feet, storm clouds parting above his crown, golden rays striking the spear tip, wind fluttering his clothing. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     },
@@ -278,5 +279,6 @@
       "video_prompt": "Cinematic horizontal video of a finger tapping a glowing screen, then the same person stepping barefoot onto a dirt path bordered by marigolds, dawn breaking ahead, stride lengthening, shoulders back, head high, one foot after another moving forward into expanding light, no hesitation. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
     }
   ],
+  "stock_fallbacks": [],
   "output": "output/video-3a656187.mp4"
 }
