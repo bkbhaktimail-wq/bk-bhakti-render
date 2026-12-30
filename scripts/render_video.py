@@ -1226,6 +1226,15 @@ def apply_short_opening_cover(job_path: Path, report: dict[str, Any]) -> dict[st
 
     thumbnail_path = output_path.with_name(output_path.stem + "-thumb.png")
     content_duration = media_duration(output_path)
+    if content_duration + OPENING_COVER_SECONDS > SHORTS_MAX_SECONDS + 0.05:
+        report["opening_thumbnail"] = {
+            "enabled": False,
+            "reason": "opening cover would exceed the 60 second Shorts limit",
+            "content_duration": round(content_duration, 3),
+        }
+        write_json(output_path.with_suffix(".qc.json"), report)
+        print("Skipping Shorts opening cover because it would exceed 60 seconds.", flush=True)
+        return report
     tmp_dest = output_path.with_name(output_path.stem + ".opening-cover.mp4")
     try:
         prepend_opening_cover(
@@ -1645,6 +1654,29 @@ def build_parser() -> argparse.ArgumentParser:
         help="Directory for smoke-test outputs (default: output/)",
     )
     return parser
+
+
+def _unrelated_to_current_push(job: str) -> bool:
+    import os
+    import json
+
+    if os.environ.get("GITHUB_EVENT_NAME") != "push":
+        return False
+    try:
+        with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+            event = json.load(f)
+        before = str(event.get("before") or "")
+        after = str(event.get("after") or "")
+        if not before or set(before) == {"0"} or not after:
+            return False
+        result = subprocess.run(
+            ["git", "diff", "--name-only", before, after, "--", "jobs"],
+            check=True, capture_output=True, text=True,
+        )
+        changed = {line.strip() for line in result.stdout.splitlines() if line.strip().endswith(".json")}
+        return bool(changed) and Path(job).as_posix() not in changed
+    except Exception:
+        return False
 
 
 def _unrelated_to_current_push(job: str) -> bool:
