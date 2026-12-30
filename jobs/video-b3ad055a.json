@@ -1,0 +1,125 @@
+{
+  "id": "video-b3ad055a",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "இன்று தைப்பொங்கல் வியாழன்: முருகனின் அருளைப் பெற எளிய பரிகாரம் #Shorts",
+  "audio": "samples/video-b3ad055a/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பொங்கல் வியாழன் முருகன் பரிகாரம்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 2.58,
+      "duration": 2.58,
+      "narration": "இன்று வியாழக்கிழமை, தைப்பொங்கல் திருநாள்!",
+      "overlay_text": "இன்று வியாழக்கிழமை, தைப்பொங்கல் திருநாள்!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a bright morning scene on Thai Pongal day. A traditional house entrance features intricate colorful rangoli patterns on the floor. Soft golden sunlight illuminates the festive atmosphere, capturing the peaceful, traditional home setting during the morning of this auspicious celebration. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 2.58,
+      "end": 7.96,
+      "duration": 5.38,
+      "narration": "முருகப்பெருமானின் அருளால் உங்கள் வாழ்வில் உள்ள தடைகள் நீங்கி, செல்வம் பெருக வேண்டுமா?",
+      "overlay_text": "முருகப்பெருமானின் அருளால் உங்கள் வாழ்வில் உள்ள தடைகள் நீங்கி, செல்வம் பெருக வேண்டுமா?",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing with folded hands in a prayerful posture, looking serene and hopeful. In the background, a small, clear idol of Lord Murugan is visible, representing the desire for removing life obstacles and seeking prosperity through the divine grace of the deity. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 7.96,
+      "end": 13.95,
+      "duration": 5.99,
+      "narration": "இதோ 8 மணி நேர லால் கிதாப் ரகசிய பரிகாரம். ஒரு செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்துக்கொள்ளுங்கள்.",
+      "overlay_text": "இதோ 8 மணி நேர லால் கிதாப் ரகசிய பரிகாரம். ஒரு செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்துக்கொள்ளுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person filling a polished, gleaming copper vessel with clear, clean water from a traditional metal jug. The camera focuses on the movement of the water pouring steadily into the container, highlighting the clarity of the water and the metallic texture of the copper vessel. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.95,
+      "end": 17.86,
+      "duration": 3.91,
+      "narration": "அதில் ஒரு சிட்டிகை மஞ்சள் தூள் மற்றும் மூன்று துளசி இலைகளைச் சேர்த்து,",
+      "overlay_text": "அதில் ஒரு சிட்டிகை மஞ்சள் தூள் மற்றும் மூன்று துளசி இலைகளைச் சேர்த்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person carefully adding a small pinch of vibrant yellow turmeric powder into the copper vessel filled with water. The person then gently places three fresh, green tulsi leaves on the surface of the water, capturing the detailed interaction of the ingredients. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 17.86,
+      "end": 22.95,
+      "duration": 5.09,
+      "narration": "உங்கள் வீட்டின் கிழக்கு திசையில் வைத்து முருகனை மனதார தியானியுங்கள்.",
+      "overlay_text": "உங்கள் வீட்டின் கிழக்கு திசையில் வைத்து முருகனை மனதார தியானியுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting peacefully in the eastern corner of a room, eyes closed in deep meditation. A small, serene idol of Lord Murugan is placed on a wooden pedestal in front of them, bathed in soft, warm morning light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 22.95,
+      "end": 26.55,
+      "duration": 3.6,
+      "narration": "பின்பு அந்த நீரை உங்கள் வீட்டின் வாசலில் தெளிக்கவும்.",
+      "overlay_text": "பின்பு அந்த நீரை உங்கள் வீட்டின் வாசலில் தெளிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing at the main entrance of a house. They hold the copper vessel and use their fingers to gently sprinkle the prepared turmeric and tulsi water across the threshold of the door, creating small, auspicious droplets on the floor. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 26.55,
+      "end": 31.384,
+      "duration": 4.834,
+      "narration": "இது எதிர்மறை ஆற்றலை நீக்கி, முருகனின் பரிபூரண அருளை இல்லத்திற்கு கொண்டு வரும்.",
+      "overlay_text": "இது எதிர்மறை ஆற்றலை நீக்கி, முருகனின் பரிபூரண அருளை இல்லத்திற்கு கொண்டு வரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a bright, sunlit home entrance after the water ritual. The threshold is clean and damp, with a sense of calm and purity filling the space. The scene symbolizes the removal of negative energy and the arrival of divine blessings into the household. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 31.384,
+      "end": 35.61,
+      "duration": 4.226,
+      "narration": "இந்த எளிய பரிகாரத்தை தைப்பொங்கல் நாளில் செய்வது விசேஷமான பலன்களைத் தரும்.",
+      "overlay_text": "இந்த எளிய பரிகாரத்தை தைப்பொங்கல் நாளில் செய்வது விசேஷமான பலன்களைத் தரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person placing a traditional clay pot of freshly cooked rice on a small stove. Steam rises gracefully from the pot, set against the backdrop of a festive Thai Pongal morning, emphasizing the joy and abundance of the harvest festival. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 35.61,
+      "end": 41.731,
+      "duration": 6.121,
+      "narration": "உங்கள் ராசிப்படி பலன்களை அறியவும், வாழ்வில் முன்னேறவும் இன்றே இணையுங்கள் https: //bkbhakti. com",
+      "overlay_text": "உங்கள் ராசிப்படி பலன்களை அறியவும், வாழ்வில் முன்னேறவும் இன்றே இணையுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person looking at a blank smartphone screen with a thoughtful expression. They are standing in a well-lit living room, representing the act of seeking astrological guidance and personal growth, with a warm and inviting atmosphere in the background. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-b3ad055a.mp4"
+}
