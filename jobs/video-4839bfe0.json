@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": true,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "முருகப்பெருமானின் அருளாற்றல் மற்றும் ராசி பலன்",
   "scenes": [
     {
@@ -717,9 +718,7 @@
   ],
   "stock_fallbacks": [
     "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
-    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
-    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
-    "https://cdn.pixabay.com/video/2022/12/27/144433-784605621_large.mp4"
+    "https://cdn.pixabay.com/video/2025/08/21/298802_medium.mp4"
   ],
   "output": "output/video-4839bfe0.mp4"
 }
