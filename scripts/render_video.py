@@ -1702,6 +1702,58 @@ def _unrelated_to_current_push(job: str) -> bool:
         return False
 
 
+def synthesize_long_voice(job_path: Path) -> None:
+    """Free edge-tts voiceover for long videos. Writes WAV bytes as output/<stem>.mp4 so the existing artifact upload keeps it."""
+    import json
+    import subprocess
+    import sys
+    job = json.loads(job_path.read_text(encoding="utf-8"))
+    script = str(job.get("script") or "").strip()
+    if not script:
+        raise RenderError("long_voice job has no script")
+    voice = str(job.get("voice") or "ta-IN-ValluvarNeural")
+    out_dir = Path("output")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    stem = job_path.stem
+    mp3 = out_dir / (stem + ".mp3")
+    wav = out_dir / (stem + ".wav")
+    carrier = out_dir / (stem + ".mp4")
+    try:
+        import edge_tts  # noqa: F401
+    except Exception:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "edge-tts"], check=False)
+    # Split long narration so one request stays within the service limit.
+    parts = []
+    buf = ""
+    for sentence in script.replace(chr(10), " ").split("."):
+        sentence = sentence.strip()
+        if not sentence:
+            continue
+        piece = sentence + "."
+        if buf and len(buf) + len(piece) > 1800:
+            parts.append(buf)
+            buf = piece
+        else:
+            buf = (buf + " " + piece).strip()
+    if buf:
+        parts.append(buf)
+    wavs = []
+    for i, part in enumerate(parts):
+        part_mp3 = out_dir / f"{stem}-{i}.mp3"
+        part_wav = out_dir / f"{stem}-{i}.wav"
+        subprocess.run(["edge-tts", "--voice", voice, "--rate=+30%", "--text", part, "--write-media", str(part_mp3)], check=True)
+        subprocess.run(["ffmpeg", "-y", "-i", str(part_mp3), "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", str(part_wav)], check=True)
+        wavs.append(part_wav)
+    if len(wavs) == 1:
+        wavs[0].replace(wav)
+    else:
+        listing = out_dir / (stem + "-concat.txt")
+        listing.write_text(chr(10).join("file " + chr(39) + w.name + chr(39) for w in wavs) + chr(10), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(wav)], check=True, cwd=out_dir)
+    carrier.write_bytes(wav.read_bytes())
+    print(f"long_voice wrote {carrier} bytes={carrier.stat().st_size}", flush=True)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -1715,7 +1767,16 @@ def main(argv: list[str] | None = None) -> int:
         if _unrelated_to_current_push(job):
             print(f"Skipping unchanged manifest: {job}", flush=True)
             return 0
-        render_job(Path(job))
+        job_path = Path(job)
+        try:
+            import json as _json
+            payload = _json.loads(job_path.read_text(encoding="utf-8"))
+        except Exception:
+            payload = {}
+        if isinstance(payload, dict) and payload.get("kind") == "long_voice":
+            synthesize_long_voice(job_path)
+            return 0
+        render_job(job_path)
         return 0
     except RenderError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
