@@ -1784,6 +1784,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 
+# long-voice-v3: uses the installed edge-tts CLI, as the working legacy voice job did.
 # long-voice-v2: preserve full-quality audio while returning a small timing WAV to the hub.
 def synthesize_long_voice(job_path: Path) -> None:
     import asyncio
@@ -1797,11 +1798,15 @@ def synthesize_long_voice(job_path: Path) -> None:
     if not script:
         raise RenderError("long_voice job has no script")
     voice = str(job.get("voice") or "ta-IN-ValluvarNeural")
-    try:
-        import edge_tts
-    except ImportError:
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "edge-tts"], check=True)
-        import edge_tts
+    import shutil
+    import tempfile
+
+    edge_cli = shutil.which("edge-tts")
+    edge_command = [edge_cli] if edge_cli else None
+    if not edge_command:
+        target_dir = Path(tempfile.mkdtemp(prefix="edge-tts-"))
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--target", str(target_dir), "edge-tts"], check=True)
+        edge_command = [sys.executable, "-c", "import sys, runpy; sys.path.insert(0, sys.argv.pop(1)); sys.argv[0] = 'edge-tts'; runpy.run_module('edge_tts', run_name='__main__')", str(target_dir)]
 
     out_dir = Path("output")
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -1833,7 +1838,11 @@ def synthesize_long_voice(job_path: Path) -> None:
                 for attempt in range(3):
                     try:
                         selected = voice if attempt < 2 else "ta-IN-PallaviNeural"
-                        await edge_tts.Communicate(part, selected, rate="+30%").save(str(dest))
+                        text_path = work / ("%03d.txt" % i)
+                        text_path.write_text(part, encoding="utf-8")
+                        await asyncio.to_thread(subprocess.run, edge_command + [
+                            "--voice", selected, "--rate=+30%", "--file", str(text_path), "--write-media", str(dest)
+                        ], check=True, timeout=180)
                         if dest.stat().st_size < 100:
                             raise RuntimeError("empty edge-tts audio")
                         wavpart = work / ("%03d.wav" % i)
