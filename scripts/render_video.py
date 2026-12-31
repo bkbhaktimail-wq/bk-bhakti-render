@@ -1783,5 +1783,152 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
 
+
+# long-voice-v2: preserve full-quality audio while returning a small timing WAV to the hub.
+def synthesize_long_voice(job_path: Path) -> None:
+    import asyncio
+    import json
+    import subprocess
+    import sys
+    import wave
+
+    job = json.loads(job_path.read_text(encoding="utf-8"))
+    script = str(job.get("script") or "").strip()
+    if not script:
+        raise RenderError("long_voice job has no script")
+    voice = str(job.get("voice") or "ta-IN-ValluvarNeural")
+    try:
+        import edge_tts
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "edge-tts"], check=True)
+        import edge_tts
+
+    out_dir = Path("output")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    stem = job_path.stem
+    work = out_dir / (stem + "-work")
+    work.mkdir(parents=True, exist_ok=True)
+
+    words = script.split()
+    parts = []
+    current = ""
+    for word in words:
+        if current and len(current) + len(word) + 1 > 1400:
+            parts.append(current)
+            current = word
+        else:
+            current = (current + " " + word).strip()
+        if len(current) > 900 and word.endswith((".", "!", "?", "।")):
+            parts.append(current)
+            current = ""
+    if current:
+        parts.append(current)
+
+    async def build():
+        sem = asyncio.Semaphore(3)
+        async def one(i, part):
+            async with sem:
+                dest = work / ("%03d.mp3" % i)
+                last = None
+                for attempt in range(3):
+                    try:
+                        selected = voice if attempt < 2 else "ta-IN-PallaviNeural"
+                        await edge_tts.Communicate(part, selected, rate="+30%").save(str(dest))
+                        if dest.stat().st_size < 100:
+                            raise RuntimeError("empty edge-tts audio")
+                        wavpart = work / ("%03d.wav" % i)
+                        await asyncio.to_thread(subprocess.run, [
+                            "ffmpeg", "-v", "error", "-y", "-i", str(dest),
+                            "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", str(wavpart)
+                        ], check=True)
+                        return wavpart
+                    except Exception as exc:
+                        last = exc
+                        await asyncio.sleep(2 * (attempt + 1))
+                raise RenderError("edge-tts failed for part %d: %s" % (i, last))
+        return await asyncio.gather(*(one(i, p) for i, p in enumerate(parts)))
+
+    wavs = asyncio.run(build())
+    joined = work / "joined.wav"
+    with wave.open(str(joined), "wb") as target:
+        target.setnchannels(1)
+        target.setsampwidth(2)
+        target.setframerate(24000)
+        for p in wavs:
+            with wave.open(str(p), "rb") as source:
+                while True:
+                    data = source.readframes(65536)
+                    if not data:
+                        break
+                    target.writeframes(data)
+
+    with wave.open(str(joined), "rb") as source:
+        duration = source.getnframes() / float(source.getframerate())
+
+    full = out_dir / (stem + "-full.mp4")
+    subprocess.run([
+        "ffmpeg", "-v", "error", "-y", "-i", str(joined),
+        "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame", "-b:a", "64k", "-f", "mp3", str(full)
+    ], check=True)
+
+    # 500 Hz timing proxy: retain speech/silence information without sending 50 MB through the Worker.
+    import array
+    proxy = out_dir / (stem + ".mp4")
+    with wave.open(str(joined), "rb") as source, wave.open(str(proxy), "wb") as target:
+        target.setnchannels(1)
+        target.setsampwidth(2)
+        target.setframerate(500)
+        while True:
+            data = source.readframes(48000)
+            if not data:
+                break
+            samples = array.array("h")
+            samples.frombytes(data)
+            reduced = array.array("h")
+            for i in range(0, len(samples), 48):
+                block = samples[i:i+48]
+                rms = int((sum(x * x for x in block) / len(block)) ** 0.5)
+                reduced.append(min(32767, rms) if (i // 48) % 2 == 0 else -min(32767, rms))
+            target.writeframes(reduced.tobytes())
+
+    print("long_voice v2 wrote %s duration=%.3f full_bytes=%d" % (stem, duration, full.stat().st_size), flush=True)
+
+
+_long_voice_v2_original_render = _render_job_content
+
+def _render_job_content(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]:
+    import json
+    import subprocess
+    import urllib.request
+
+    original_path = Path(job_path)
+    job = json.loads(original_path.read_text(encoding="utf-8"))
+    url = str(job.get("audio") or "")
+    if url.startswith("https://github.com/bkbhaktimail-wq/bk-bhakti-render/releases/download/hub-assets-audio/"):
+        dest = REPO_ROOT / "samples" / (original_path.stem + "-external-voice.wav")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        compressed = dest.with_suffix(".mp3")
+        req = urllib.request.Request(url, headers={"User-Agent": "bhakti-hub-renderer"})
+        with urllib.request.urlopen(req, timeout=120) as response, compressed.open("wb") as target:
+            while True:
+                data = response.read(1024 * 1024)
+                if not data:
+                    break
+                target.write(data)
+        subprocess.run([
+            "ffmpeg", "-v", "error", "-y", "-i", str(compressed),
+            "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", str(dest)
+        ], check=True)
+        job["audio"] = str(dest)
+        # Keep the modified manifest beside the original so relative media paths still resolve.
+        temp_job = original_path.with_name("." + original_path.stem + "-resolved.json")
+        temp_job.write_text(json.dumps(job, ensure_ascii=False), encoding="utf-8")
+        try:
+            return _long_voice_v2_original_render(temp_job, output_dir)
+        finally:
+            temp_job.unlink(missing_ok=True)
+    return _long_voice_v2_original_render(job_path, output_dir)
+
+
 if __name__ == "__main__":
     sys.exit(main())
