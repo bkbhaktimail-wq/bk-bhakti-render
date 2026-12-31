@@ -11,6 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": true,
   "require_real_video": true,
+  "render_retry": 1,
   "thumbnail_problem": "தைப்பூச வழிபாடு மற்றும் சிறப்புகள்",
   "scenes": [
     {
