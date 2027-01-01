@@ -11,7 +11,7 @@
   "crossfade_seconds": 0,
   "showWebsiteOutro": true,
   "require_real_video": true,
-  "render_retry": 1,
+  "render_retry": 2,
   "thumbnail_problem": "முருகன் வேல் ஒளிரும்",
   "scenes": [
     {
