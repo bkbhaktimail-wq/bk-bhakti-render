@@ -1,0 +1,114 @@
+{
+  "id": "video-e273d6ef",
+  "format": "short",
+  "series": "2am-rasi-palan",
+  "title": "புதன்கிழமை ராசி பலன்கள் | முருகன் தீர்த்தம் #Shorts",
+  "audio": "samples/video-e273d6ef/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "புதன்கிழமை ராசி பலன்கள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.523,
+      "duration": 3.523,
+      "narration": "இரவு 2 மணிக்கு ராசி பலன்கள். 2027 ஜனவரி 13 புதன்கிழமை.",
+      "overlay_text": "இரவு 2 மணிக்கு ராசி பலன்கள். 2027 ஜனவரி 13 புதன்கிழமை.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a dark, quiet room at 2:00 AM, illuminated by soft moonlight streaming through a window, showing a digital clock displaying the time, creating a calm and mystical atmosphere for the start of the horoscope reading on a Wednesday night. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 3.523,
+      "end": 7.71,
+      "duration": 4.187,
+      "narration": "முருகன் தீர்த்தம். மேஷம்: தொழில் வெற்றி. ரிஷபம்: பணம் வரும்.",
+      "overlay_text": "முருகன் தீர்த்தம். மேஷம்: தொழில் வெற்றி. ரிஷபம்: பணம் வரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of sacred water flowing from a traditional stone spout in a Murugan temple, followed by a professional person in a clean office environment shaking hands to symbolize business success, and a close-up of hands receiving a stack of currency notes to represent financial gain. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 7.71,
+      "end": 11.76,
+      "duration": 4.05,
+      "narration": "மிதுனம்: குடும்பம் இனிமை. கடகம்: அமைதி கடைபிடி.",
+      "overlay_text": "மிதுனம்: குடும்பம் இனிமை. கடகம்: அமைதி கடைபிடி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a happy family sitting together at a dining table sharing a meal and laughing, followed by a person sitting in a quiet, meditative posture with eyes closed and hands resting on their knees to represent maintaining peace and tranquility. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.76,
+      "end": 16.84,
+      "duration": 5.08,
+      "narration": "சிம்மம்: நோய் நீங்கும். கன்னி: கவனம் தேவை. துலாம்: கல்வி வெற்றி.",
+      "overlay_text": "சிம்மம்: நோய் நீங்கும். கன்னி: கவனம் தேவை. துலாம்: கல்வி வெற்றி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person looking relieved as they touch their forehead, followed by someone walking cautiously while looking at the ground to show the need for attention, and a student smiling while holding a blank academic paper in a bright classroom. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 16.84,
+      "end": 21.05,
+      "duration": 4.21,
+      "narration": "விருச்சிகம்: பயணம் நல்லது. தனுசு: நண்பர்கள் உதவி.",
+      "overlay_text": "விருச்சிகம்: பயணம் நல்லது. தனுசு: நண்பர்கள் உதவி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting comfortably inside a moving train looking out the window at a scenic landscape, followed by two friends standing together and one person offering a helping hand to the other in a supportive gesture. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 21.05,
+      "end": 27.45,
+      "duration": 6.4,
+      "narration": "மகரம்: வேலை வாய்ப்பு. கும்பம்: பொறுமை காட்டு. மீனம்: மனம் புத்துணர்வு.",
+      "overlay_text": "மகரம்: வேலை வாய்ப்பு. கும்பம்: பொறுமை காட்டு. மீனம்: மனம் புத்துணர்வு.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person confidently shaking hands with an employer in an office, followed by a person taking a deep breath and waiting calmly, and a person standing in a lush green garden looking refreshed and peaceful with a gentle smile. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 27.45,
+      "end": 32.97,
+      "duration": 5.52,
+      "narration": "கடினமான ராசிக்காரர்கள்: முருகன் கோவிலில் 11 முறை 'வாயுரே வாயுரே' என்று ஜபித்து,",
+      "overlay_text": "கடினமான ராசிக்காரர்கள்: முருகன் கோவிலில் 11 முறை 'வாயுரே வாயுரே' என்று ஜபித்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing inside a Murugan temple, moving their lips in silent prayer while counting on their fingers to complete eleven repetitions, with the stone architecture of the temple visible in the blurred background under dim lighting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 32.97,
+      "end": 38.931,
+      "duration": 5.961,
+      "narration": "பச்சை அரிசி அடைக்கலம் செய்யுங்கள். மேலும் தகவல்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "பச்சை அரிசி அடைக்கலம் செய்யுங்கள். மேலும் தகவல்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person's hands carefully placing a small heap of raw green rice grains onto a stone platform within a temple, with the grains clearly visible and textured, signifying the act of offering as a gesture of seeking refuge. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2021/11/04/94561-644694385_small.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-e273d6ef.mp4"
+}
