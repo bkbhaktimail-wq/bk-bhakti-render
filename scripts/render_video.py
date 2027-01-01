@@ -2101,5 +2101,124 @@ def _render_job_content(job_path: Path, output_dir: Path | None = None) -> dict[
     return _long_voice_v2_original_render(job_path, output_dir)
 
 
+# long-compression-v1: keep 16:9 long videos small enough for the hub to upload.
+def compress_long_file(source: Path, dest: Path) -> None:
+    source = Path(source)
+    dest = Path(dest)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    temp = dest.with_name(dest.stem + "-compressed.tmp.mp4")
+    try:
+        for bitrate in (1500, 1000):
+            subprocess.run([
+                "ffmpeg", "-y", "-v", "error", "-i", str(source),
+                "-map", "0:v:0", "-map", "0:a:0",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+                "-maxrate", str(bitrate) + "k", "-bufsize", str(bitrate * 2) + "k",
+                *COLOR_ARGS, "-r", str(FPS),
+                "-c:a", "copy", "-movflags", "+faststart", str(temp)
+            ], check=True)
+            if temp.is_file() and 0 < temp.stat().st_size <= 300 * 1024 * 1024:
+                temp.replace(dest)
+                return
+        raise RenderError("Compressed long video is still too large for upload.")
+    finally:
+        if temp.exists():
+            temp.unlink()
+
+_compression_original_mux_audio = mux_audio
+
+def mux_audio(video_path, audio_path, duration, audio_bitrate, dest):
+    if duration >= 600:
+        original_run = globals()["run"]
+        def limited_run(cmd, *args, **kwargs):
+            if isinstance(cmd, list) and "libx264" in cmd and "-maxrate" not in cmd:
+                cmd = list(cmd)
+                cmd[-1:-1] = ["-maxrate", "1500k", "-bufsize", "3000k"]
+            return original_run(cmd, *args, **kwargs)
+        globals()["run"] = limited_run
+        try:
+            return _compression_original_mux_audio(video_path, audio_path, duration, audio_bitrate, dest)
+        finally:
+            globals()["run"] = original_run
+    return _compression_original_mux_audio(video_path, audio_path, duration, audio_bitrate, dest)
+
+_compression_original_render_job = render_job
+
+def render_job(job_path: Path, output_dir: Path | None = None) -> dict[str, Any]:
+    report = _compression_original_render_job(job_path, output_dir)
+    job = load_job(Path(job_path))
+    output = Path(str(report.get("file") or ""))
+    if job.get("format") == "long" and output.is_file() and output.stat().st_size > 300 * 1024 * 1024:
+        compress_long_file(output, output)
+        refreshed = qc_report(output, expected_width=int(report["width"]), expected_height=int(report["height"]),
+                              expected_duration=report.get("expected_duration"),
+                              expected_audio_bitrate=report.get("expected_audio_bitrate"))
+        report.update(refreshed)
+        write_json(output.with_suffix(".qc.json"), report)
+        if not report["ok"]:
+            raise RenderError("QC failed after compressing long video.")
+    return report
+
+def compress_existing_artifact(job_path: Path) -> None:
+    import urllib.request
+    import zipfile
+    job = json.loads(Path(job_path).read_text(encoding="utf-8"))
+    video_id = str(job["id"])
+    if not re.fullmatch(r"video-[a-zA-Z0-9]+", video_id):
+        raise RenderError("Invalid compression job id.")
+    url = str(job["source_url"])
+    if not url.startswith("https://hub.bkbhakti.com/api/render-artifact/"):
+        raise RenderError("Invalid compression source.")
+    output_dir = Path("output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="compress-existing-") as td:
+        temp = Path(td)
+        archive = temp / "artifact.zip"
+        req = urllib.request.Request(url, headers={"User-Agent": "bhakti-hub-renderer"})
+        with urllib.request.urlopen(req, timeout=120) as response, archive.open("wb") as out:
+            shutil.copyfileobj(response, out, 1024 * 1024)
+        names = [video_id + ".mp4", video_id + ".qc.json", video_id + ".thumbnail.qc.json"]
+        with zipfile.ZipFile(archive) as z:
+            for name in names:
+                matches = [n for n in z.namelist() if Path(n).name == name]
+                if not matches:
+                    raise RenderError("Original artifact is missing " + name)
+                with z.open(matches[0]) as src, (temp / name).open("wb") as dst:
+                    shutil.copyfileobj(src, dst, 1024 * 1024)
+        archive.unlink()
+        output = output_dir / names[0]
+        compress_long_file(temp / names[0], output)
+        report = json.loads((temp / names[1]).read_text(encoding="utf-8"))
+        refreshed = qc_report(output, expected_width=int(report["width"]), expected_height=int(report["height"]),
+                              expected_duration=report.get("expected_duration"),
+                              expected_audio_bitrate=report.get("expected_audio_bitrate"))
+        if not report.get("ok"):
+            refreshed["ok"] = False
+        report.update(refreshed)
+        write_json(output_dir / names[1], report)
+        shutil.copyfile(temp / names[2], output_dir / names[2])
+        print_qc(report)
+        if not report["ok"]:
+            raise RenderError("QC failed after compressing existing long video.")
+
+_compression_original_main = main
+
+def main(argv: list[str] | None = None) -> int:
+    args_list = list(sys.argv[1:] if argv is None else argv)
+    parsed = build_parser().parse_args(args_list)
+    candidate = getattr(parsed, "job_flag", None) or getattr(parsed, "job", None)
+    if candidate and Path(candidate).is_file():
+        try:
+            payload = json.loads(Path(candidate).read_text(encoding="utf-8"))
+        except Exception:
+            payload = {}
+        if isinstance(payload, dict) and payload.get("kind") == "compress_artifact":
+            if _unrelated_to_current_push(candidate):
+                print("Skipping unchanged manifest: " + candidate, flush=True)
+                return 0
+            compress_existing_artifact(Path(candidate))
+            return 0
+    return _compression_original_main(argv)
+
 if __name__ == "__main__":
     sys.exit(main())
