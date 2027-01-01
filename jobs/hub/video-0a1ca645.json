@@ -1,0 +1,114 @@
+{
+  "id": "video-0a1ca645",
+  "format": "short",
+  "series": "2am-rasi-palan",
+  "title": "சனிக்கிழமை 2AM ராசி பலன் - பெருமாள் அருள் #Shorts",
+  "audio": "samples/video-0a1ca645/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "சனிக்கிழமை 2AM ராசி பலன்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.1,
+      "duration": 4.1,
+      "narration": "சனிக்கிழமை பூஜை நேரம் 2 மணி, உங்கள் ராசி பலன் இங்கே!",
+      "overlay_text": "சனிக்கிழமை பூஜை நேரம் 2 மணி, உங்கள் ராசி பலன் இங்கே!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a wall clock showing 2:00 PM on a Saturday afternoon, warm sunlight streaming through a window onto a simple wooden puja platform with a small brass lamp, centered composition, gentle dust motes drifting in the light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.1,
+      "end": 8.18,
+      "duration": 4.08,
+      "narration": "மேஷம் விஜயம் உறுதி, துளசி மாலை அணியுங்கள்.",
+      "overlay_text": "மேஷம் விஜயம் உறுதி, துளசி மாலை அணியுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a young adult standing in a modest home interior, gently lifting a fresh green tulsi garland and slipping it over their shoulders, the leaves brushing the neck as they smile, soft morning light filtering through a window, centered close‑up on the hands and garland, no other objects visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 8.18,
+      "end": 12.11,
+      "duration": 3.93,
+      "narration": "ரிஷபம் சம்பத்து வளர்வு. மிதுனம் கல்வி வெற்றி.",
+      "overlay_text": "ரிஷபம் சம்பத்து வளர்வு. மிதுனம் கல்வி வெற்றி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video begins with a gold coin falling from above into an open palm, a soft chime as it lands, then cuts to a student in simple attire wearing a graduation cap, raising both arms in triumph while a bright sunrise glows behind, centered shots that emphasize wealth growth and academic success, no readable text shown. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 12.11,
+      "end": 18.46,
+      "duration": 6.35,
+      "narration": "கடகம் குடும்ப சமாதானம், பெருமாள் திருநாமம் ஜபிக்கவும்.",
+      "overlay_text": "கடகம் குடும்ப சமாதானம், பெருமாள் திருநாமம் ஜபிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a family of four seated on a floor mat before a small wooden Perumal statue on a simple altar, each person gently bowing their heads and moving lips in silent chant, warm indoor lighting casting soft shadows, centered wide shot capturing the harmonious atmosphere and the deity’s presence. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 18.46,
+      "end": 23.54,
+      "duration": 5.08,
+      "narration": "சிம்மம் நிர்வாக உயர்வு. கன்னி ஆரோக்கியம் சிறப்பு. துலாம் வியாபார லாபம்.",
+      "overlay_text": "சிம்மம் நிர்வாக உயர்வு. கன்னி ஆரோக்கியம் சிறப்பு. துலாம் வியாபார லாபம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person in office attire receiving a file from a superior with a nod, then cut to someone jogging lightly in a park at sunrise, then cut to a shopkeeper counting currency notes at a counter, three sequential centered scenes. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.54,
+      "end": 30.77,
+      "duration": 7.23,
+      "narration": "விருச்சிகம் சத்திரு ஜயம், விஷ்ணு சஹஸ்ரநாமம் பாராயணம்.",
+      "overlay_text": "விருச்சிகம் சத்திரு ஜயம், விஷ்ணு சஹஸ்ரநாமம் பாராயணம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video first shows a confident individual standing tall, arms raised in triumph as an unseen opponent steps back, sunlight catching the uplifted figure, then cuts to close‑up of the same person clasping their hands together at chest and softly chanting, a subtle glow emanating from a small Vishnu idol nearby, centered composition, no visible text. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 30.77,
+      "end": 36.11,
+      "duration": 5.34,
+      "narration": "தனுசு யாத்திரா சாதனை. மகரம் அதிகார விருத்தி. கும்பம் ஞானம் பிரகாசம்.",
+      "overlay_text": "தனுசு யாத்திரா சாதனை. மகரம் அதிகார விருத்தி. கும்பம் ஞானம் பிரகாசம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video opens with a backpack‑laden traveler reaching a hilltop temple at dawn, arms outstretched toward the sunrise, then cuts to a formally dressed person receiving a sealed envelope from a senior colleague, nodding appreciatively, finally shows a contemplative individual seated under a tree, eyes closed, a faint golden light radiating from a crystal orb held in their hands, centered sequential scenes, no readable pages. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 36.11,
+      "end": 42.87,
+      "duration": 6.76,
+      "narration": "மீனம் மோக்ச வழி, கோயில் சுற்று நடக்கவும். மேலும் விவரங்கள் https: //bkbhakti. com",
+      "overlay_text": "மீனம் மோக்ச வழி, கோயில் சுற்று நடக்கவும். மேலும் விவரங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of bare feet walking slowly clockwise around a stone temple courtyard at twilight, prayer beads in hand, serene expression, centered tracking shot from behind showing the circumambulation path. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2021/02/11/64873-511355194_small.mp4",
+    "https://cdn.pixabay.com/video/2019/12/17/30296-380713842_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-0a1ca645.mp4"
+}
