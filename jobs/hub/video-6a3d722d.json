@@ -1,0 +1,114 @@
+{
+  "id": "video-6a3d722d",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "வியாழன் பெருமாள் வழிபாடு: அதிர்ஷ்டத்தை அள்ளும் எளிய பரிகாரம் #Shorts",
+  "audio": "samples/video-6a3d722d/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "வியாழன் பெருமாள் வழிபாட்டு ரகசியம்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.89,
+      "duration": 4.89,
+      "narration": "இன்று வியாழக்கிழமை! பெருமாளின் அருள் பெற்று, உங்கள் வாழ்க்கையில் தடைகள் நீங்கி செல்வம் பெருக வேண்டுமா?",
+      "overlay_text": "இன்று வியாழக்கிழமை! பெருமாளின் அருள் பெற்று, உங்கள் வாழ்க்கையில் தடைகள் நீங்கி செல்வம் பெருக வேண்டுமா?",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a serene morning atmosphere on a Thursday, showing a glowing golden light filtering through a window, focusing on a framed picture of Lord Perumal, creating a peaceful and hopeful ambiance that suggests the removal of obstacles and the beginning of prosperity. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.89,
+      "end": 10.1,
+      "duration": 5.21,
+      "narration": "இதோ 8 மணி நேர சிறப்பு பரிகாரம். காலை பிரம்ம முகூர்த்தத்தில் குளித்துவிட்டு, மஞ்சள் நிற ஆடை அணியுங்கள்.",
+      "overlay_text": "இதோ 8 மணி நேர சிறப்பு பரிகாரம். காலை பிரம்ம முகூர்த்தத்தில் குளித்துவிட்டு, மஞ்சள் நிற ஆடை அணியுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person during the early Brahma Muhurta hour, freshly bathed and dressed in bright yellow traditional clothing, standing in a quiet room with soft blue-toned morning light, preparing themselves for a spiritual ritual with a calm and focused expression on their face. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 10.1,
+      "end": 15.53,
+      "duration": 5.43,
+      "narration": "ஒரு சிறிய செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்து, அதில் ஒரு சிட்டிகை மஞ்சள் மற்றும் துளசி இலைகளைச் சேர்க்கவும்.",
+      "overlay_text": "ஒரு சிறிய செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்து, அதில் ஒரு சிட்டிகை மஞ்சள் மற்றும் துளசி இலைகளைச் சேர்க்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands pouring clear water into a small polished copper vessel, then carefully adding a pinch of vibrant yellow turmeric powder and two fresh green Tulsi leaves into the water, with the ingredients swirling gently to create a sacred mixture. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 15.53,
+      "end": 21.76,
+      "duration": 6.23,
+      "narration": "உங்கள் வீட்டு பூஜை அறையில் பெருமாள் படத்தின் முன் அமர்ந்து, 'ஓம் நமோ நாராயணாய' என்ற மந்திரத்தை 108 முறை உச்சரித்து,",
+      "overlay_text": "உங்கள் வீட்டு பூஜை அறையில் பெருமாள் படத்தின் முன் அமர்ந்து, 'ஓம் நமோ நாராயணாய' என்ற மந்திரத்தை 108 முறை உச்சரித்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting cross-legged on the floor in front of a framed picture of Lord Perumal in a home prayer room, eyes closed in deep meditation, lips moving silently in prayer as they chant with total devotion and focus. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 21.76,
+      "end": 28.85,
+      "duration": 7.09,
+      "narration": "அந்த நீரை உங்கள் வீட்டின் அனைத்து மூலைகளிலும் தெளிக்கவும். இதன் மூலம் வீட்டில் உள்ள எதிர்மறை ஆற்றல் நீங்கி, தொழில் மற்றும் குடும்பத்தில் சுபிட்சம் உண்டாகும்.",
+      "overlay_text": "அந்த நீரை உங்கள் வீட்டின் அனைத்து மூலைகளிலும் தெளிக்கவும். இதன் மூலம் வீட்டில் உள்ள எதிர்மறை ஆற்றல் நீங்கி, தொழில் மற்றும் குடும்பத்தில் சுபிட்சம் உண்டாகும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person walking through the corners of a house, using their fingers to gently sprinkle the sacred turmeric and Tulsi water from a copper vessel onto the floor, creating a sense of purification and clearing negative energy from the living space. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.85,
+      "end": 35.07,
+      "duration": 6.22,
+      "narration": "வியாழக்கிழமை குருவின் ஆதிக்க நாள் என்பதால், பெருமாளுக்கு சர்க்கரை பொங்கல் நைவேத்தியம் செய்து,",
+      "overlay_text": "வியாழக்கிழமை குருவின் ஆதிக்க நாள் என்பதால், பெருமாளுக்கு சர்க்கரை பொங்கல் நைவேத்தியம் செய்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person placing a small silver bowl filled with freshly prepared, steaming hot Sakkarai Pongal as an offering in front of a framed picture of Lord Perumal, with the golden light of the morning illuminating the sweet dish. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 35.07,
+      "end": 40.19,
+      "duration": 5.12,
+      "narration": "ஏழை எளியவர்களுக்கு தானம் செய்வது உங்கள் ஜாதகத்தில் உள்ள குரு தோஷத்தை நீக்கி, அதிர்ஷ்டத்தை பலமடங்கு பெருக்கும்.",
+      "overlay_text": "ஏழை எளியவர்களுக்கு தானம் செய்வது உங்கள் ஜாதகத்தில் உள்ள குரு தோஷத்தை நீக்கி, அதிர்ஷ்டத்தை பலமடங்கு பெருக்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person kindly handing a plate of food to a needy individual, with both people showing expressions of gratitude and relief, capturing a moment of selfless charity that brings a sense of spiritual fulfillment and positive change. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 40.19,
+      "end": 45.96,
+      "duration": 5.77,
+      "narration": "முழுமையான பலன்களைப் பெற இன்றே பின்பற்றுங்கள். மேலும் விவரங்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "முழுமையான பலன்களைப் பெற இன்றே பின்பற்றுங்கள். மேலும் விவரங்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing with folded hands in front of a picture of Lord Perumal, looking peaceful and content, with soft sunlight reflecting on their face, signifying the successful completion of the ritual and the anticipation of receiving divine blessings. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2021/02/11/64873-511355194_small.mp4",
+    "https://cdn.pixabay.com/video/2019/12/17/30296-380713842_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-6a3d722d.mp4"
+}
