@@ -91,6 +91,23 @@ def render_synced_job(r: Any, job_path: Path, job: dict[str, Any], output_dir: P
         clips: list[Path] = []
         thumbnail_source = None
 
+        _refs: list[str] = []
+        for _scene in scenes:
+            if not isinstance(_scene, dict):
+                continue
+            for _key in ("video", "videoUrl", "video_url", "video_fallback", "image"):
+                _ref = _scene.get(_key)
+                if isinstance(_ref, str) and _ref.startswith("https://") and _ref not in _refs:
+                    _refs.append(_ref)
+        for _ref in job.get("stock_fallbacks") or []:
+            if isinstance(_ref, str) and _ref.startswith("https://") and _ref not in _refs:
+                _refs.append(_ref)
+        for _n, _ref in enumerate(_refs):
+            try:
+                r.resolve_media(_ref, job_dir, td, f"prefetch-{_n}")
+            except Exception as _exc:
+                print(f"Prefetch {_n + 1}/{len(_refs)} failed: {str(_exc)[:200]}", file=sys.stderr, flush=True)
+
         for i, scene in enumerate(scenes):
             start_frame = round(float(scene["start"]) * fps)
             end_frame = round((total if i == len(scenes) - 1 else float(scene["end"])) * fps)
@@ -149,7 +166,13 @@ def render_synced_job(r: Any, job_path: Path, job: dict[str, Any], output_dir: P
                     errors.append(str(exc)[:300])
                     print(f"Scene {i + 1} media failed: {str(exc)[:300]}", file=sys.stderr, flush=True)
             if media is None:
-                raise r.RenderError(f"Scene {i} could not be rendered: " + " | ".join(errors))
+                try:
+                    media, how = r.fallback_scene_media(i, td, width, height)
+                    kind = "video" if r.is_video_file(media) else "image"
+                    scene["video_provider"] = how
+                    print(f"Scene {i + 1} using {how} after media failure", file=sys.stderr, flush=True)
+                except Exception as exc:
+                    raise r.RenderError(f"Scene {i} could not be rendered: " + " | ".join(errors) + " | fallback: " + str(exc)[:200])
 
             inputs: list[str] = []
             filters: list[str] = []

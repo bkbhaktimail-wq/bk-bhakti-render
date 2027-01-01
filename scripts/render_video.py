@@ -291,28 +291,153 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+# scene-media-fallback-v1: throttled, cached, retrying downloads.
+import hashlib
+import threading
+import time
+
+_DOWNLOAD_LOCK = threading.Lock()
+_DOWNLOAD_CACHE: dict[str, Path] = {}
+_LAST_DOWNLOAD = [0.0]
+_RATE_LIMITED_UNTIL = [0.0]
+DOWNLOAD_GAP_SECONDS = 1.5
+
+
+def _cache_path(url: str, suffix: str) -> Path:
+    root = Path(tempfile.gettempdir()) / "bk-bhakti-media-cache"
+    root.mkdir(parents=True, exist_ok=True)
+    return root / (hashlib.sha1(url.encode("utf-8")).hexdigest() + suffix)
+
+
 def download_media(url: str, dest: Path) -> Path:
     validate_remote_url(url)
-    opener = urllib.request.build_opener(SafeRedirect())
-    request = urllib.request.Request(url, headers={"User-Agent": "BK-Bhakti-Renderer/2.0"})
-    limit = 150 * 1024 * 1024
-    total = 0
-    try:
-        with opener.open(request, timeout=45) as response, dest.open("wb") as handle:
-            while True:
-                chunk = response.read(1024 * 1024)
-                if not chunk:
+    suffix = dest.suffix or ".bin"
+    cached = _DOWNLOAD_CACHE.get(url)
+    disk = _cache_path(url, suffix)
+    if cached and cached.is_file() and cached.stat().st_size > 0:
+        shutil.copyfile(cached, dest)
+        return dest
+    if disk.is_file() and disk.stat().st_size > 0:
+        _DOWNLOAD_CACHE[url] = disk
+        shutil.copyfile(disk, dest)
+        return dest
+    with _DOWNLOAD_LOCK:
+        if disk.is_file() and disk.stat().st_size > 0:
+            shutil.copyfile(disk, dest)
+            return dest
+        last_error: Exception | None = None
+        for attempt in range(4):
+            wait = _LAST_DOWNLOAD[0] + DOWNLOAD_GAP_SECONDS - time.monotonic()
+            if wait > 0:
+                time.sleep(wait)
+            if time.monotonic() < _RATE_LIMITED_UNTIL[0]:
+                time.sleep(min(20.0, _RATE_LIMITED_UNTIL[0] - time.monotonic()))
+            _LAST_DOWNLOAD[0] = time.monotonic()
+            opener = urllib.request.build_opener(SafeRedirect())
+            request = urllib.request.Request(url, headers={"User-Agent": "BK-Bhakti-Renderer/2.0"})
+            limit = 150 * 1024 * 1024
+            total = 0
+            tmp = disk.with_suffix(disk.suffix + ".part")
+            try:
+                with opener.open(request, timeout=45) as response, tmp.open("wb") as handle:
+                    while True:
+                        chunk = response.read(1024 * 1024)
+                        if not chunk:
+                            break
+                        total += len(chunk)
+                        if total > limit:
+                            raise RenderError("Remote media exceeds 150 MB.")
+                        handle.write(chunk)
+                if total == 0:
+                    raise RenderError("Remote media is empty.")
+                tmp.replace(disk)
+                _DOWNLOAD_CACHE[url] = disk
+                shutil.copyfile(disk, dest)
+                return dest
+            except Exception as exc:
+                last_error = exc
+                tmp.unlink(missing_ok=True)
+                code = getattr(exc, "code", None)
+                if code in (429, 503):
+                    _RATE_LIMITED_UNTIL[0] = time.monotonic() + 8.0 * (attempt + 1)
+                    print(f"Stock media HTTP {code}; backing off before retry {attempt + 1}/4", file=sys.stderr, flush=True)
+                    continue
+                if code is not None and 400 <= int(code) < 500:
                     break
-                total += len(chunk)
-                if total > limit:
-                    raise RenderError("Remote media exceeds 150 MB.")
-                handle.write(chunk)
-    except Exception:
+                time.sleep(2.0 * (attempt + 1))
         dest.unlink(missing_ok=True)
-        raise
-    if total == 0:
-        raise RenderError("Remote media is empty.")
-    return dest
+        raise RenderError(f"Remote media failed: {last_error}")
+
+
+POOL_RELEASE = "https://github.com/bkbhaktimail-wq/bk-bhakti-render/releases/download/hub-scene-pool/"
+_POOL_FILES: list[Path] | None = None
+_POOL_USED: set[str] = set()
+_POOL_LOCK = threading.Lock()
+
+
+def _load_pool() -> list[Path]:
+    global _POOL_FILES
+    if _POOL_FILES is not None:
+        return _POOL_FILES
+    files: list[Path] = []
+    local = REPO_ROOT / "assets" / "pool"
+    if local.is_dir():
+        files.extend(sorted(p for p in local.iterdir() if p.suffix.lower() in {".mp4", ".jpg", ".jpeg", ".png"}))
+    try:
+        manifest = _cache_path(POOL_RELEASE + "manifest.json", ".json")
+        download_media(POOL_RELEASE + "manifest.json", manifest)
+        names = json.loads(manifest.read_text(encoding="utf-8"))
+        for name in names if isinstance(names, list) else []:
+            name = str(name)
+            if "/" in name or ".." in name:
+                continue
+            target = _cache_path(POOL_RELEASE + name, Path(name).suffix.lower() or ".mp4")
+            try:
+                download_media(POOL_RELEASE + name, target)
+                files.append(target)
+            except Exception as exc:
+                print(f"Pool clip {name} unavailable: {exc}", file=sys.stderr, flush=True)
+    except Exception as exc:
+        print(f"Scene pool manifest unavailable: {exc}", file=sys.stderr, flush=True)
+    _POOL_FILES = files
+    return files
+
+
+def fallback_scene_media(index: int, tmp_dir: Path, width: int, height: int) -> tuple[Path, str]:
+    with _POOL_LOCK:
+        for clip in _load_pool():
+            key = str(clip)
+            if key in _POOL_USED:
+                continue
+            _POOL_USED.add(key)
+            return clip, "cached pool clip"
+    dest = tmp_dir / f"motion-fallback-{index:02d}.mp4"
+    palettes = [("0x3b0a0a", "0xd4a017"), ("0x1b0f2e", "0xc9a227"), ("0x2a0f05", "0xe0b040"), ("0x101a2e", "0xd9a441"),
+                ("0x2b0a1f", "0xf0c060"), ("0x1a1208", "0xc8902a"), ("0x240606", "0xb8860b"), ("0x0d1b1e", "0xd6a84f")]
+    c0, c1 = palettes[index % len(palettes)]
+    speed = 0.04 + 0.01 * (index % 5)
+    logo = REPO_ROOT / "assets" / "logo-512.jpg"
+    seconds = 12
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+           f"gradients=s={width}x{height}:c0={c0}:c1={c1}:speed={speed:.2f}:duration={seconds}:r={FPS}"]
+    if logo.is_file():
+        size = int(min(width, height) * (0.34 + 0.03 * (index % 4)))
+        drift = 20 + 6 * (index % 6)
+        cmd += ["-loop", "1", "-i", str(logo), "-filter_complex",
+                f"[1:v]scale={size}:{size},format=rgba,colorchannelmixer=aa=0.82[lg];"
+                f"[0:v][lg]overlay=x=(W-w)/2+{drift}*sin(t/2+{index}):y=(H-h)/2+{drift}*cos(t/3+{index}),"
+                f"vignette=PI/5,format=yuv420p[v]",
+                "-map", "[v]"]
+    else:
+        cmd += ["-vf", "vignette=PI/5,format=yuv420p"]
+    cmd += ["-t", str(seconds), "-an", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "20", str(dest)]
+    try:
+        subprocess.run(cmd, check=True)
+    except subprocess.CalledProcessError:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                        f"color=c={c0}:s={width}x{height}:r={FPS}:d={seconds}", "-vf", "format=yuv420p",
+                        "-an", "-c:v", "libx264", "-preset", "ultrafast", str(dest)], check=True)
+    return dest, "generated motion background"
 
 
 def resolve_media(raw: str, job_dir: Path, tmp_dir: Path, label: str) -> Path:
@@ -1449,12 +1574,35 @@ def _render_job_content(job_path: Path, output_dir: Path | None = None) -> dict[
                     errors.append(str(exc)[:500])
                     print(f"Scene {index + 1} media failed: {str(exc)[:500]}", file=sys.stderr)
             if not rendered:
+                try:
+                    media, how = fallback_scene_media(index, tmp_dir, width, height)
+                    print(f"Scene {index + 1} using {how} after media failure", file=sys.stderr, flush=True)
+                    render_scene_clip(
+                        image_path=media, duration=durations[index], width=width, height=height,
+                        motion=motion, overlay_png=overlay_png, badge_png=badge_png,
+                        dest=clip_path, light_overlay=light_overlay,
+                    )
+                    scene_report.append({"scene": index, "type": "fallback", "provider": how, "fallback_errors": errors})
+                    rendered = True
+                except Exception as exc:
+                    errors.append("fallback: " + str(exc)[:300])
+            if not rendered:
                 raise RenderError(f"Scene {index} could not be rendered: " + " | ".join(errors))
             return clip_path, thumbnail_source, scene_report
 
 
+        for _i, _scene in enumerate(scenes):
+            if not isinstance(_scene, dict):
+                continue
+            for _key in ("video", "videoUrl", "video_url", "clip", "image", "imageUrl", "image_url", "src", "asset"):
+                _ref = _scene.get(_key)
+                if isinstance(_ref, str) and _ref.startswith("https://"):
+                    try:
+                        resolve_media(_ref, job_dir, tmp_dir, f"prefetch-{_i}-{_key}")
+                    except Exception as _exc:
+                        print(f"Prefetch scene {_i + 1} {_key} failed: {str(_exc)[:200]}", file=sys.stderr, flush=True)
         from concurrent.futures import ThreadPoolExecutor
-        workers = 4 if fmt_name == "long" else 2
+        workers = 2 if fmt_name == "long" else 2
         with ThreadPoolExecutor(max_workers=workers) as pool:
             rendered_scenes = list(pool.map(lambda pair: render_one(pair[0], pair[1]), list(enumerate(scenes))))
         for clip_path, thumb, report in rendered_scenes:
