@@ -1,0 +1,136 @@
+{
+  "id": "video-0fec6941",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "ஞாயிற்றுக்கிழமை பெருமாள் வழிபாடு - அதிர்ஷ்டம் பெருகும் எளிய பரிகாரம் #Shorts",
+  "audio": "samples/video-0fec6941/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "ஞாயிறு பெருமாள் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.21,
+      "duration": 4.21,
+      "narration": "இன்று ஞாயிற்றுக்கிழமை, பெருமாளின் அருள் பெற ஒரு எளிய பரிகாரம்!",
+      "overlay_text": "இன்று ஞாயிற்றுக்கிழமை, பெருமாளின் அருள் பெற ஒரு எளிய பரிகாரம்!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a peaceful home setting on a Sunday morning, looking toward a framed image of Lord Perumal with a hopeful and devoted expression, soft morning light illuminating the room, capturing the essence of starting a day with spiritual devotion and seeking divine blessings. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.21,
+      "end": 9.8,
+      "duration": 5.59,
+      "narration": "ஞாயிறு சூரியனுக்கு உரிய நாள், அதே சமயம் பெருமாளின் ஆசி பெற மிகச் சிறந்த நாள்.",
+      "overlay_text": "ஞாயிறு சூரியனுக்கு உரிய நாள், அதே சமயம் பெருமாளின் ஆசி பெற மிகச் சிறந்த நாள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the bright golden sun rising slowly above the horizon in a clear sky, casting warm rays across the landscape, symbolizing the auspicious nature of Sunday as a day dedicated to the Sun and the divine grace of Lord Perumal. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.8,
+      "end": 16.76,
+      "duration": 6.96,
+      "narration": "அதிகாலை பிரம்ம முகூர்த்தத்தில் குளித்து முடித்து, உங்கள் வீட்டு பூஜை அறையில் பெருமாள் படத்திற்கு துளசி மாலை சாற்றுங்கள்.",
+      "overlay_text": "அதிகாலை பிரம்ம முகூர்த்தத்தில் குளித்து முடித்து, உங்கள் வீட்டு பூஜை அறையில் பெருமாள் படத்திற்கு துளசி மாலை சாற்றுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person with wet hair after a morning bath, standing in a home prayer room, carefully placing a fresh green tulsi garland around the frame of Lord Perumal, the room filled with the serene atmosphere of the early Brahma Muhurta hour. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 16.76,
+      "end": 19.63,
+      "duration": 2.87,
+      "narration": "ஒரு செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்து,",
+      "overlay_text": "ஒரு செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a pair of hands pouring clear, fresh water from a pitcher into a polished, shining copper vessel, the water surface rippling slightly as it fills the container, set against a clean, neutral background in soft morning light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.63,
+      "end": 25.64,
+      "duration": 6.01,
+      "narration": "அதில் சிறிதளவு பன்னீர் மற்றும் ஒரு துளசி இலையைச் சேர்த்து பெருமாளுக்கு நிவேதனம் செய்யுங்கள்.",
+      "overlay_text": "அதில் சிறிதளவு பன்னீர் மற்றும் ஒரு துளசி இலையைச் சேர்த்து பெருமாளுக்கு நிவேதனம் செய்யுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands adding a few drops of rose water and a single vibrant green tulsi leaf into the copper vessel filled with water, then placing the vessel respectfully in front of the framed image of Lord Perumal as a sacred offering. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.64,
+      "end": 30.4,
+      "duration": 4.76,
+      "narration": "பிறகு 'ஓம் நமோ நாராயணாய' என்ற மந்திரத்தை 108 முறை ஜபியுங்கள்.",
+      "overlay_text": "பிறகு 'ஓம் நமோ நாராயணாய' என்ற மந்திரத்தை 108 முறை ஜபியுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a meditative posture with eyes closed, hands folded in prayer, lips moving silently in deep concentration while counting a string of prayer beads, focusing entirely on the internal recitation of the sacred mantra. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 30.4,
+      "end": 34.84,
+      "duration": 4.44,
+      "narration": "இந்த நீரை வீடு முழுவதும் தெளித்து, பின் நீங்களே அருந்துங்கள்.",
+      "overlay_text": "இந்த நீரை வீடு முழுவதும் தெளித்து, பின் நீங்களே அருந்துங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person using a small bunch of tulsi leaves to sprinkle the sanctified water from the copper vessel around the corners of a clean living room, then finally lifting the vessel to drink a small portion of the water with reverence. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 34.84,
+      "end": 40.37,
+      "duration": 5.53,
+      "narration": "இதனால் வீட்டில் உள்ள எதிர்மறை ஆற்றல் நீங்கி, தொழில் மற்றும் வேலையில் தடைகள் விலகி,",
+      "overlay_text": "இதனால் வீட்டில் உள்ள எதிர்மறை ஆற்றல் நீங்கி, தொழில் மற்றும் வேலையில் தடைகள் விலகி,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a bright, tidy home, looking around with a calm and relieved smile, representing the removal of negativity and the clearing of obstacles in professional life, with soft natural light streaming through a nearby window. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 40.37,
+      "end": 46.07,
+      "duration": 5.7,
+      "narration": "செல்வம் பெருகும். இன்று பெருமாளுக்கு சர்க்கரை பொங்கல் நைவேத்தியம் செய்வது மிக விசேஷம்.",
+      "overlay_text": "செல்வம் பெருகும். இன்று பெருமாளுக்கு சர்க்கரை பொங்கல் நைவேத்தியம் செய்வது மிக விசேஷம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a small silver bowl filled with freshly prepared, steaming sweet pongal topped with a few cashews, placed neatly on a wooden pedestal as a special offering to Lord Perumal, steam rising gently in the quiet, peaceful room. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 46.07,
+      "end": 52.811,
+      "duration": 6.741,
+      "narration": "முழுமையான பலன்களைப் பெற இன்றே பின்பற்றுங்கள். மேலும் விவரங்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "முழுமையான பலன்களைப் பெற இன்றே பின்பற்றுங்கள். மேலும் விவரங்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person performing a final gesture of prayer with folded hands before the image of Lord Perumal, bowing head in gratitude and devotion, the scene bathed in warm, tranquil light, emphasizing the completion of the ritual practices for spiritual benefit. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2019/01/16/20744-311602942_large.mp4",
+    "https://cdn.pixabay.com/video/2021/08/16/85263-590799461_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-0fec6941.mp4"
+}
