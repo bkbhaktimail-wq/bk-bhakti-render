@@ -1,0 +1,114 @@
+{
+  "id": "video-40e8e8b9",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "தைப்பொங்கல் வழிபாடு: அனுமன் அருளுடன் தொடங்குவோம்! #Shorts",
+  "audio": "samples/video-40e8e8b9/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பொங்கல் அனுமன் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.55,
+      "duration": 4.55,
+      "narration": "இன்று சனிக்கிழமை. தைப்பொங்கல் திருநாளுக்கு இன்னும் 13 நாட்களே உள்ளன.",
+      "overlay_text": "இன்று சனிக்கிழமை. தைப்பொங்கல் திருநாளுக்கு இன்னும் 13 நாட்களே உள்ளன.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a blank wall calendar, a hand pointing to the current day, then moving forward thirteen days to a blank square representing Thai Pongal, soft morning light streaming through a window, quiet atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.55,
+      "end": 8.97,
+      "duration": 4.42,
+      "narration": "மார்கழி மாதத்தின் நிறைவில், அனுமன் வழிபாட்டுடன் பொங்கல் பண்டிகைக்குத் தயாராவோம்.",
+      "overlay_text": "மார்கழி மாதத்தின் நிறைவில், அனுமன் வழிபாட்டுடன் பொங்கல் பண்டிகைக்குத் தயாராவோம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a woman in a cotton saree cleaning a home altar shelf at dusk, placing a small Hanuman figurine beside a floor pattern, cool air, preparing for the festival. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 8.97,
+      "end": 14.9,
+      "duration": 5.93,
+      "narration": "ஓம் ஸ்ரீ ராம தூதாய நமஹ என்று கூறி, அனுமனை வணங்கி நம் இல்லங்களில் சுபிட்சத்தை வரவேற்போம்.",
+      "overlay_text": "ஓம் ஸ்ரீ ராம தூதாய நமஹ என்று கூறி, அனுமனை வணங்கி நம் இல்லங்களில் சுபிட்சத்தை வரவேற்போம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of folded hands chanting softly before a standing Hanuman idol adorned with a green garland, warm oil lamp glow illuminating the deity's face, a sense of reverence filling the room. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14.9,
+      "end": 18.829,
+      "duration": 3.929,
+      "narration": "பொங்கல் பண்டிகைக்குத் தேவையான மஞ்சள் கொத்து,",
+      "overlay_text": "பொங்கல் பண்டிகைக்குத் தேவையான மஞ்சள் கொத்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of fresh turmeric rhizomes with green leaves tied in a bunch resting on a clean green banana leaf, morning kitchen light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 18.829,
+      "end": 24.01,
+      "duration": 5.181,
+      "narration": "கரும்பு, புதிய பானை மற்றும் அரிசி ஆகியவற்றை இப்போதே திட்டமிடுங்கள்.",
+      "overlay_text": "கரும்பு, புதிய பானை மற்றும் அரிசி ஆகியவற்றை இப்போதே திட்டமிடுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of sugarcane stalks leaning against a wall, a new clay pot with a red dot on its rim, and a steel measure overflowing with raw rice grains on a wooden shelf. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 24.01,
+      "end": 27.07,
+      "duration": 3.06,
+      "narration": "சூரிய பகவானுக்கு நன்றி செலுத்தும் இந்தத் திருநாளில்,",
+      "overlay_text": "சூரிய பகவானுக்கு நன்றி செலுத்தும் இந்தத் திருநாளில்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a man standing barefoot on a courtyard at sunrise, copper vessel in hand, pouring water toward the rising sun, golden rays catching the streaming arc. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 27.07,
+      "end": 33.24,
+      "duration": 6.17,
+      "narration": "அனுமனின் அருளால் உங்கள் இல்லம் மகிழ்ச்சியில் பொங்கட்டும். முழுமையான பூஜை முறைகளை அறிய https:",
+      "overlay_text": "அனுமனின் அருளால் உங்கள் இல்லம் மகிழ்ச்சியில் பொங்கட்டும். முழுமையான பூஜை முறைகளை அறிய https:",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a family smiling around a brass pot bubbling over with milk, steam rising, a framed image of Hanuman on the wall, sunlight flooding the room. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 33.24,
+      "end": 39.92,
+      "duration": 6.68,
+      "narration": "//bkbhakti. com/pooja-guide தளத்தைப் பாருங்கள். மேலும் தகவல்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "//bkbhakti. com/pooja-guide தளத்தைப் பாருங்கள். மேலும் தகவல்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a hand placing a smartphone face down on a wooden table beside a lit oil lamp, the screen is blank, peaceful night ambience. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2021/08/09/84409-585160575_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-40e8e8b9.mp4"
+}
