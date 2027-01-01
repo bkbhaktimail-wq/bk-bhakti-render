@@ -1,0 +1,114 @@
+{
+  "id": "video-3922bd93",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "பெருமாள் கதை மற்றும் மந்திரம் - ஐந்து மணி பக்தி #Shorts",
+  "audio": "samples/video-3922bd93/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "பெருமாள் உதய பக்தி",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.09,
+      "duration": 4.09,
+      "narration": "உதயம் வந்து பெருமாள் வாரம் ஆரம்பிக்கிறது. இன்று ஞாயிற்றுக்கிழமை,",
+      "overlay_text": "உதயம் வந்து பெருமாள் வாரம் ஆரம்பிக்கிறது. இன்று ஞாயிற்றுக்கிழமை,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a bright golden sun rising over the horizon at dawn, marking the beginning of the day. The scene captures the peaceful transition from night to morning with soft golden light illuminating a natural landscape, creating an auspicious atmosphere as the Sunday morning begins. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.09,
+      "end": 8.62,
+      "duration": 4.53,
+      "narration": "பெருமாள் தன் பக்தரை காப்பாற்றிய கதை ஒன்று நினைவில் கொள்ளுங்கள்.",
+      "overlay_text": "பெருமாள் தன் பக்தரை காப்பாற்றிய கதை ஒன்று நினைவில் கொள்ளுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a quiet, serene space, closing their eyes and reflecting deeply with a calm expression. They are contemplating the story of Lord Perumal protecting his devoted follower, with soft natural light highlighting the person's peaceful face and meditative posture. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 8.62,
+      "end": 13.07,
+      "duration": 4.45,
+      "narration": "ஒரு காலத்தில், ஒரு பக்தன் வனத்தில் தவம் செய்து இருந்தார்.",
+      "overlay_text": "ஒரு காலத்தில், ஒரு பக்தன் வனத்தில் தவம் செய்து இருந்தார்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a lone devotee sitting in deep meditation within a dense, lush green forest. The devotee is surrounded by tall ancient trees and dappled sunlight filtering through the leaves, maintaining a still and focused posture during the daytime. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.07,
+      "end": 19.57,
+      "duration": 6.5,
+      "narration": "அவன் அழைத்து அழைத்து பெருமாள் வந்து, அவனை பாய்ச்சல் மார்பில் தாங்கினார். இதன் மூலம் அவன் அனந்தம் பெற்றார்.",
+      "overlay_text": "அவன் அழைத்து அழைத்து பெருமாள் வந்து, அவனை பாய்ச்சல் மார்பில் தாங்கினார். இதன் மூலம் அவன் அனந்தம் பெற்றார்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the deity Lord Perumal appearing in a divine glow, gently embracing the devotee against his chest. The devotee experiences a profound sense of eternal peace and spiritual bliss as they are held by the deity in the forest setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.57,
+      "end": 24.49,
+      "duration": 4.92,
+      "narration": "இந்த கதை நமக்கும் நம்பிக்கை தருகிறது. இப்போது புனித மந்திரம் ஓம் நமோ நாராயணாய என்று சொல்லுங்கள்.",
+      "overlay_text": "இந்த கதை நமக்கும் நம்பிக்கை தருகிறது. இப்போது புனித மந்திரம் ஓம் நமோ நாராயணாய என்று சொல்லுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a meditative pose with hands folded in prayer. Their lips move gently as they chant the sacred mantra, with a look of deep faith and renewed hope reflected in their serene, smiling face during the bright daytime. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 24.49,
+      "end": 28.04,
+      "duration": 3.55,
+      "narration": "இதன் அர்த்தம்: நாராயணனே, உனக்கு நமஸ்காரம்.",
+      "overlay_text": "இதன் அர்த்தம்: நாராயணனே, உனக்கு நமஸ்காரம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person bowing their head with palms pressed together in a respectful namaskaram gesture toward an unseen divine presence. They express humble devotion and deep reverence while standing in a bright, open, and tranquil outdoor environment. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.04,
+      "end": 32.15,
+      "duration": 4.11,
+      "narration": "அருணோதயத்தில் பூஜை, தூபம், புஷ்பம் அர்ப்பித்து மனம் சாந்தமாக வைக்கவும்.",
+      "overlay_text": "அருணோதயத்தில் பூஜை, தூபம், புஷ்பம் அர்ப்பித்து மனம் சாந்தமாக வைக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands performing a morning ritual at dawn, offering fragrant incense smoke and colorful fresh flowers onto a clean, blank surface. The person maintains a calm and steady demeanor to cultivate inner peace and tranquility for the day ahead. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 32.15,
+      "end": 36.291,
+      "duration": 4.141,
+      "narration": "உங்கள் நாள் மங்கலமாக இருக்கட்டும் https: //bkbhakti. com",
+      "overlay_text": "உங்கள் நாள் மங்கலமாக இருக்கட்டும் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a peaceful morning scene featuring a clear blue sky and soft sunlight reflecting off dew-covered leaves. The scene symbolizes a fresh and auspicious start to the day, with a gentle breeze blowing through the surroundings to evoke a sense of harmony and well-being. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+    "https://cdn.pixabay.com/video/2021/02/11/64873-511355194_small.mp4",
+    "https://cdn.pixabay.com/video/2024/04/17/208314_small.mp4",
+    "https://cdn.pixabay.com/video/2019/12/17/30296-380713842_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-3922bd93.mp4"
+}
