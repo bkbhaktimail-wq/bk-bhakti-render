@@ -1,0 +1,81 @@
+{
+  "id": "video-c0491e99",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "செவ்வாய்க்கிழமை பெருமாள் லல் கிதாப் பரிகாரம் #Shorts",
+  "audio": "samples/video-c0491e99/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "பெருமாள் கிருபை பெறுங்கள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 7.07,
+      "duration": 7.07,
+      "narration": "நீங்கள் இன்று பெருமாள் கிருபை பெற விரும்புகிறீர்களா? காலை 8 மணிக்கு செவ்வாய்க்கிழமை தூயமான இடத்தில் அமர்ந்து துளசி இலை,",
+      "overlay_text": "நீங்கள் இன்று பெருமாள் கிருபை பெற விரும்புகிறீர்களா? காலை 8 மணிக்கு செவ்வாய்க்கிழமை தூயமான இடத்தில் அமர்ந்து துளசி இலை,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting cross-legged on a spotless floor at 8 AM Tuesday morning, soft golden sunlight streaming through an open window, holding a small bunch of fresh green tulsi leaves in both palms, eyes closed in quiet anticipation, breathing slowly in a clean, empty space. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 7.07,
+      "end": 13.86,
+      "duration": 6.79,
+      "narration": "மஞ்சள், சந்தனம், நெய் மற்றும் வெள்ளை பூசை தீபம் தயாரிக்கவும். முதலில் துளசி இலை மஞ்சளில் மக்கி பெருமாள் திருமேனியில் அர்ப்பிக்கவும்.",
+      "overlay_text": "மஞ்சள், சந்தனம், நெய் மற்றும் வெள்ளை பூசை தீபம் தயாரிக்கவும். முதலில் துளசி இலை மஞ்சளில் மக்கி பெருமாள் திருமேனியில் அர்ப்பிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands arranging small copper bowls containing yellow turmeric powder, sandalwood paste, ghee, and a white cotton-wick lamp on a clean floor, then picking up each tulsi leaf, dipping it into turmeric, and placing it reverently on the chest of a standing dark-stone Perumal deity. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.86,
+      "end": 20.26,
+      "duration": 6.4,
+      "narration": "அடுத்து சந்தனம் மற்றும் நெய் கலந்து தீபம் ஏற்றி \"ஓம் நமோ நாராயணாய\" என்ற மந்திரம் 108 முறை ஜபிக்கவும்.",
+      "overlay_text": "அடுத்து சந்தனம் மற்றும் நெய் கலந்து தீபம் ஏற்றி \"ஓம் நமோ நாராயணாய\" என்ற மந்திரம் 108 முறை ஜபிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of fingers blending sandalwood paste with ghee in a brass spoon, coating the lamp wick, striking a match to ignite a steady flame, then the person sitting upright with eyes closed, fingers moving rhythmically to track the count while lips move silently in prayer. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 20.26,
+      "end": 25.31,
+      "duration": 5.05,
+      "narration": "இந்த பரிகாரம் வீட்டு சமாதானம், ஆரோக்கியம் மற்றும் செல்வத்தை ஈர்க்கும்.",
+      "overlay_text": "இந்த பரிகாரம் வீட்டு சமாதானம், ஆரோக்கியம் மற்றும் செல்வத்தை ஈர்க்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting peacefully in front of the Perumal deity, hands folded in prayer, with a soft warm glow illuminating the quiet room, suggesting a sense of deep inner peace, health, and prosperity, with no other people or objects present in the frame. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.31,
+      "end": 27.96,
+      "duration": 2.65,
+      "narration": "மேலும் தகவல்கள் https: //bkbhakti. com",
+      "overlay_text": "மேலும் தகவல்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the same person from the first scene rising smoothly from the floor, pressing palms together at heart level in a respectful namaste, bowing slightly toward the Perumal deity, then turning and walking calmly out of the sunlit room, leaving the space quiet and serene. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/28/132832-754938484_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-c0491e99.mp4"
+}
