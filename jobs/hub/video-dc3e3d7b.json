@@ -1,0 +1,125 @@
+{
+  "id": "video-dc3e3d7b",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "புதன்கிழமை பெருமாள் வழிபாடு | 20 ஜனவரி 2027 #Shorts",
+  "audio": "samples/video-dc3e3d7b/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "புதன்கிழமை பெருமாள் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.058,
+      "duration": 5.058,
+      "narration": "அன்பு நேயர்களே, இன்று புதன்கிழமை, ஜனவரி 20, 2027. பெருமாளின் அருளைப் பெற வேண்டிய நன்னாள்.",
+      "overlay_text": "அன்பு நேயர்களே, இன்று புதன்கிழமை, ஜனவரி 20, 2027. பெருமாளின் அருளைப் பெற வேண்டிய நன்னாள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a sunlit room on a Wednesday morning, looking toward a traditional idol of Lord Perumal with a peaceful expression, soft natural daylight streaming through a window, capturing the serene atmosphere of a new day beginning without any visible calendars or text. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.058,
+      "end": 11.585,
+      "duration": 6.527,
+      "narration": "புதன் பகவானுக்கு உரிய இந்த நாளில், மகாவிஷ்ணுவை வழிபடுவது வாழ்வில் புத்திசாலித்தனத்தையும், செல்வத்தையும் பெருக்கும்.",
+      "overlay_text": "புதன் பகவானுக்கு உரிய இந்த நாளில், மகாவிஷ்ணுவை வழிபடுவது வாழ்வில் புத்திசாலித்தனத்தையும், செல்வத்தையும் பெருக்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing before a traditional idol of Lord Maha Vishnu, hands folded in prayer, the scene bathed in warm golden light, symbolizing the pursuit of wisdom and prosperity on this day. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.585,
+      "end": 14.87,
+      "duration": 3.285,
+      "narration": "இன்று நீங்கள் சொல்ல வேண்டிய மந்திரம்: 'ஓம் நமோ நாராயணாய'.",
+      "overlay_text": "இன்று நீங்கள் சொல்ல வேண்டிய மந்திரம்: 'ஓம் நமோ நாராயணாய'.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a quiet, meditative posture with eyes closed, lips moving gently as if chanting, hands resting on their lap in a mudra, soft focus background of a peaceful home interior. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14.87,
+      "end": 18.9,
+      "duration": 4.03,
+      "narration": "இந்த மந்திரம் உங்கள் மனதின் குழப்பங்களை நீக்கி, தெளிவான பாதையைக் காட்டும்.",
+      "overlay_text": "இந்த மந்திரம் உங்கள் மனதின் குழப்பங்களை நீக்கி, தெளிவான பாதையைக் காட்டும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person opening their eyes with a calm and clear gaze, looking toward a bright, sunlit path leading outdoors, the transition from shadow to light reflecting mental clarity and the removal of confusion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 18.9,
+      "end": 25.31,
+      "duration": 6.41,
+      "narration": "மேஷம் முதல் மீனம் வரை அனைத்து ராசிக்காரர்களும் இன்று விஷ்ணு சகஸ்ரநாமத்தை ஒருமுறை கேட்பது,",
+      "overlay_text": "மேஷம் முதல் மீனம் வரை அனைத்து ராசிக்காரர்களும் இன்று விஷ்ணு சகஸ்ரநாமத்தை ஒருமுறை கேட்பது,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting comfortably with eyes closed, listening intently to audio, a serene expression on their face as they focus on the rhythmic chanting of the Vishnu Sahasranamam. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.31,
+      "end": 28.38,
+      "duration": 3.07,
+      "narration": "உங்கள் ஜாதகத்தில் உள்ள தோஷங்களை நீக்கி, தடைகளைத் தகர்க்கும்.",
+      "overlay_text": "உங்கள் ஜாதகத்தில் உள்ள தோஷங்களை நீக்கி, தடைகளைத் தகர்க்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person walking forward with confidence, stepping over a small threshold, symbolizing the removal of obstacles and the clearing of life's path through spiritual devotion and inner strength. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.38,
+      "end": 31.52,
+      "duration": 3.14,
+      "narration": "பெருமாளின் பாதங்களை மனதார நினைத்து, இந்த நாளைத் தொடங்குங்கள்.",
+      "overlay_text": "பெருமாளின் பாதங்களை மனதார நினைத்து, இந்த நாளைத் தொடங்குங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a close-up on a person's face showing deep devotion, then transitioning to a focus on the feet of a Lord Perumal idol, the person bowing their head in reverence to begin their day with spiritual focus. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 31.52,
+      "end": 35.91,
+      "duration": 4.39,
+      "narration": "உங்கள் இல்லத்தில் மகிழ்ச்சியும், நிம்மதியும் நிலைத்திருக்கட்டும்.",
+      "overlay_text": "உங்கள் இல்லத்தில் மகிழ்ச்சியும், நிம்மதியும் நிலைத்திருக்கட்டும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a happy family sitting together in a bright, clean living room, smiling and talking to each other, the home filled with a sense of peace, harmony, and genuine contentment in the morning light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 35.91,
+      "end": 39.88,
+      "duration": 3.97,
+      "narration": "மேலும் ஆன்மீகத் தகவல்களுக்கு உடனே செல்லுங்கள் https: //bkbhakti. com",
+      "overlay_text": "மேலும் ஆன்மீகத் தகவல்களுக்கு உடனே செல்லுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person holding a smartphone and tapping the screen with a smile, looking at a bright digital interface, representing the act of seeking further spiritual knowledge through a mobile device. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2021/02/11/64878-511355199_small.mp4",
+    "https://cdn.pixabay.com/video/2019/12/26/30567-381624565_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-dc3e3d7b.mp4"
+}
