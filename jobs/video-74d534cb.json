@@ -1,0 +1,125 @@
+{
+  "id": "video-74d534cb",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "தைப்பொங்கல் சிறப்பு: அனுமன் வழிபாடு மற்றும் பொங்கல் தயாரிப்பு முறை #Shorts",
+  "audio": "samples/video-74d534cb/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பொங்கல் அனுமன் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.64,
+      "duration": 5.64,
+      "narration": "இன்று வெள்ளிக்கிழமை, ஜனவரி 1, 2027. தைப்பொங்கல் திருநாளுக்கு இன்னும் 14 நாட்களே உள்ளன.",
+      "overlay_text": "இன்று வெள்ளிக்கிழமை, ஜனவரி 1, 2027. தைப்பொங்கல் திருநாளுக்கு இன்னும் 14 நாட்களே உள்ளன.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a blank wall calendar showing the first day of the month, with a hand pointing to the date, while a blurred background shows a simple wooden board with fourteen small clay markers arranged to represent the countdown to the Thai Pongal festival, soft natural morning light illuminating the scene. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.64,
+      "end": 12.01,
+      "duration": 6.37,
+      "narration": "மார்கழி மாதத்தின் நிறைவில், தை மாத வரவேற்பிற்கு அனுமன் வழிபாடு மிகவும் சிறப்பானது.",
+      "overlay_text": "மார்கழி மாதத்தின் நிறைவில், தை மாத வரவேற்பிற்கு அனுமன் வழிபாடு மிகவும் சிறப்பானது.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing in prayer with folded hands before a stone idol of Lord Hanuman, during the cool transition period at the end of the month, with soft morning mist and early dawn light filtering through the surroundings. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 12.01,
+      "end": 17.92,
+      "duration": 5.91,
+      "narration": "அனுமன், ராம தூதன் மட்டுமல்ல, சகல சௌபாக்கியங்களையும் அருள்பவர்.",
+      "overlay_text": "அனுமன், ராம தூதன் மட்டுமல்ல, சகல சௌபாக்கியங்களையும் அருள்பவர்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a detailed stone sculpture of Lord Hanuman standing in a serene posture, with warm sunlight highlighting the intricate carvings of the deity, conveying a sense of divine grace and prosperity. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 17.92,
+      "end": 23.27,
+      "duration": 5.35,
+      "narration": "தைப்பொங்கல் அன்று சூரிய பகவானுக்கு நன்றி செலுத்தும் வகையில், புதிய பானையில் புது அரிசி,",
+      "overlay_text": "தைப்பொங்கல் அன்று சூரிய பகவானுக்கு நன்றி செலுத்தும் வகையில், புதிய பானையில் புது அரிசி,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person placing a handful of fresh white rice into a brand new, unpainted clay pot, preparing for the Thai Pongal festival, with bright sunlight shining down to represent the Sun God, high resolution, natural textures. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.27,
+      "end": 26.18,
+      "duration": 2.91,
+      "narration": "வெல்லம், நெய் சேர்த்து பொங்கல் இடுவது நம் மரபு.",
+      "overlay_text": "வெல்லம், நெய் சேர்த்து பொங்கல் இடுவது நம் மரபு.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person adding golden jaggery chunks and a spoonful of clarified butter into a clay pot filled with rice, steam gently rising from the mixture, capturing the traditional preparation process of Pongal in a rustic kitchen setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 26.18,
+      "end": 30.45,
+      "duration": 4.27,
+      "narration": "அனுமன் சன்னதியில் 'ஓம் ஸ்ரீ ராம தூதாய நமஹ' என்று கூறி,",
+      "overlay_text": "அனுமன் சன்னதியில் 'ஓம் ஸ்ரீ ராம தூதாய நமஹ' என்று கூறி,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing before a Hanuman shrine, lips moving in silent prayer, hands held in anjali mudra, with a peaceful expression on their face, soft ambient light creating a meditative atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 30.45,
+      "end": 34.14,
+      "duration": 3.69,
+      "narration": "வெற்றிலை மாலை சாற்றி வழிபடுவது குடும்பத்திற்கு நலம் சேர்க்கும்.",
+      "overlay_text": "வெற்றிலை மாலை சாற்றி வழிபடுவது குடும்பத்திற்கு நலம் சேர்க்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee carefully placing a garland made of fresh, vibrant green betel leaves around the neck of a Hanuman idol, hands moving with reverence and care, creating a beautiful offering for family well-being. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 34.14,
+      "end": 40.75,
+      "duration": 6.61,
+      "narration": "பொங்கல் வழிபாட்டிற்குத் தேவையான பொருட்கள் மற்றும் செய்முறை விளக்கங்களுக்கு https:",
+      "overlay_text": "பொங்கல் வழிபாட்டிற்குத் தேவையான பொருட்கள் மற்றும் செய்முறை விளக்கங்களுக்கு https:",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a wooden table displaying various traditional items used for Pongal worship, including small brass bowls of rice, jaggery, and ghee, arranged neatly on a clean cloth, with soft focus background lighting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 40.75,
+      "end": 43.491,
+      "duration": 2.741,
+      "narration": "//bkbhakti. com/pooja-guide",
+      "overlay_text": "//bkbhakti. com/pooja-guide",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person holding a traditional brass lamp, lighting the wick with a matchstick, the flame flickering brightly and casting a warm glow on the surrounding ritual items, symbolizing the start of the auspicious Pongal preparations. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2020/02/13/32288-391434448_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-74d534cb.mp4"
+}
