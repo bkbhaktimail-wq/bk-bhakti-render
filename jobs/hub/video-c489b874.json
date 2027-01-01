@@ -1,0 +1,103 @@
+{
+  "id": "video-c489b874",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "சனிக்கிழமை பெருமாள் வழிபாடு - 2 மணி ரீதிகள் #Shorts",
+  "audio": "samples/video-c489b874/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "சனிக்கிழமை பெருமாள் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.61,
+      "duration": 4.61,
+      "narration": "சனிக்கிழமை மாலை 2 மணி பெருமாள் திருக்கோவிலில் விசேஷ வழிபாடு",
+      "overlay_text": "சனிக்கிழமை மாலை 2 மணி பெருமாள் திருக்கோவிலில் விசேஷ வழிபாடு",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a serene Perumal temple interior on a Saturday afternoon at 2 PM, soft sunlight streaming through stone pillars, a peaceful atmosphere with the Perumal deity idol visible in the sanctum, high-quality detailed textures of ancient stone architecture, calm and devotional ambiance, realistic lighting reflecting off the temple floor. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.61,
+      "end": 9.575,
+      "duration": 4.965,
+      "narration": "ஆரம்பிக்கவும் முதலில் கை கால்களை தூய்மையாக்கி தீபம் ஏற்றி",
+      "overlay_text": "ஆரம்பிக்கவும் முதலில் கை கால்களை தூய்மையாக்கி தீபம் ஏற்றி",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee washing their hands and feet with clean water from a small brass vessel, followed by the devotee lighting a cotton wick lamp with oil, the flame flickering brightly in the dim temple light, close-up shot focusing on the hands and the glowing lamp. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.575,
+      "end": 14.847,
+      "duration": 5.272,
+      "narration": "அர்ச்சனை மண்டபத்தை சுத்தம் செய்யவும் பூசை மணி அமைத்து நைவேத்யமாக",
+      "overlay_text": "அர்ச்சனை மண்டபத்தை சுத்தம் செய்யவும் பூசை மணி அமைத்து நைவேத்யமாக",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person using a soft cloth to wipe the stone floor of the temple archana hall until it is clean, then placing a polished brass prayer bell on a small wooden stand, the bell catching the light, clean and organized sacred space. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14.847,
+      "end": 19.485,
+      "duration": 4.638,
+      "narration": "தயிர் சர்க்கரை பழங்களை சமர்ப்பிக்கவும் ஓம் நமோ நாராயணாய",
+      "overlay_text": "தயிர் சர்க்கரை பழங்களை சமர்ப்பிக்கவும் ஓம் நமோ நாராயணாய",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands carefully arranging small bowls containing thick white curd, white sugar crystals, and sliced fresh fruits as an offering on a clean metal plate, placing the plate neatly in front of the Perumal deity, vibrant colors of the offerings against the temple stone. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.485,
+      "end": 23.807,
+      "duration": 4.322,
+      "narration": "ஓம் நமோ பகவதே வாசுதேவாய என மந்திரம் ஓதவும் திருப்பாவை",
+      "overlay_text": "ஓம் நமோ பகவதே வாசுதேவாய என மந்திரம் ஓதவும் திருப்பாவை",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee sitting with eyes closed in deep meditation, lips moving softly as if chanting sacred mantras, hands folded in a prayer position, peaceful expression on their face, soft focus background of the temple sanctum, gentle and spiritual atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.807,
+      "end": 28.71,
+      "duration": 4.903,
+      "narration": "ஒரு பாடல் பாடி விஷ்ணு சஹஸ்ரநாமம் ஒரு பாடல் வாசித்து அர்ச்சனை",
+      "overlay_text": "ஒரு பாடல் பாடி விஷ்ணு சஹஸ்ரநாமம் ஒரு பாடல் வாசித்து அர்ச்சனை",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee singing a devotional song with a focused expression, then chanting from memory, the sound of the prayer filling the space, close-up of the person's face and hands, respectful and rhythmic movement during the prayer ritual. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.71,
+      "end": 34.571,
+      "duration": 5.861,
+      "narration": "முடித்து பிரசாதம் பகிரவும் மேலும் விவரங்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "முடித்து பிரசாதம் பகிரவும் மேலும் விவரங்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee finishing the archana ritual and distributing small portions of the prepared curd, sugar, and fruit prasad to other people waiting in the temple, hands exchanging the sacred food, expressions of gratitude and devotion, warm and communal atmosphere inside the temple. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2024/04/17/208314_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38141-415263680_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-c489b874.mp4"
+}
