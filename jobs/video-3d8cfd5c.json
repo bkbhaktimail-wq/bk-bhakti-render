@@ -1,0 +1,125 @@
+{
+  "id": "video-3d8cfd5c",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "தைப்பொங்கல் திருநாள் வழிபாட்டு முறைகள் - 2027 சிறப்பு #Shorts",
+  "audio": "samples/video-3d8cfd5c/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "தைப்பொங்கல் வழிபாட்டு முறைகள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.38,
+      "duration": 5.38,
+      "narration": "அனைவருக்கும் இனிய காலை வணக்கம். இன்று சனிக்கிழமை, ஜனவரி 2, 2027.",
+      "overlay_text": "அனைவருக்கும் இனிய காலை வணக்கம். இன்று சனிக்கிழமை, ஜனவரி 2, 2027.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a brightly lit, clean living room at early morning, smiling warmly and folding their hands in a traditional greeting gesture to the camera, soft natural morning light streaming through a nearby window, peaceful atmosphere, high quality, realistic textures. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.38,
+      "end": 8.79,
+      "duration": 3.41,
+      "narration": "தைப்பொங்கல் திருநாளுக்கு இன்னும் 13 நாட்களே உள்ளன.",
+      "overlay_text": "தைப்பொங்கல் திருநாளுக்கு இன்னும் 13 நாட்களே உள்ளன.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person counting down thirteen days on their fingers, soft morning sunlight illuminating the scene, calm and organized home environment, close-up shot showing the hand movement clearly, no calendar or written numbers visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 8.79,
+      "end": 13.363,
+      "duration": 4.573,
+      "narration": "சூரிய பகவானுக்கு நன்றி செலுத்தும் இந்த உன்னத நாளில்,",
+      "overlay_text": "சூரிய பகவானுக்கு நன்றி செலுத்தும் இந்த உன்னத நாளில்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of the golden sun rising slowly above the horizon, casting warm orange and yellow rays across a clear sky, representing the Sun God, a sense of gratitude and reverence, peaceful outdoor setting, vibrant natural colors, slow motion capture of the morning light. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.363,
+      "end": 19.37,
+      "duration": 6.007,
+      "narration": "நம் இல்லங்களில் மங்கலங்கள் பெருகிட வழிபாடுகளை முறையாக மேற்கொள்வோம்.",
+      "overlay_text": "நம் இல்லங்களில் மங்கலங்கள் பெருகிட வழிபாடுகளை முறையாக மேற்கொள்வோம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person neatly arranging traditional brass lamps and small metal vessels on a clean wooden floor in a home, preparing for a ritual, soft morning light filling the room, serene and focused expression, authentic domestic setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.37,
+      "end": 26.41,
+      "duration": 7.04,
+      "narration": "புதிய பானையில் புது அரிசி, வெல்லம், கரும்பு மற்றும் மஞ்சள் கொத்து கொண்டு பொங்கலிடுவது நம் மரபு.",
+      "overlay_text": "புதிய பானையில் புது அரிசி, வெல்லம், கரும்பு மற்றும் மஞ்சள் கொத்து கொண்டு பொங்கலிடுவது நம் மரபு.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person placing fresh white rice, a block of jaggery, a piece of sugarcane, and a yellow turmeric plant next to a new clay pot on a stove, close-up shot, vibrant colors of the ingredients, traditional preparation process. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 26.41,
+      "end": 33.49,
+      "duration": 7.08,
+      "narration": "சூரிய உதயத்திற்கு முன் நீராடி, வாசலில் கோலமிட்டு, சூரியனை நோக்கி பொங்கலிட்டு வழிபடுவது சிறப்பு.",
+      "overlay_text": "சூரிய உதயத்திற்கு முன் நீராடி, வாசலில் கோலமிட்டு, சூரியனை நோக்கி பொங்கலிட்டு வழிபடுவது சிறப்பு.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/10/07/235063_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person drawing a beautiful white rice flour pattern on the clean floor at the entrance of a house, early morning before sunrise, focused hand movements, traditional art, peaceful atmosphere, soft ambient lighting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 33.49,
+      "end": 39.28,
+      "duration": 5.79,
+      "narration": "பூஜைக்கு தேவையான பொருட்கள் மற்றும் விரிவான வழிபாட்டு முறைகளை அறிய https:",
+      "overlay_text": "பூஜைக்கு தேவையான பொருட்கள் மற்றும் விரிவான வழிபாட்டு முறைகளை அறிய https:",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/03/25/205574-927347819_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person carefully gathering various ritual items like a small metal bell, a copper vessel, and a wooden spoon into a woven basket, preparing for a morning prayer, soft focus background, clean and organized home setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 39.28,
+      "end": 44.83,
+      "duration": 5.55,
+      "narration": "//bkbhakti. com/pooja-guide காணுங்கள். தைப்பொங்கல் நன்மைகள் பெருகட்டும்.",
+      "overlay_text": "//bkbhakti. com/pooja-guide காணுங்கள். தைப்பொங்கல் நன்மைகள் பெருகட்டும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in front of a traditional stove where a clay pot is boiling over, steam rising gently, the person watching with a peaceful and happy expression, warm morning light, festive and auspicious atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 44.83,
+      "end": 50.051,
+      "duration": 5.221,
+      "narration": "மேலும் ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com",
+      "overlay_text": "மேலும் ஆன்மீக தகவல்களுக்கு https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/18/24516-343454430_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting in a quiet, sunlit corner of a home, meditating with eyes closed and hands in a prayer position, peaceful and meditative posture, soft morning glow, serene environment, high quality, focus on the person's calm expression, no books or text visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+    "https://cdn.pixabay.com/video/2024/03/11/203768-922186965_large.mp4",
+    "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+    "https://cdn.pixabay.com/video/2020/02/13/32288-391434448_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-3d8cfd5c.mp4"
+}
