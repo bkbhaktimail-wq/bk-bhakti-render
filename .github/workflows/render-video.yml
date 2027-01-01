@@ -29,7 +29,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: render-video-${{ github.ref }}
+  group: render-${{ github.sha }}
   cancel-in-progress: false
 
 jobs:
