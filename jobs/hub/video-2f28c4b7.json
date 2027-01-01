@@ -1,0 +1,136 @@
+{
+  "id": "video-2f28c4b7",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "புதன் கிழமை பெருமாள் வழிபாடு: அதிர்ஷ்டம் பெருக எளிய பரிகாரம் #Shorts",
+  "audio": "samples/video-2f28c4b7/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "புதன்கிழமை பெருமாள் வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.87,
+      "duration": 3.87,
+      "narration": "இன்று புதன்கிழமை, பெருமாளின் அருள் கிடைக்க ஒரு அற்புதமான நாள்.",
+      "overlay_text": "இன்று புதன்கிழமை, பெருமாளின் அருள் கிடைக்க ஒரு அற்புதமான நாள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a sunlit home during the morning, looking peaceful and hopeful, standing before a framed image of Lord Perumal, soft natural lighting illuminating the indoor space, high quality, realistic style. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 3.87,
+      "end": 9.9,
+      "duration": 6.03,
+      "narration": "உங்கள் வாழ்வில் தடைபட்ட காரியங்கள் கைகூட, இந்த எளிய பரிகாரத்தை காலை 8 மணிக்குள் செய்து முடித்துவிடுங்கள்.",
+      "overlay_text": "உங்கள் வாழ்வில் தடைபட்ட காரியங்கள் கைகூட, இந்த எளிய பரிகாரத்தை காலை 8 மணிக்குள் செய்து முடித்துவிடுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person looking at an analog wall clock showing the time as just before 8 AM, then looking determinedly toward a prayer space, emphasizing the importance of completing the ritual early in the morning, clear focus, warm atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.9,
+      "end": 14,
+      "duration": 4.1,
+      "narration": "ஒரு சிறிய செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்துக்கொள்ளுங்கள்.",
+      "overlay_text": "ஒரு சிறிய செம்பு பாத்திரத்தில் சுத்தமான நீரை எடுத்துக்கொள்ளுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands holding a small, polished copper vessel and carefully filling it with clear, clean water from a traditional metal pitcher, bright morning light reflecting off the surface of the water, close-up shot, steady hands. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14,
+      "end": 18.725,
+      "duration": 4.725,
+      "narration": "அதில் ஒரு சிட்டிகை மஞ்சள் தூள் மற்றும் இரண்டு துளசி இலைகளைச் சேர்த்து,",
+      "overlay_text": "அதில் ஒரு சிட்டிகை மஞ்சள் தூள் மற்றும் இரண்டு துளசி இலைகளைச் சேர்த்து,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a hand adding a single pinch of vibrant yellow turmeric powder into the copper vessel filled with water, followed by placing two fresh, green Tulsi leaves into the mixture, macro shot, clear details, natural textures. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 18.725,
+      "end": 23.7,
+      "duration": 4.975,
+      "narration": "உங்கள் வீட்டு பூஜை அறையில் உள்ள பெருமாள் படத்திற்கு முன்னால் வையுங்கள்.",
+      "overlay_text": "உங்கள் வீட்டு பூஜை அறையில் உள்ள பெருமாள் படத்திற்கு முன்னால் வையுங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person placing the copper vessel containing the water, turmeric, and Tulsi leaves on a clean wooden surface directly in front of a framed picture of Lord Perumal, soft morning light falling on the image, respectful posture. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 23.7,
+      "end": 30.5,
+      "duration": 6.8,
+      "narration": "'ஓம் நமோ நாராயணாய' என்ற மந்திரத்தை 108 முறை மனதார உச்சரியுங்கள். இந்த நீரை உங்கள் வீட்டின் அனைத்து மூலைகளிலும் தெளித்துவிட்டு,",
+      "overlay_text": "'ஓம் நமோ நாராயணாய' என்ற மந்திரத்தை 108 முறை மனதார உச்சரியுங்கள். இந்த நீரை உங்கள் வீட்டின் அனைத்து மூலைகளிலும் தெளித்துவிட்டு,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing with eyes closed in deep meditation, then walking through a home and using fingers to sprinkle the sanctified water from the copper vessel into the corners of each room, calm and focused movements. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 30.5,
+      "end": 36.16,
+      "duration": 5.66,
+      "narration": "மீதமுள்ள நீரை துளசி செடியில் ஊற்றுங்கள். புதன்கிழமை பெருமாளை இப்படி வழிபடுவதால், புதன் கிரக தோஷங்கள் நீங்கி,",
+      "overlay_text": "மீதமுள்ள நீரை துளசி செடியில் ஊற்றுங்கள். புதன்கிழமை பெருமாளை இப்படி வழிபடுவதால், புதன் கிரக தோஷங்கள் நீங்கி,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a garden, gently pouring the remaining sanctified water from the copper vessel onto the soil at the base of a lush green Tulsi plant, morning sunlight filtering through the leaves, serene and devotional atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 36.16,
+      "end": 41.31,
+      "duration": 5.15,
+      "narration": "தொழில் மற்றும் வியாபாரத்தில் அபரிமிதமான லாபம் கிடைக்கும்.",
+      "overlay_text": "தொழில் மற்றும் வியாபாரத்தில் அபரிமிதமான லாபம் கிடைக்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a clean, organized workspace, looking satisfied and confident while gesturing toward a successful business environment, representing the prosperity gained through the ritual, bright and professional setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 41.31,
+      "end": 46.21,
+      "duration": 4.9,
+      "narration": "உங்கள் ராசி எதுவாக இருந்தாலும், இந்த வழிபாடு மன அமைதியையும், பண வரவையும் நிச்சயம் தரும்.",
+      "overlay_text": "உங்கள் ராசி எதுவாக இருந்தாலும், இந்த வழிபாடு மன அமைதியையும், பண வரவையும் நிச்சயம் தரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting comfortably at home with a peaceful smile, hands resting calmly on their lap, symbolizing the mental peace and financial stability promised by the ritual, soft focus background, warm and inviting home setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 46.21,
+      "end": 50.6,
+      "duration": 4.39,
+      "narration": "மேலும் விவரங்களுக்கு உடனே செல்லுங்கள் https: //bkbhakti. com",
+      "overlay_text": "மேலும் விவரங்களுக்கு உடனே செல்லுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person holding a smartphone and tapping the screen with a focused expression, representing the act of seeking further information, soft ambient light, clean and modern aesthetic, clear view of the person interacting with the device. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2019/01/16/20744-311602942_large.mp4",
+    "https://cdn.pixabay.com/video/2021/08/16/85263-590799461_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-2f28c4b7.mp4"
+}
