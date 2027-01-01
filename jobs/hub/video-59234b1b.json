@@ -1,0 +1,92 @@
+{
+  "id": "video-59234b1b",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "பெருமாள் லல் கிதாப் பரிகாரம் 8 மணி #Shorts",
+  "audio": "samples/video-59234b1b/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "பெருமாள் அருள் பெறுங்கள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.27,
+      "duration": 4.27,
+      "narration": "சனிக்கிழமை காலை 8 மணிக்கு பெருமாள் அருள் பெறுங்கள்!",
+      "overlay_text": "சனிக்கிழமை காலை 8 மணிக்கு பெருமாள் அருள் பெறுங்கள்!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a serene Lord Perumal idol inside a temple sanctum during a bright Saturday morning at 8:00 AM, soft golden sunlight illuminating the deity, peaceful atmosphere, high quality, realistic textures, centered focus on the divine face. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.27,
+      "end": 9.75,
+      "duration": 5.48,
+      "narration": "தூய மஞ்சள், சந்தனம், துளசி இலை, நெய், வெள்ளை பூசணி எடுத்து காலை 8:",
+      "overlay_text": "தூய மஞ்சள், சந்தனம், துளசி இலை, நெய், வெள்ளை பூசணி எடுத்து காலை 8:",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person placing pure turmeric powder, sandalwood paste, fresh green tulsi leaves, a small bowl of golden ghee, and a whole white ash gourd on a clean wooden table, morning light, top-down view, organized arrangement of sacred ingredients. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.75,
+      "end": 15.33,
+      "duration": 5.58,
+      "narration": "00 முதல் 8: 15 வரை மஞ்சள் சந்தனம் கலந்து துளசி இலை மிதித்து",
+      "overlay_text": "00 முதல் 8: 15 வரை மஞ்சள் சந்தனம் கலந்து துளசி இலை மிதித்து",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands mixing vibrant yellow turmeric and fragrant sandalwood paste together in a small brass bowl, then gently crushing fresh green tulsi leaves into the mixture, natural morning light, close-up shot, detailed textures of the paste and leaves. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 15.33,
+      "end": 22.24,
+      "duration": 6.91,
+      "narration": "நெய் ஒட்டு பூசணி அரிசி உடன் அர்த்தம் செய்து பெருமாள் சன்னிதியில் அர்ப்பணிக்கவும்.",
+      "overlay_text": "நெய் ஒட்டு பூசணி அரிசி உடன் அர்த்தம் செய்து பெருமாள் சன்னிதியில் அர்ப்பணிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands applying the turmeric-sandalwood mixture onto a sliced white ash gourd, placing a dollop of ghee and a handful of white rice on top, then offering the prepared ash gourd at the feet of the Lord Perumal idol, temple setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 22.24,
+      "end": 28.24,
+      "duration": 6,
+      "narration": "இதனால் வீட்டு செல்வம், ஆரோக்கியம், மன அமைதி அனைத்தும் கிடைக்கும்.",
+      "overlay_text": "இதனால் வீட்டு செல்வம், ஆரோக்கியம், மன அமைதி அனைத்தும் கிடைக்கும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a happy family standing together in a bright, clean living room, smiling peacefully and looking content, soft morning light streaming through a window, representing prosperity, health, and mental peace, realistic human expressions, centered composition. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.24,
+      "end": 31.011,
+      "duration": 2.771,
+      "narration": "https: //bkbhakti. com",
+      "overlay_text": "https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a calm, blurred temple background with soft glowing light, representing a peaceful spiritual conclusion, no text or signs, high resolution, cinematic lighting, gentle focus shift, serene atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2022/07/02/122895-726392012_small.mp4",
+    "https://cdn.pixabay.com/video/2021/03/27/69140-529867179_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-59234b1b.mp4"
+}
