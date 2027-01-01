@@ -1,0 +1,81 @@
+{
+  "id": "video-aa1a93c8",
+  "format": "short",
+  "series": "8am-lal-kitab",
+  "title": "பெருமாள் லல் கிதாப் பரிகாரம் 8 மணி #Shorts",
+  "audio": "samples/video-aa1a93c8/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "பெருமாள் அருள் பெறுங்கள்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.56,
+      "duration": 3.56,
+      "narration": "சனிக்கிழமை காலை 8 மணிக்கு பெருமாள் அருள் பெறுங்கள்!",
+      "overlay_text": "சனிக்கிழமை காலை 8 மணிக்கு பெருமாள் அருள் பெறுங்கள்!",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a serene Lord Perumal idol inside a temple sanctum during bright morning light at 8:00 AM, soft golden rays illuminating the deity, peaceful divine atmosphere, focused on the idol's face and traditional ornaments, high resolution, realistic textures. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 3.56,
+      "end": 7.87,
+      "duration": 4.31,
+      "narration": "தூய மஞ்சள், சந்தனம், துளசி இலை, நெய், வெள்ளை பூசணி எடுத்து காலை 8:",
+      "overlay_text": "தூய மஞ்சள், சந்தனம், துளசி இலை, நெய், வெள்ளை பூசணி எடுத்து காலை 8:",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands placing pure yellow turmeric powder, fragrant sandalwood paste, fresh green tulsi leaves, a small bowl of golden ghee, and a whole white ash gourd on a clean wooden table in morning daylight, close-up shot, sharp focus on ingredient textures. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 7.87,
+      "end": 13.35,
+      "duration": 5.48,
+      "narration": "00 முதல் 8: 15 வரை மஞ்சள் சந்தனம் கலந்து துளசி இலை மிதித்து நெய் ஒட்டு பூசணி அரிசி",
+      "overlay_text": "00 முதல் 8: 15 வரை மஞ்சள் சந்தனம் கலந்து துளசி இலை மிதித்து நெய் ஒட்டு பூசணி அரிசி",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands mixing yellow turmeric and sandalwood paste in a small brass bowl, sprinkling fresh tulsi leaves into the mixture, pouring golden ghee over it, then folding in cooked white pumpkin rice, all in sequential close-up under bright morning light from 8:00 to 8:15 AM. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.35,
+      "end": 17.54,
+      "duration": 4.19,
+      "narration": "உடன் அர்த்தம் செய்து பெருமாள் சன்னிதியில் அர்ப்பணிக்கவும்.",
+      "overlay_text": "உடன் அர்த்தம் செய்து பெருமாள் சன்னிதியில் அர்ப்பணிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of devotee's hands respectfully placing the prepared turmeric-sandalwood-tulsi-ghee-pumpkin rice mixture onto a small plate, then offering the plate toward the Lord Perumal idol inside the temple sanctum, soft morning light, reverent atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 17.54,
+      "end": 24.891,
+      "duration": 7.351,
+      "narration": "இதனால் வீட்டு செல்வம், ஆரோக்கியம், மன அமைதி அனைத்தும் கிடைக்கும். https: //bkbhakti. com",
+      "overlay_text": "இதனால் வீட்டு செல்வம், ஆரோக்கியம், மன அமைதி அனைத்தும் கிடைக்கும். https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing before the Lord Perumal idol with hands folded in prayer, face radiant with deep peace and contentment, soft morning sunlight streaming into the temple, warm tranquil environment, realistic expression reflecting gratitude and spiritual fulfillment. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2020/09/06/49233-459223268_large.mp4",
+    "https://cdn.pixabay.com/video/2022/09/28/132832-754938484_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-aa1a93c8.mp4"
+}
