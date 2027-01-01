@@ -1,0 +1,103 @@
+{
+  "id": "video-eebe9703",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "இன்றைய ராசி பலன் மற்றும் சிவ வழிபாடு 22 ஜனவரி 2027 #Shorts",
+  "audio": "samples/video-eebe9703/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "இன்றைய ராசி பலன் சிவ வழிபாடு",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.052,
+      "duration": 4.052,
+      "narration": "அனைவருக்கும் இனிய காலை வணக்கம். இன்று 2027-ஆம் ஆண்டு ஜனவரி மாதம் 22-ஆம் தேதி,",
+      "overlay_text": "அனைவருக்கும் இனிய காலை வணக்கம். இன்று 2027-ஆம் ஆண்டு ஜனவரி மாதம் 22-ஆம் தேதி,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing on a balcony at dawn, folded hands in respectful greeting toward the rising sun, warm golden light illuminating their face, gentle breeze moving hair, serene morning atmosphere. The scene is set on a calm morning, capturing the essence of a fresh start without any visible text or calendars. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.052,
+      "end": 7.93,
+      "duration": 3.878,
+      "narration": "வெள்ளிக்கிழமை. இன்றைய நாள் சிவபெருமானுக்கு உகந்த நாள்.",
+      "overlay_text": "வெள்ளிக்கிழமை. இன்றைய நாள் சிவபெருமானுக்கு உகந்த நாள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a stone Shiva lingam in a simple shrine at early morning, milk and water poured slowly over it in abhishekam, white droplets cascading, soft Friday morning light filtering through doorway, fragrant smoke rising, peaceful devotion. Only the Shiva lingam is present, with no visible writing or labels. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 7.93,
+      "end": 13.77,
+      "duration": 5.84,
+      "narration": "ஓம் நமசிவாய என்னும் ஐந்தெழுத்து மந்திரத்தை உச்சரிப்பதன் மூலம் மன அமைதியும், தடைகள் நீங்கி நன்மைகளும் உண்டாகும்.",
+      "overlay_text": "ஓம் நமசிவாய என்னும் ஐந்தெழுத்து மந்திரத்தை உச்சரிப்பதன் மூலம் மன அமைதியும், தடைகள் நீங்கி நன்மைகளும் உண்டாகும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee sitting cross-legged on a cotton mat, eyes closed, rudraksha mala moving through fingers, lips silently forming a mantra, shoulders relaxing, breath deepening, soft golden aura surrounding. The devotee focuses on meditation, with no visible text or books in the frame. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 13.77,
+      "end": 20,
+      "duration": 6.23,
+      "narration": "மேஷம் முதல் மீனம் வரை உள்ள பன்னிரு ராசிகளுக்கும் இன்றைய நாள் சந்திரனின் சஞ்சாரத்தால் சுபமான பலன்களே கிடைக்கப் பெறுகின்றன.",
+      "overlay_text": "மேஷம் முதல் மீனம் வரை உள்ள பன்னிரு ராசிகளுக்கும் இன்றைய நாள் சந்திரனின் சஞ்சாரத்தால் சுபமான பலன்களே கிடைக்கப் பெறுகின்றன.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a waxing moon traversing a clear night sky, twelve faint star patterns glowing sequentially, moonlight bathing the landscape in silver, each region brightening as the moon passes, auspicious energy radiating. The scene depicts celestial movement without any visible text or labels. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 20,
+      "end": 25.151,
+      "duration": 5.151,
+      "narration": "சிவபெருமானின் திருவருளால் உங்கள் இல்லத்தில் மகிழ்ச்சியும், செல்வமும் பெருகட்டும்.",
+      "overlay_text": "சிவபெருமானின் திருவருளால் உங்கள் இல்லத்தில் மகிழ்ச்சியும், செல்வமும் பெருகட்டும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a modest home interior at sunrise, family members smiling while sharing a meal, golden light streaming through windows, a small Shiva statue on a wooden shelf receiving morning rays, atmosphere of contentment and growing prosperity. No visible text or writing on any surfaces. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.151,
+      "end": 29.26,
+      "duration": 4.109,
+      "narration": "தூய மனதுடன் இறைவனை வழிபட்டு இன்றைய நாளைத் தொடங்குங்கள்.",
+      "overlay_text": "தூய மனதுடன் இறைவனை வழிபட்டு இன்றைய நாளைத் தொடங்குங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person kneeling before a simple home altar at dawn, pure heart evident in tearful eyes, hands offering fresh jasmine flowers and lighting a single oil lamp, flame steady, reverent bow, day beginning with devotion. The altar contains only the Shiva deity, with no visible text. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 29.26,
+      "end": 32.36,
+      "duration": 3.1,
+      "narration": "மேலும் ஆன்மீகத் தகவல்களுக்குப் பார்வையிடுங்கள் https: //bkbhakti. com",
+      "overlay_text": "மேலும் ஆன்மீகத் தகவல்களுக்குப் பார்வையிடுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing in a peaceful garden at sunrise, hands folded in prayer, soft morning light illuminating the surroundings, a sense of spiritual connection and focus on divine knowledge. The scene emphasizes devotion and reflection, with no visible text, links, or electronic devices. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2024/04/17/208314_small.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38141-415263680_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-eebe9703.mp4"
+}
