@@ -1,0 +1,92 @@
+{
+  "id": "video-bacfc844",
+  "format": "short",
+  "series": "5am-devotional-special",
+  "title": "ஐந்து மணி பெருமாள் பக்தி கதை #Shorts",
+  "audio": "samples/video-bacfc844/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "பெருமாள் மணி மந்திரம்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.63,
+      "duration": 5.63,
+      "narration": "உதயம் மணியில் பெருமாள் கிருபை! திருமால் வரதராஜராக அவதரித்து பக்தர்களை காப்பாற்றினார்.",
+      "overlay_text": "உதயம் மணியில் பெருமாள் கிருபை! திருமால் வரதராஜராக அவதரித்து பக்தர்களை காப்பாற்றினார்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Varadharaja Perumal standing majestically in a divine aura at dawn, his radiant form appearing amidst soft golden light to protect his devotees, captured in a serene and ethereal atmosphere with a focus on his benevolent expression and divine presence during the early morning hours. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.63,
+      "end": 9.37,
+      "duration": 3.74,
+      "narration": "அவர் தன் கரத்தில் சங்கு சக்கரம் கொண்டு உலகை ஆலோசித்தார்.",
+      "overlay_text": "அவர் தன் கரத்தில் சங்கு சக்கரம் கொண்டு உலகை ஆலோசித்தார்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Varadharaja Perumal holding a shimmering conch in his hand and a glowing discus in his other hand, his gaze directed forward as he thoughtfully observes the world, emphasizing the intricate divine weapons held firmly in his palms against a celestial background. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.37,
+      "end": 15.93,
+      "duration": 6.56,
+      "narration": "ஓம் நமோ நாராயணாய என்ற மந்திரம் பொருள்: நாராயணன் எனும் பரம்பொருள் எனக்கு சரணம்.",
+      "overlay_text": "ஓம் நமோ நாராயணாய என்ற மந்திரம் பொருள்: நாராயணன் எனும் பரம்பொருள் எனக்கு சரணம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a peaceful devotee sitting in deep meditation, eyes closed with a serene expression, symbolizing the surrender to the supreme Lord Narayana as the ultimate refuge for the soul in a quiet, spiritual environment. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 15.93,
+      "end": 19.59,
+      "duration": 3.66,
+      "narration": "இதை மனதில் ஓதி, கைமுடித்து வணக்கம் செய்வது நலம் தரும்.",
+      "overlay_text": "இதை மனதில் ஓதி, கைமுடித்து வணக்கம் செய்வது நலம் தரும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee with hands folded together in a respectful Anjali Mudra, closing their eyes while silently chanting, showing a sense of profound inner peace and devotion, with soft natural light illuminating the person's face to convey a state of spiritual connection and humble prayer. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.59,
+      "end": 25.65,
+      "duration": 6.06,
+      "narration": "பூஜையில் துளசி, பழம், தீபம் அர்ப்பித்து, மounம் நிறைந்த மனதில் அவரை நினைத்து இருங்கள்.",
+      "overlay_text": "பூஜையில் துளசி, பழம், தீபம் அர்ப்பித்து, மounம் நிறைந்த மனதில் அவரை நினைத்து இருங்கள்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person placing fresh green Tulsi leaves, a fruit, and a glowing oil lamp on a clean, blank surface, then sitting in absolute silence with a calm and focused mind, reflecting a deep meditative state of devotion and inner tranquility during a traditional prayer ritual. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 25.65,
+      "end": 32.331,
+      "duration": 6.681,
+      "narration": "இன்று சனிக்கிழமை, சனி தோஷம் நீங்கும் பெருமாள் அருள் பெறுங்கள். https: //bkbhakti. com",
+      "overlay_text": "இன்று சனிக்கிழமை, சனி தோஷம் நீங்கும் பெருமாள் அருள் பெறுங்கள். https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee standing before a shrine of Lord Perumal on a Saturday, hands joined in prayer, with a soft golden glow surrounding the deity to signify the removal of negative influences and the reception of divine blessings, captured in a respectful and quiet atmosphere. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2022/07/02/122895-726392012_small.mp4",
+    "https://cdn.pixabay.com/video/2021/03/27/69140-529867179_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-bacfc844.mp4"
+}
