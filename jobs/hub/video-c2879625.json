@@ -1,0 +1,92 @@
+{
+  "id": "video-c2879625",
+  "format": "short",
+  "series": "2pm-ritual-temple",
+  "title": "பெருமாள் திருமஞ்சனம் விதி | ஞாயிறு விழா #Shorts",
+  "audio": "samples/video-c2879625/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "பெருமாள் திருமஞ்சன விதி",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.39,
+      "duration": 4.39,
+      "narration": "நாமோ நாராயணாய! இன்று ஞாயிறு, பெருமாள் திருமஞ்சனம் நேரம்.",
+      "overlay_text": "நாமோ நாராயணாய! இன்று ஞாயிறு, பெருமாள் திருமஞ்சனம் நேரம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a serene temple sanctum on a bright Sunday morning, featuring a majestic idol of Lord Perumal standing tall. The atmosphere is peaceful and devotional, with soft morning sunlight filtering into the space, illuminating the deity's golden ornaments and serene expression, capturing the sacred start of the Thirumanjanam ritual. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.39,
+      "end": 9.02,
+      "duration": 4.63,
+      "narration": "முதலில் பஞ்சாமிர்தம், தேன், பால், சந்தனம், குங்குமம் தயாரிக்கவும்.",
+      "overlay_text": "முதலில் பஞ்சாமிர்தம், தேன், பால், சந்தனம், குங்குமம் தயாரிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person's hands carefully preparing offerings in small silver bowls. The person mixes thick golden honey, creamy white milk, a vibrant paste of sandalwood, and a deep red mound of powder on a clean wooden table, with a bowl of chunky panchamirtham nearby, all under bright, clear daylight. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 9.02,
+      "end": 11.53,
+      "duration": 2.51,
+      "narration": "பேர் மudi விதிவிதமாக ச்நானம் செய்யவும்.",
+      "overlay_text": "பேர் மudi விதிவிதமாக ச்நானம் செய்யவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee performing the ritual bathing of the Perumal idol. The person gently pours the prepared milk and honey mixture over the deity, followed by the sandalwood paste, using a small silver vessel to ensure every part of the idol is cleansed with rhythmic, careful movements. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 11.53,
+      "end": 16.75,
+      "duration": 5.22,
+      "narration": "ஓம் நமோ நாராயணாய, ஓம் நமோ பகவதே வாசுதேவாய என ஜபிக்கவும்.",
+      "overlay_text": "ஓம் நமோ நாராயணாய, ஓம் நமோ பகவதே வாசுதேவாய என ஜபிக்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee sitting cross-legged on the floor in front of the Perumal idol. The devotee has eyes closed in deep meditation, lips moving softly in prayer, with hands folded in anjali mudra, radiating a sense of profound peace and spiritual focus during the chanting of sacred mantras. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 16.75,
+      "end": 22.64,
+      "duration": 5.89,
+      "narration": "விஷ்ணு சஹஸ்ரநாமம் அல்லது திருப்பாவை பதிக்கவும். அர்ச்சனை முடிந்தபின் தீர்தம்,",
+      "overlay_text": "விஷ்ணு சஹஸ்ரநாமம் அல்லது திருப்பாவை பதிக்கவும். அர்ச்சனை முடிந்தபின் தீர்தம்,",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person holding a blank palm-leaf manuscript, silently moving their lips as if reciting sacred verses. After the recitation, the person receives a few drops of holy water, known as theertham, in the palm of their hand from a small silver spoon, showing deep reverence and humility. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 22.64,
+      "end": 27.32,
+      "duration": 4.68,
+      "narration": "பிரசாதம் பெறுங்கள். மேலும் விவரங்கள் https: //bkbhakti. com",
+      "overlay_text": "பிரசாதம் பெறுங்கள். மேலும் விவரங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a devotee receiving a small portion of sweet prasad in their cupped hands. The person looks down at the offering with a smile of gratitude and contentment, standing in the quiet, sacred space of the temple as the ritual concludes in the soft, ambient light of the afternoon. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2022/07/02/122895-726392012_small.mp4",
+    "https://cdn.pixabay.com/video/2021/03/27/69140-529867179_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-c2879625.mp4"
+}
