@@ -73,13 +73,8 @@ jobs:
             mapfile -t JOBS < <(find jobs -type f -name '*.json' | sort)
           else
             BEFORE="${{ github.event.before }}"
-            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
-              mapfile -t JOBS < <(find jobs -type f -name '*.json' | sort)
-            else
-              mapfile -t JOBS < <(git diff --name-only "$BEFORE" "${{ github.sha }}" -- 'jobs/**/*.json' | sort)
-              if [ "${#JOBS[@]}" -eq 0 ]; then
-                mapfile -t JOBS < <(find jobs -type f -name '*.json' | sort)
-              fi
+            if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+              mapfile -t JOBS < <(git diff --name-only --diff-filter=ACMR "$BEFORE" "${{ github.sha }}" -- 'jobs/**/*.json' | sort)
             fi
           fi
 
@@ -146,6 +141,7 @@ jobs:
           fi
 
       - name: Upload rendered MP4 and QC reports
+        if: success() && (steps.resolve.outputs.jobs != '' || steps.resolve.outputs.mode == 'smoke-test')
         uses: actions/upload-artifact@v4
         with:
           name: bk-bhakti-render-${{ github.run_id }}
