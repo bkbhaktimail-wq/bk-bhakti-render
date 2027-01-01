@@ -1,0 +1,136 @@
+{
+  "id": "video-1c1e69dd",
+  "format": "short",
+  "series": "2am-rasi-palan",
+  "title": "இன்றைய ராசிபலன் 21 ஜனவரி 2027 வியாழன் | Rasi Palan Today #Shorts",
+  "audio": "samples/video-1c1e69dd/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "இன்றைய ராசிபலன் வியாழன்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.34,
+      "duration": 4.34,
+      "narration": "ஓம் நமோ நாராயணாய. இன்று 2027 ஜனவரி 21, வியாழக்கிழமை.",
+      "overlay_text": "ஓம் நமோ நாராயணாய. இன்று 2027 ஜனவரி 21, வியாழக்கிழமை.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person with folded hands standing in prayer, soft morning sunlight illuminating the scene, peaceful atmosphere, clear focus on the individual showing deep reverence and devotion, natural lighting filtering through, high quality, realistic textures, calm facial expression, centered composition. No text or signs visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 4.34,
+      "end": 10.28,
+      "duration": 5.94,
+      "narration": "பெருமாளின் அருளால் இன்றைய ராசிபலன் இதோ. மேஷம்: காரிய வெற்றி.",
+      "overlay_text": "பெருமாளின் அருளால் இன்றைய ராசிபலன் இதோ. மேஷம்: காரிய வெற்றி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of Lord Perumal standing majestically, adorned in traditional golden ornaments and vibrant silk garments, a gentle smile on the deity's face, soft divine glow surrounding the figure, centered, high resolution, capturing the serene and powerful presence of the deity in a sacred space. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 10.28,
+      "end": 14.681,
+      "duration": 4.401,
+      "narration": "ரிஷபம்: பண வரவு. மிதுனம்: மன அமைதி. கடகம்: சுபச் செய்தி.",
+      "overlay_text": "ரிஷபம்: பண வரவு. மிதுனம்: மன அமைதி. கடகம்: சுபச் செய்தி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person receiving a handful of gold coins in their open palms, followed by a person sitting in a quiet room with eyes closed in meditation, and finally a person holding a blank envelope with a joyful smile, bright natural lighting, centered, realistic human reactions. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 14.681,
+      "end": 19.05,
+      "duration": 4.369,
+      "narration": "சிம்மம்: உடல் நலம் சீர். கன்னி: புதிய முயற்சி.",
+      "overlay_text": "சிம்மம்: உடல் நலம் சீர். கன்னி: புதிய முயற்சி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person stretching their arms and breathing deeply in a park, then a person holding a paintbrush and starting to paint on a fresh white canvas, bright daylight, centered, capturing the essence of physical wellness and the beginning of a new creative endeavor. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.05,
+      "end": 21.62,
+      "duration": 2.57,
+      "narration": "துலாம்: திடீர் தனலாபம்.",
+      "overlay_text": "துலாம்: திடீர் தனலாபம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person looking surprised and happy while discovering a stack of currency notes inside an old wooden box, bright indoor lighting, centered, realistic expression of sudden joy and excitement, high detail on the hands and the currency. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 21.62,
+      "end": 28.337,
+      "duration": 6.717,
+      "narration": "விருச்சிகம்: பொறுமை அவசியம், துளசி தீர்த்தம் அருந்தவும்.",
+      "overlay_text": "விருச்சிகம்: பொறுமை அவசியம், துளசி தீர்த்தம் அருந்தவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person sitting calmly with a patient expression, then taking a small silver spoon to drink sacred Tulsi water from a small brass cup, soft morning light, centered, serene environment, focus on the act of drinking the holy water with devotion. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 28.337,
+      "end": 34.13,
+      "duration": 5.793,
+      "narration": "தனுசு: தொழில் முன்னேற்றம். மகரம்: குடும்ப மகிழ்ச்சி.",
+      "overlay_text": "தனுசு: தொழில் முன்னேற்றம். மகரம்: குடும்ப மகிழ்ச்சி.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person working efficiently at a modern desk with professional tools, followed by a family sitting together at a dining table laughing and sharing a meal, warm indoor lighting, centered, joyful atmosphere, realistic family interaction. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 34.13,
+      "end": 38.827,
+      "duration": 4.697,
+      "narration": "கும்பம்: விரயம் குறையும், விஷ்ணு சகஸ்ரநாமம் கேட்கவும்.",
+      "overlay_text": "கும்பம்: விரயம் குறையும், விஷ்ணு சகஸ்ரநாமம் கேட்கவும்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/07/12/220776_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person closing a leather wallet that has coins inside, then sitting comfortably with eyes closed while listening to music through headphones, peaceful environment, soft lighting, centered, capturing the feeling of reduced expenses and tranquil listening. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 38.827,
+      "end": 41.35,
+      "duration": 2.523,
+      "narration": "மீனம்: வெற்றி நிச்சயம்.",
+      "overlay_text": "மீனம்: வெற்றி நிச்சயம்.",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2023/07/12/171250-845081862_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person standing on a mountain peak with arms raised in triumph, looking out at the vast horizon, bright sunlight, centered, clear expression of absolute victory and accomplishment, high quality, realistic outdoor setting. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 41.35,
+      "end": 47.14,
+      "duration": 5.79,
+      "narration": "பெருமாளின் ஆசி பெற தினமும் தரிசியுங்கள் https: //bkbhakti. com",
+      "overlay_text": "பெருமாளின் ஆசி பெற தினமும் தரிசியுங்கள் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2022/06/02/119042-716626145_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a person bowing their head in front of a traditional oil lamp, hands pressed together in prayer, warm golden glow reflecting on their face, centered, serene and respectful posture, high resolution, capturing the final moment of daily devotion. No text or links visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2024/10/07/235063_tiny.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2019/01/16/20744-311602942_large.mp4",
+    "https://cdn.pixabay.com/video/2021/08/16/85263-590799461_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-1c1e69dd.mp4"
+}
