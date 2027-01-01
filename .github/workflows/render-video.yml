@@ -74,7 +74,7 @@ jobs:
           else
             BEFORE="${{ github.event.before }}"
             if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
-              mapfile -t JOBS < <(git diff --name-only --diff-filter=ACMR "$BEFORE" "${{ github.sha }}" -- 'jobs/**/*.json' | sort)
+              mapfile -t JOBS < <(git diff --name-only --diff-filter=ACMR "$BEFORE" "${{ github.sha }}" -- ':(glob)jobs/**/*.json' | sort)
             fi
           fi
 
