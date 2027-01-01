@@ -1,0 +1,92 @@
+{
+  "id": "video-293f0e80",
+  "format": "short",
+  "series": "2am-rasi-palan",
+  "title": "திங்கட்கிழமை 2AM ராசி பலன் #Shorts",
+  "audio": "samples/video-293f0e80/voice.wav",
+  "synced": true,
+  "ken_burns": false,
+  "website_badge": true,
+  "overlay_position": "bottom",
+  "crossfade_seconds": 0,
+  "showWebsiteOutro": false,
+  "require_real_video": true,
+  "thumbnail_problem": "திங்கட்கிழமை ராசி பலன்",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5.73,
+      "duration": 5.73,
+      "narration": "திங்கட்கிழமை காலை 2 மணி உங்கள் ராசி விதி மேஷம் விதி நலம் ரிஷபம் சம்பாதம்",
+      "overlay_text": "திங்கட்கிழமை காலை 2 மணி உங்கள் ராசி விதி மேஷம் விதி நலம் ரிஷபம் சம்பாதம்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a dark night sky at 2:00 AM. A glowing Aries ram symbol appears, radiating soft light to represent favorable fate. Then, a Taurus bull symbol appears with golden coins gently falling around it to symbolize growing wealth. All elements are centered in the vertical frame with no visible text or numbers. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 5.73,
+      "end": 10.75,
+      "duration": 5.02,
+      "narration": "வளரும் மிதுனம் கல்யாண யோகம் கடகம் ஆரோக்கியம் சிறப்பு விஷ்ணு ஸஹஸ்ரநாமம்",
+      "overlay_text": "வளரும் மிதுனம் கல்யாண யோகம் கடகம் ஆரோக்கியம் சிறப்பு விஷ்ணு ஸஹஸ்ரநாமம்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2025/09/14/304019_large.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a Gemini twins symbol intertwined with a delicate floral garland representing marriage. The scene shifts to a Cancer crab symbol glowing with soft green healing light for health. Finally, hands are shown in a prayerful gesture representing the chanting of Vishnu Sahasranamam, with no books or visible text present. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 10.75,
+      "end": 15.05,
+      "duration": 4.3,
+      "narration": "ஜபம் சிம்மம் விஜயம் உறுதி கன்னி விதி மாற்றம் துலாம் சந்தோஷம்",
+      "overlay_text": "ஜபம் சிம்மம் விஜயம் உறுதி கன்னி விதி மாற்றம் துலாம் சந்தோஷம்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2019/06/17/24515-343454414_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a Leo lion symbol appearing with a golden aura representing victory. Transition to a Virgo maiden symbol standing near a turning wheel representing fate change. Finally, a Libra scales symbol balances perfectly while radiating warm pink light to represent happiness. All elements are centered in the vertical frame. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 15.05,
+      "end": 19.847,
+      "duration": 4.797,
+      "narration": "பெருகும் விருச்சிகம் விதி தடை துளசி மாலை அணி தனுசு புருஷார்த்தம்",
+      "overlay_text": "பெருகும் விருச்சிகம் விதி தடை துளசி மாலை அணி தனுசு புருஷார்த்தம்",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a Scorpio scorpion symbol with dark chains dissolving to represent the removal of fate obstacles. Gentle hands are shown stringing fresh green tulsi leaves into a garland. Finally, a Sagittarius archer symbol draws a bow with a golden arrow aiming toward a glowing target to represent purushartha fulfillment. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 19.847,
+      "end": 24.09,
+      "duration": 4.243,
+      "narration": "நிறைவு பெருமாள் திருவாராதனை மகரம் சம்பாதம் நிலை கும்பம் கல்யாண",
+      "overlay_text": "நிறைவு பெருமாள் திருவாராதனை மகரம் சம்பாதம் நிலை கும்பம் கல்யாண",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of a four-armed Perumal deity standing majestically as a priest performs aradhana with a glowing camphor flame. Transition to a Capricorn goat symbol standing on a stable mountain of gold coins for wealth. Finally, an Aquarius water bearer pours crystalline water that forms the shape of a marriage canopy. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    },
+    {
+      "start": 24.09,
+      "end": 29.931,
+      "duration": 5.841,
+      "narration": "வாய்ப்பு கோபால கிருஷ்ண மந்திரம் மீனம் ஆரோக்கியம் பூர்வம் https: //bkbhakti. com",
+      "overlay_text": "வாய்ப்பு கோபால கிருஷ்ண மந்திரம் மீனம் ஆரோக்கியம் பூர்வம் https: //bkbhakti. com",
+      "type": "video",
+      "video": "https://cdn.pixabay.com/video/2026/01/28/330898_small.mp4",
+      "video_provider": "Pixabay",
+      "video_prompt": "Cinematic vertical video of hands holding tulsi mala beads, with lips moving in devotion to chant the Gopala Krishna mantra. The scene shifts to a Pisces fish symbol swimming gracefully in healing blue waters to represent health. The video remains focused on these symbolic actions with no text or website links visible. Photorealistic live-action cinematic video, natural continuous movement of the people and objects. Keep the main action centered and clearly visible. No text, no letters, no numbers, no subtitles, no captions, no signs, no logos, no watermark. Negative: still image, slideshow, frozen frame, unrelated objects, extra deities, distorted hands, extra fingers, blurry details."
+    }
+  ],
+  "stock_fallbacks": [
+    "https://cdn.pixabay.com/video/2017/08/01/11066-228113758_large.mp4",
+    "https://cdn.pixabay.com/video/2020/05/05/38137-415263669_large.mp4",
+    "https://cdn.pixabay.com/video/2022/07/02/122895-726392012_small.mp4",
+    "https://cdn.pixabay.com/video/2021/03/27/69140-529867179_large.mp4",
+    "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+    "https://cdn.pixabay.com/video/2026/01/05/326081_small.mp4"
+  ],
+  "output": "output/video-293f0e80.mp4"
+}
