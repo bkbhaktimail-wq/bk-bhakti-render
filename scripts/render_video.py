@@ -336,7 +336,7 @@ def is_video_file(path: Path) -> bool:
 
 
 def encode_args(crf: int = 18) -> list[str]:
-    return ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), *COLOR_ARGS, "-an"]
+    return ["-c:v", "libx264", "-preset", "ultrafast", "-crf", str(crf), *COLOR_ARGS, "-an"]
 
 
 def make_light_overlay(width: int, height: int, tmp_dir: Path) -> tuple[Path, Path]:
@@ -1030,7 +1030,7 @@ def mux_audio(
         "-c:v",
         "libx264",
         "-preset",
-        "veryfast",
+        "ultrafast",
         "-crf",
         "20",
         "-pix_fmt",
@@ -1198,7 +1198,7 @@ def prepend_opening_cover(
         "-i", str(video_path),
         "-filter_complex", ";".join(filters),
         "-map", "[v]", "-map", "[a]",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+        "-c:v", "libx264", "-preset", "ultrafast", "-crf", "18",
         *COLOR_ARGS,
         "-r", str(FPS),
         "-c:a", "aac", "-b:a", audio_bitrate,
@@ -1384,7 +1384,10 @@ def _render_job_content(job_path: Path, output_dir: Path | None = None) -> dict[
         thumbnail_source: Path | None = None
         cycle = ["zoom-in", "pan-right", "zoom-out", "pan-left"]
 
-        for index, scene in enumerate(scenes):
+        # parallel-scenes-v1
+        def render_one(index, scene):
+            thumbnail_source = None
+            scene_report = []
             if not isinstance(scene, dict):
                 raise RenderError(f"Scene {index} must be an object.")
             video_ref = scene.get("video") or scene.get("videoUrl") or scene.get("video_url") or scene.get("clip")
@@ -1447,7 +1450,18 @@ def _render_job_content(job_path: Path, output_dir: Path | None = None) -> dict[
                     print(f"Scene {index + 1} media failed: {str(exc)[:500]}", file=sys.stderr)
             if not rendered:
                 raise RenderError(f"Scene {index} could not be rendered: " + " | ".join(errors))
+            return clip_path, thumbnail_source, scene_report
+
+
+        from concurrent.futures import ThreadPoolExecutor
+        workers = 4 if fmt_name == "long" else 2
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            rendered_scenes = list(pool.map(lambda pair: render_one(pair[0], pair[1]), list(enumerate(scenes))))
+        for clip_path, thumb, report in rendered_scenes:
             clips.append(clip_path)
+            scene_report.extend(report)
+            if thumbnail_source is None and thumb is not None:
+                thumbnail_source = thumb
 
         if show_outro:
             outro = tmp_dir / "website-outro.mp4"
