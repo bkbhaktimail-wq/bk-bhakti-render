@@ -156,7 +156,7 @@ def base(job, art=None, brightness=0.55):
         # Draw the circular badge again above the banner, as in the original card.
         ImageDraw.Draw(im).ellipse((40, 35, 158, 153), fill=(255, 249, 232), outline=GOLD, width=3)
         draw_text(im, "BK", 94, 38, (120, 40, 10), x=99, maxw=110)
-        draw_text(im, "Lal Kitab Remedies", 235, 100, GOLD, x=550, maxw=790)
+        draw_text(im, "லால் கிதாப் பரிகாரங்கள்", 235, 78, GOLD, x=550, maxw=790)
     return im
 
 
@@ -227,6 +227,15 @@ def scene_plate(job, index, art, bg):
     return im
 
 
+
+def stamp_lal_kitab_label(im):
+    """BK rule: the 8 AM Lal Kitab cover label is லால் கிதாப் பரிகாரங்கள்."""
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((110, 140, 970, 326), radius=80, fill=(145, 25, 24), outline=GOLD, width=6)
+    draw_text(im, "லால் கிதாப் பரிகாரங்கள்", 235, 78, GOLD, x=550, maxw=790)
+    return im
+
+
 def preserve_original(job, original, art):
     """Keep original typography and branding pixels; replace only the repeated illustration."""
     im = original.convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
@@ -246,7 +255,8 @@ def preserve_original(job, original, art):
         mask = Image.new("L", (W, H), 0)
         ImageDraw.Draw(mask).rectangle((0, 337, W, 1128), fill=255)
         im = Image.composite(bg, im, mask)
-        return portrait(im, art, (170, 345, 910, 1120), GOLD)
+        im = portrait(im, art, (170, 345, 910, 1120), GOLD)
+        return stamp_lal_kitab_label(im)
 
     # 5 AM: locate the original gold-outlined caption box and retain it exactly.
     px = im.load()
