@@ -345,10 +345,46 @@ def main():
     print("HF:", " ".join(cmd), flush=True)
     run(cmd)
 
-    # Extract clean JPEG thumbnail from the 0.15s official BK Bhakti logo cover frame
+    # cover-v2: the template logo card looks the same on every product Short.
+    # Paint a unique product cover (product image + short Tamil hook + BK Bhakti badge)
+    # over the whole opening cover scene, so the opening frame viewers see is unique.
+    cover_meta = None
+    if str(cfg.get("coverV2", cfg.get("cover_v2", "true"))).lower() not in ("false", "0", "no"):
+        sys.path.insert(0, str(ROOT.parent / "scripts"))
+        from cover_design import render_cover_v2, write_cover_qc, clean_hook
+        cover_png = out_mp4.with_name(out_mp4.stem + "-cover.png")
+        hook = clean_hook(cfg.get("coverHook") or "")
+        if not (2 <= len(hook.split()) <= 5):
+            # Never cut a hook down mechanically; the hub plans a complete 2-5 word Tamil hook.
+            hook = "இன்றைய பக்திப் பொருள்"
+        cover_job_extra = {"cover_hook_planned": bool(cfg.get("coverHook"))}
+        cover_job = {
+            "id": cfg.get("jobId") or out_mp4.stem,
+            "cover_slot": "product_5pm",
+            "slot_date": cfg.get("slotDate") or "",
+            "cover_hook": hook,
+            "cover_variant": int(cfg.get("coverVariant") or 0),
+            "cover_date_label": cfg.get("coverDateLabel") or "",
+        }
+        cover_meta = render_cover_v2(cover_job, WORK / "assets" / "product.jpg", cover_png)
+        hold_until = max(0.6, cover_out)
+        painted = out_mp4.with_name(out_mp4.stem + ".cover-v2.mp4")
+        run([
+            "ffmpeg", "-y", "-i", str(out_mp4), "-loop", "1", "-framerate", "30", "-i", str(cover_png),
+            "-filter_complex",
+            f"[1:v]scale=1080:1920,format=yuva420p,fade=t=out:st={hold_until:.3f}:d=0.32:alpha=1[cv];"
+            "[0:v][cv]overlay=0:0:shortest=1:eof_action=pass[v]",
+            "-map", "[v]", "-map", "0:a?",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
+            "-c:a", "copy", "-movflags", "+faststart", str(painted),
+        ])
+        painted.replace(out_mp4)
+        write_cover_qc(cover_png, cover_meta)
+
+    # Thumbnail is the actual opening frame (0.05s), which is the cover viewers see.
     thumb_jpg = out_mp4.with_name(out_mp4.stem + "-thumb.jpg")
     run([
-        "ffmpeg", "-y", "-ss", "0.15", "-i", str(out_mp4),
+        "ffmpeg", "-y", "-ss", "0.05", "-i", str(out_mp4),
         "-frames:v", "1", "-q:v", "3", str(thumb_jpg),
     ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
@@ -362,7 +398,16 @@ def main():
         "timeline": timeline,
     }
     meta_json = out_mp4.with_name(out_mp4.stem + ".meta.json")
+    if cover_meta:
+        meta["cover"] = cover_meta
+        meta["opening_thumbnail"] = {"enabled": True, "thumbnail": thumb_jpg.name}
     meta_json.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if cover_meta:
+        import base64
+        out_mp4.with_name(out_mp4.stem + ".thumbnail.qc.json").write_text(json.dumps({
+            "file": thumb_jpg.name, "mime": "image/jpeg", "text": [cover_meta["hook"]], "cover": cover_meta,
+            "base64": base64.b64encode(thumb_jpg.read_bytes()).decode("ascii"),
+        }, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote {out_mp4} ({meta['mp4_bytes']} B), {thumb_jpg} ({meta['thumb_bytes']} B), duration={meta['duration']:.3f}s", flush=True)
 
 

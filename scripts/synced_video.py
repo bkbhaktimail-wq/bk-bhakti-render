@@ -297,6 +297,7 @@ def render_synced_job(r: Any, job_path: Path, job: dict[str, Any], output_dir: P
     r.write_json(qc, report)
     r.write_json(output.with_suffix(".thumbnail.qc.json"), {
         "file": thumbnail_path.name, "mime": "image/png", "text": thumbnail["text"],
+        "cover": thumbnail.get("cover"),
         "base64": base64.b64encode(thumbnail_path.read_bytes()).decode("ascii")
     })
     r.print_qc(report)

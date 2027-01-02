@@ -644,7 +644,8 @@ def render_website_outro(width: int, height: int, duration: float, dest: Path, t
 def tamil_only(text: str) -> str:
     text = re.sub(r"(?i)(?:https?://)?(?:www\.)?bkbhakti\.com\S*", " ", str(text or ""))
     text = re.sub(r"https?://\S+", " ", text)
-    text = "".join(ch if ("\u0b80" <= ch <= "\u0bff" or ch in " ?!") else " " for ch in text)
+    # Keep digits (e.g. "காலை 5 மணி"); dropping them broke the 9 Jan 5 AM cover.
+    text = "".join(ch if ("\u0b80" <= ch <= "\u0bff" or ch.isdigit() or ch in " ?!") else " " for ch in text)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -682,7 +683,49 @@ def add_short_thumbnail_logo(image: Image.Image) -> Image.Image:
     return result
 
 
+AM_COVER_SLOTS = {"rasi_2am", "special_5am", "lal_kitab_8am"}
+PM_COVER_SLOTS = {"ritual_2pm", "product_5pm"}
+
+
+def cover_slot_of(job: dict[str, Any]) -> str:
+    explicit = str(job.get("cover_slot") or "")
+    if explicit:
+        return explicit
+    series = str(job.get("series") or "").lower()
+    if series.startswith("2am") or "rasi" in series:
+        return "rasi_2am"
+    if series.startswith("5am") or "special" in series:
+        return "special_5am"
+    if series.startswith("8am") or "lal" in series:
+        return "lal_kitab_8am"
+    if series.startswith("2pm") or "ritual" in series:
+        return "ritual_2pm"
+    if series.startswith("5pm") or "product" in series:
+        return "product_5pm"
+    return ""
+
+
 def render_thumbnail(job: dict[str, Any], source: Path, width: int, height: int, dest: Path) -> dict[str, Any]:
+    slot = cover_slot_of(job)
+    # cover-v2 layout: 2 PM and 5 PM Shorts only. 2/5/8 AM keep their old layout and text style
+    # (BK, 1 Jan 2027: "No, only fix the repeats and keep the old design").
+    if height > width and slot in PM_COVER_SLOTS and _job_flag(job.get("cover_v2"), False) and job.get("cover_art"):
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from cover_design import render_cover_v2, resolve_art, write_cover_qc
+        art, _name = resolve_art(job, dest.parent, None)
+        if art is None:
+            raise RenderError("cover-v2 art missing: " + str(job.get("cover_art")))
+        meta = render_cover_v2(job, art, dest)
+        write_cover_qc(dest, meta)
+        return {"file": dest.name, "text": [meta["hook"]], "width": width, "height": height, "cover": meta}
+    am_art = None
+    if height > width and slot in AM_COVER_SLOTS and job.get("cover_art"):
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from cover_design import resolve_art
+        am_art, _name = resolve_art(job, dest.parent, None)
+        if am_art is None:
+            raise RenderError("AM cover art missing: " + str(job.get("cover_art")))
+        source = am_art
     if is_video_file(source):
         with tempfile.TemporaryDirectory(prefix="bk-thumb-") as tmp:
             frame = Path(tmp) / "frame.png"
@@ -755,8 +798,26 @@ def render_thumbnail(job: dict[str, Any], source: Path, width: int, height: int,
         image = add_short_thumbnail_logo(image)
 
     dest.parent.mkdir(parents=True, exist_ok=True)
-    image.convert("RGB").save(dest, "PNG", optimize=True)
-    return {"file": dest.name, "text": [problem, subtitle], "width": width, "height": height}
+    rgb = image.convert("RGB")
+    rgb.save(dest, "PNG", optimize=True)
+    result = {"file": dest.name, "text": [problem, subtitle], "width": width, "height": height}
+    if portrait:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from cover_design import dhash, phash, write_cover_qc
+        meta = {
+            "cover_version": "am-legacy" if slot in AM_COVER_SLOTS else "legacy",
+            "slot": slot,
+            "hook": problem,
+            "art": am_art.name if am_art is not None else Path(str(source)).name,
+            "badge": True,
+            "width": width,
+            "height": height,
+            "dhash": dhash(rgb),
+            "phash": phash(rgb),
+        }
+        write_cover_qc(dest, meta)
+        result["cover"] = meta
+    return result
 
 # --- End animated support ---
 
@@ -1351,15 +1412,23 @@ def apply_short_opening_cover(job_path: Path, report: dict[str, Any]) -> dict[st
 
     thumbnail_path = output_path.with_name(output_path.stem + "-thumb.png")
     content_duration = media_duration(output_path)
+    trimmed_tail = 0.0
     if content_duration + OPENING_COVER_SECONDS > SHORTS_MAX_SECONDS + 0.05:
-        report["opening_thumbnail"] = {
-            "enabled": False,
-            "reason": "opening cover would exceed the 60 second Shorts limit",
-            "content_duration": round(content_duration, 3),
-        }
-        write_json(output_path.with_suffix(".qc.json"), report)
-        print("Skipping Shorts opening cover because it would exceed 60 seconds.", flush=True)
-        return report
+        # Never ship a Short without its opening cover (12 Jan 8 AM had none).
+        # Shorten the tail by exactly the overflow, keeping audio and video aligned.
+        overflow = content_duration + OPENING_COVER_SECONDS - SHORTS_MAX_SECONDS + 0.05
+        keep = content_duration - overflow
+        trimmed = output_path.with_name(output_path.stem + ".tail-trim.mp4")
+        run([
+            "ffmpeg", "-y", "-i", str(output_path), "-t", f"{keep:.3f}",
+            "-c:v", "libx264", "-preset", "ultrafast", "-crf", "18", *COLOR_ARGS,
+            "-c:a", "aac", "-b:a", str(FORMATS[fmt_name]["audio_bitrate"]),
+            "-movflags", "+faststart", str(trimmed),
+        ])
+        trimmed.replace(output_path)
+        trimmed_tail = round(overflow, 3)
+        content_duration = media_duration(output_path)
+        print(f"Trimmed {trimmed_tail:.3f}s from the Short tail so the opening cover fits within 60 seconds.", flush=True)
     tmp_dest = output_path.with_name(output_path.stem + ".opening-cover.mp4")
     try:
         prepend_opening_cover(
@@ -1398,7 +1467,14 @@ def apply_short_opening_cover(job_path: Path, report: dict[str, Any]) -> dict[st
         "audio_shift_seconds": round(OPENING_COVER_SECONDS, 6),
         "caption_shift_seconds": round(OPENING_COVER_SECONDS, 6),
         "content_duration": round(content_duration, 3),
+        "tail_trimmed_seconds": trimmed_tail,
     }
+    cover_meta_path = thumbnail_path.with_name(thumbnail_path.stem + ".cover.json")
+    if cover_meta_path.is_file():
+        try:
+            refreshed["cover"] = json.loads(cover_meta_path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
     write_json(output_path.with_suffix(".qc.json"), refreshed)
     print(
         f"Shorts opening cover: {OPENING_COVER_FRAMES} frames "
@@ -1662,6 +1738,7 @@ def _render_job_content(job_path: Path, output_dir: Path | None = None) -> dict[
         "file": thumbnail_path.name,
         "mime": "image/png",
         "text": thumbnail["text"],
+        "cover": thumbnail.get("cover"),
         "base64": base64.b64encode(thumbnail_path.read_bytes()).decode("ascii"),
     })
     print_qc(report)
@@ -2212,6 +2289,11 @@ def main(argv: list[str] | None = None) -> int:
             payload = json.loads(Path(candidate).read_text(encoding="utf-8"))
         except Exception:
             payload = {}
+        if isinstance(payload, dict) and payload.get("kind") == "cover_replace":
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            from cover_replace import run_replace
+            run_replace(Path(candidate))
+            return 0
         if isinstance(payload, dict) and payload.get("kind") == "compress_artifact":
             if _unrelated_to_current_push(candidate):
                 print("Skipping unchanged manifest: " + candidate, flush=True)
