@@ -295,13 +295,36 @@ def duration(path):
     return float(cr.probe(path)["format"]["duration"])
 
 
+def ensure_edge_tts():
+    """Install edge-tts at runtime when the workflow image does not include it."""
+    try:
+        import edge_tts  # noqa: F401
+        return
+    except ImportError:
+        pass
+    target = Path(tempfile.mkdtemp(prefix="edge-tts-"))
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--target", str(target), "edge-tts"], check=True)
+    if str(target) not in sys.path:
+        sys.path.insert(0, str(target))
+    import importlib
+    importlib.invalidate_caches()
+    try:
+        import edge_tts  # noqa: F401
+    except ImportError as e:
+        raise RuntimeError("PREFLIGHT: edge_tts is not installed and runtime install failed: " + str(e))
+
+
 def tts_audio(job, work):
+    # Cover replacements must never synthesize narration.
+    if str(job.get("replace_mode") or "") == "legacy_am" or job.get("kind") == "cover_replace":
+        raise RuntimeError("PREFLIGHT: legacy replacement refused to generate narration; original audio is required")
+    ensure_edge_tts()
     edge = shutil.which("edge-tts")
     cmd = [edge] if edge else None
     if not cmd:
         target = Path(tempfile.mkdtemp(prefix="edge-tts-"))
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--target", str(target), "edge-tts"], check=True)
-        cmd = [sys.executable, "-c", "import sys,runpy;sys.path.insert(0,sys.argv.pop(1));runpy.run_module('edge_tts',run_name='__main__')"]
+        cmd = [sys.executable, "-c", "import sys,runpy;sys.path.insert(0,sys.argv.pop(1));runpy.run_module('edge_tts',run_name='__main__')", str(target)]
     data = job["legacy"]
     scenes = data["scenes"]
 
@@ -387,6 +410,34 @@ def tts_audio(job, work):
     return out
 
 
+def preflight_legacy(job, work):
+    """Fail fast before rendering when a required module or original asset is missing."""
+    missing = []
+    for mod in ("PIL",):
+        try:
+            __import__(mod)
+        except ImportError:
+            missing.append(mod)
+    for tool in ("ffmpeg", "ffprobe"):
+        if not shutil.which(tool):
+            missing.append(tool)
+    if missing:
+        raise RuntimeError("PREFLIGHT: missing required module or tool: " + ", ".join(missing))
+    if not job.get("legacy"):
+        raise RuntimeError("PREFLIGHT: legacy script/text payload is missing")
+    if not job.get("cover_art"):
+        raise RuntimeError("PREFLIGHT: planned deity or topic background is missing")
+    if not job.get("source_url") and not job.get("audio_url"):
+        raise RuntimeError("PREFLIGHT: original video and original audio are both missing; narration will not be generated")
+    if job.get("audio_url") and not job.get("source_url"):
+        audio = load(job["audio_url"], work, "preflight-audio")
+        if audio is None or not Path(audio).exists() or Path(audio).stat().st_size < 1000:
+            raise RuntimeError("PREFLIGHT: original audio asset could not be downloaded")
+        info = cr.probe(audio)
+        if not any(s.get("codec_type") == "audio" for s in info.get("streams", [])):
+            raise RuntimeError("PREFLIGHT: original audio asset has no audio stream")
+
+
 def run_legacy(job_path: Path):
     job = json.loads(job_path.read_text(encoding="utf-8"))
     out_dir = ROOT / "output"
@@ -394,6 +445,7 @@ def run_legacy(job_path: Path):
     stem = job_path.stem
     work = out_dir / (stem + "-work")
     work.mkdir(parents=True, exist_ok=True)
+    preflight_legacy(job, work)
     data = job["legacy"]
     art = art_image(job.get("cover_art"), work)
     if art is None:
@@ -430,8 +482,7 @@ def run_legacy(job_path: Path):
             audio = load(job["audio_url"], work, "original-audio")
             audio_source = "original_audio"
         else:
-            audio = tts_audio(job, work)
-            audio_source = "same_script_same_voice"
+            raise RuntimeError("PREFLIGHT: original audio missing; legacy replacement will not generate narration")
         cover = opening(job, art)
         cover.save(thumb)
         scenes = data["scenes"]
